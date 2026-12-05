@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!--
+  Title: Sky Energy — Today Widget
+  Author: Hali Sarah Parsons (I.Q. Productionz / Haligricity)
+  Date: 2026-11-29
+  Modified By: Claude (Anthropic)
+  Description: Compact embeddable card showing today's moon phase, moon sign, sun sign,
+               day ruler, energy score, headline, do/avoid, color and best hour.
+               Uses the same banks, hash seed and astronomy as index.html so results match.
+               Embed: <iframe src="widget.html" width="340" height="470" style="border:0"></iframe>
+-->
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sky Energy — Today</title>
+<style>
+  :root{--plum-deep:#2c0940;--plum:#4a1060;--plum-light:#6a2b82;--gold:#c9a227;--gold-soft:#e4c766;--pink:#e8b4c8;--pink-soft:#f6dce6;--cream:#fffdf0}
+  *{box-sizing:border-box;margin:0}
+  html,body{background:transparent;font-family:Georgia,'Times New Roman',serif}
+  /* WHY: bottom-heavy — sky facts sit light on top, the reading and do/avoid weigh down the base */
+  .w{max-width:360px;margin:0 auto;padding:14px 16px 16px;border-radius:18px;color:var(--cream);
+     background:linear-gradient(180deg,var(--plum-light) 0%,var(--plum) 45%,var(--plum-deep) 100%);display:flex;flex-direction:column;gap:10px}
+  .top{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--pink)}
+  .row{display:flex;gap:6px;font-size:11px}
+  .pill{flex:1;text-align:center;padding:6px 4px;border:1px solid rgba(232,180,200,.35);border-radius:10px;color:var(--pink-soft)}
+  .pill b{display:block;font-size:18px;font-weight:normal;color:var(--gold-soft)}
+  .score{display:flex;align-items:center;gap:10px}
+  .num{font-size:34px;color:var(--gold)}
+  .meter{flex:1;height:8px;border-radius:8px;background:rgba(255,255,255,.15);overflow:hidden}
+  .fill{height:100%;background:linear-gradient(90deg,var(--pink),var(--gold))}
+  .word{font-size:12px;color:var(--pink-soft)}
+  .head{font-size:15px;line-height:1.4}
+  .card{background:rgba(0,0,0,.25);border-radius:12px;padding:10px 12px;font-size:12.5px;line-height:1.45;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .card h3{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-soft);font-weight:normal;margin-bottom:3px}
+  .card ul{padding-left:14px}
+  .meta{grid-column:1/3;border-top:1px solid rgba(232,180,200,.25);padding-top:6px;color:var(--pink-soft)}
+  a{color:var(--gold-soft);font-size:12px;text-align:center;text-decoration:none}
+</style></head><body>
+<div class="w">
+  <div class="top"><span>Sky Energy</span><span id="date"></span></div>
+  <div class="row">
+    <div class="pill"><b id="moonFace"></b><span id="moonName"></span></div>
+    <div class="pill"><b id="moonSignGlyph"></b>Moon in <span id="moonSignName"></span></div>
+    <div class="pill"><b id="sunSignGlyph"></b>Sun in <span id="sunSignName"></span></div>
+  </div>
+  <div class="word" id="ruler"></div>
+  <div class="score"><span class="num" id="score"></span>
+    <div style="flex:1"><div class="meter"><div class="fill" id="fill"></div></div><div class="word" id="meterWord"></div></div></div>
+  <p class="head" id="headline"></p>
+  <div class="card">
+    <div><h3>Do</h3><ul id="do"></ul></div>
+    <div><h3>Avoid</h3><ul id="avoid"></ul></div>
+    <div class="meta">Color: <span id="color"></span> · Best hour: <span id="hour"></span></div>
+  </div>
+  <a href="./" target="_top">Open full Sky Energy reading →</a>
+</div>
+<script>
+(function(){
+// WHY: data banks + astronomy copied verbatim from index.html so the widget never disagrees with the app
+  var ZODIAC = [
+    {name:'Aries', glyph:'♈'}, {name:'Taurus', glyph:'♉'}, {name:'Gemini', glyph:'♊'},
+    {name:'Cancer', glyph:'♋'}, {name:'Leo', glyph:'♌'}, {name:'Virgo', glyph:'♍'},
+    {name:'Libra', glyph:'♎'}, {name:'Scorpio', glyph:'♏'}, {name:'Sagittarius', glyph:'♐'},
+    {name:'Capricorn', glyph:'♑'}, {name:'Aquarius', glyph:'♒'}, {name:'Pisces', glyph:'♓'}
+  ];
+
+  // WHY: classical planetary day-rulers (Chaldean order), the same scheme
+  // that named the days of the week — Sun/Moon/Mars/Mercury/Jupiter/Venus/Saturn.
+  var DAY_RULERS = [
+    {glyph:'☉', name:'the Sun'},   // Sunday
+    {glyph:'☽', name:'the Moon'},  // Monday
+    {glyph:'♂', name:'Mars'},      // Tuesday
+    {glyph:'☿', name:'Mercury'},   // Wednesday
+    {glyph:'♃', name:'Jupiter'},   // Thursday
+    {glyph:'♀', name:'Venus'},     // Friday
+    {glyph:'♄', name:'Saturn'}     // Saturday
+  ];
+
+  // WHY: content banks keyed by day-ruler, since the ruling planet is the one
+  // real astrological input that applies to everyone equally on a given day.
+  var BANK = {
+    'the Sun':{ headlines:["Visibility is the theme — what you do today gets seen.","Confidence compounds today; small wins add up fast.","Today favors leading, not following."],
+      dos:["Put your name on the work you're proud of","Make the ask you've been sitting on","Spend time somewhere you feel most yourself"],
+      avoids:["Shrinking to keep the peace","Competing with someone instead of yourself","Burning out trying to prove something"] },
+    'the Moon':{ headlines:["Moods are the headline today, not logic.","Home, comfort, and old habits pull harder than usual.","What you feel first is worth trusting."],
+      dos:["Check in with someone who feels like home","Protect quiet time before big decisions","Let a routine comfort you instead of fighting it"],
+      avoids:["Making a big call while emotional","Isolating instead of reaching out","Ignoring a gut feeling for a 'logical' one"] },
+    'Mars':{ headlines:["Energy is high and wants a direction.","Today rewards the direct approach.","Friction shows up fast — so does progress."],
+      dos:["Start the task that needs force, not finesse","Move your body before you sit still","Say the direct thing instead of the polite non-answer"],
+      avoids:["Picking a fight to release tension","Rushing past a step that needed care","Letting impatience make the decision for you"] },
+    'Mercury':{ headlines:["Words move fast today — use them on purpose.","Details matter more than usual; slow down to read the fine print.","Conversations carry more weight than they seem to."],
+      dos:["Send the email, make the call, close the loop","Write things down before they slip","Ask the clarifying question instead of assuming"],
+      avoids:["Multitasking your way into a mistake","Gossip or a message you'll regret sending","Skimming something that needed a real read"] },
+    'Jupiter':{ headlines:["Today is generous with opportunity, if you say yes.","Bigger picture thinking pays off more than the small stuff.","Optimism is warranted — don't talk yourself out of it."],
+      dos:["Say yes to the opportunity that scares you a little","Think in terms of the next year, not just today","Be generous — it comes back around"],
+      avoids:["Overpromising because it feels good in the moment","Overspending on the mood of the day","Skipping the details because the vision feels big enough"] },
+    'Venus':{ headlines:["Relationships and beauty are the day's real currency.","Softness works better than force today.","What feels good is worth paying attention to."],
+      dos:["Reach out to someone you love","Make something look or feel beautiful — yourself included","Choose the collaborative option over the solo one"],
+      avoids:["People-pleasing past your own limit","Spending to soothe instead of to enjoy","Avoiding a needed conversation to keep things nice"] },
+    'Saturn':{ headlines:["Discipline is the theme — structure pays off today.","Today rewards the boring, necessary task.","Long-term thinking beats short-term comfort."],
+      dos:["Do the unglamorous task on your list first","Set a boundary you've been avoiding","Commit to the plan instead of the mood"],
+      avoids:["Being harder on yourself than the day requires","Avoiding responsibility because it feels heavy","Isolating under the weight of 'should'"] }
+  };
+
+  var COLORS = ["Rose Gold","Deep Plum","Champagne","Emerald","Ivory","Garnet","Sky Blue","Bronze","Blush","Amber","Silver","Sea Green"];
+  var WORDS = ["quiet but building","simmering","wide open","a little scattered","unusually clear","tender","fired up","grounded and slow","electric","in flux","soft-focus","sharp and decisive"];
+  var HOURS = ["early morning, before the noise starts","mid-morning, once you're warmed up","just after lunch","late afternoon, second wind","early evening, as things wind down"];
+
+  // WHY: deterministic hash keeps the reading identical for every viewer
+  // checking on the same calendar day — no server, no storage required.
+  function hashStr(s){
+    var h = 2166136261;
+    for (var i=0;i<s.length;i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return (h >>> 0);
+  }
+  function pick(arr, seed){ return arr[seed % arr.length]; }
+  function fmtDate(d){ return d.toLocaleDateString(undefined, { weekday:'long', month:'long', day:'numeric' }); }
+
+  // WHY: real synodic-month math (29.530588853 days) anchored to a known new
+  // moon (2000-01-06 18:14 UTC).
+  function moonPhase(date){
+    var synodic = 29.530588853;
+    var knownNewMoon = Date.UTC(2000,0,6,18,14,0);
+    var diffDays = (date.getTime() - knownNewMoon) / 86400000;
+    var phase = diffDays % synodic;
+    if (phase < 0) phase += synodic;
+    var pct = phase / synodic;
+    var illum = (1 - Math.cos(2*Math.PI*pct)) / 2;
+    var names = [
+      {max:0.02,name:'New Moon',face:'🌑'},{max:0.24,name:'Waxing Crescent',face:'🌒'},
+      {max:0.26,name:'First Quarter',face:'🌓'},{max:0.49,name:'Waxing Gibbous',face:'🌔'},
+      {max:0.51,name:'Full Moon',face:'🌕'},{max:0.74,name:'Waning Gibbous',face:'🌖'},
+      {max:0.76,name:'Last Quarter',face:'🌗'},{max:0.99,name:'Waning Crescent',face:'🌘'},
+      {max:1.01,name:'New Moon',face:'🌑'}
+    ];
+    var match = names.find(function(n){ return pct <= n.max; }) || names[0];
+    return { name: match.name, face: match.face, pct: Math.round(illum*100), cyclePct: pct };
+  }
+
+  // WHY: low-precision lunar ecliptic longitude (Meeus, Astronomical
+  // Algorithms ch.47 truncated) — accurate to a couple degrees, enough to
+  // place the Moon in the right zodiac sign on nearly every day.
+  function moonEclipticLongitude(date){
+    var T = (date.getTime()/86400000 + 2440587.5 - 2451545.0) / 36525; // Julian centuries from J2000
+    var Lp = 218.3164477 + 481267.88123421*T; // mean longitude
+    var D  = 297.8501921 + 445267.1114034*T;  // mean elongation
+    var M  = 357.5291092 + 35999.0502909*T;   // sun mean anomaly
+    var Mp = 134.9633964 + 477198.8675055*T;  // moon mean anomaly
+    function rad(x){ return (x % 360) * Math.PI/180; }
+    var lon = Lp
+      + 6.288774*Math.sin(rad(Mp))
+      + 1.274027*Math.sin(rad(2*D - Mp))
+      + 0.658314*Math.sin(rad(2*D))
+      + 0.213618*Math.sin(rad(2*Mp))
+      - 0.185116*Math.sin(rad(M))
+      - 0.114332*Math.sin(rad(2*D - 2*Mp) === 0 ? 0 : 2*D - 2*Mp);
+    lon = ((lon % 360) + 360) % 360;
+    return lon;
+  }
+
+  // WHY: the sun's ecliptic longitude gives its zodiac sign directly from the
+  // date (this is just "which season" — real astronomy, applies to everyone).
+  function sunEclipticLongitude(date){
+    var T = (date.getTime()/86400000 + 2440587.5 - 2451545.0) / 36525;
+    var L0 = 280.46646 + 36000.76983*T;
+    var M = (357.52911 + 35999.05029*T) * Math.PI/180;
+    var C = (1.914602 - 0.004817*T)*Math.sin(M) + (0.019993)*Math.sin(2*M);
+    var lon = (L0 + C) % 360;
+    return ((lon % 360) + 360) % 360;
+  }
+
+  function signFromLongitude(lon){
+    var idx = Math.floor(((lon % 360) + 360) % 360 / 30);
+    return ZODIAC[idx];
+  }
+
+
+  // WHY: identical seed and picks to index.html's render(), only the target elements differ
+  function render(){
+    var today = new Date();
+    // WHY: LOCAL calendar date (not UTC) so the reading flips at the viewer's own midnight, matching the weekday ruler
+    var seed = hashStr((today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0')));
+    var $ = function(id){ return document.getElementById(id); };
+    $('date').textContent = today.toLocaleDateString(undefined,{month:'short',day:'numeric'});
+    var moon = moonPhase(today);
+    $('moonFace').textContent = moon.face; $('moonName').textContent = moon.name;
+    var ms = signFromLongitude(moonEclipticLongitude(today));
+    $('moonSignGlyph').textContent = ms.glyph; $('moonSignName').textContent = ms.name;
+    var ss = signFromLongitude(sunEclipticLongitude(today));
+    $('sunSignGlyph').textContent = ss.glyph; $('sunSignName').textContent = ss.name;
+    var ruler = DAY_RULERS[today.getDay()], bank = BANK[ruler.name];
+    $('ruler').textContent = 'Ruled by ' + ruler.glyph + ' ' + ruler.name;
+    var score = 45 + (seed % 51);
+    $('score').textContent = score; $('fill').style.width = score + '%';
+    $('meterWord').textContent = pick(WORDS, Math.floor(seed/7));
+    $('headline').textContent = pick(bank.headlines, seed);
+    // WHY: innerHTML reset before refill so the minute timer doesn't duplicate list items
+    $('do').innerHTML = ''; $('avoid').innerHTML = '';
+    [0,1].forEach(function(i){
+      var a = document.createElement('li'); a.textContent = bank.dos[(seed+i) % bank.dos.length]; $('do').appendChild(a);
+      var b = document.createElement('li'); b.textContent = bank.avoids[(seed+i+1) % bank.avoids.length]; $('avoid').appendChild(b);
+    });
+    $('color').textContent = pick(COLORS, seed);
+    $('hour').textContent = pick(HOURS, Math.floor(seed/3));
+  }
+  render();
+  // WHY: refresh each minute so a long-open embed rolls into the new day
+  setInterval(render, 60000);
+})();
+</script>
+</body></html>

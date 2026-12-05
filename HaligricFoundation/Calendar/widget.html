@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!--
+  Title:       Haligric Calendar — Today Widget
+  Author:      Hali Sarah Parsons
+  Date:        2026-11-29
+  Modified By: Claude
+  Description: Small embeddable card (iframe) showing what is honored on the
+               viewer's current day, or "TBT" when nothing is listed. Tapping it
+               opens that exact day in the calendar app. Reads the same data.js.
+  Host at:     /HaligricFoundation/Calendar/widget.html
+  Embed:       <iframe src="https://haligricity.iqproductionz.com/HaligricFoundation/Calendar/widget.html"
+                 style="border:0;width:100%;max-width:360px;height:230px" title="Haligric Calendar — Today"></iframe>
+  Options:     ?date=YYYY-MM-DD previews another day.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Today in the Haligric Calendar</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFDF0;--purple:#4A1060;--purple-mid:#6B2090;--gold:#C9A227;--gray:#6B6B6B;--line:#d0c0e0;}
+*{box-sizing:border-box;margin:0;padding:0;}
+html,body{background:transparent;}
+/* Whole card is one link so a tap anywhere opens the day */
+a.card{display:flex;flex-direction:column;height:100vh;max-height:260px;text-decoration:none;color:var(--purple);background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:14px 16px;font-family:'Cormorant Garamond',Georgia,serif;overflow:hidden;}
+a.card:hover{border-color:var(--gold);}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;}
+.k{font-family:'Cinzel',serif;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);}
+.date{font-family:'Cinzel',serif;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gray);}
+/* Content sits low in the card — bottom-weighted layout */
+.body{flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding-top:8px;}
+.h{font-size:1.08rem;font-weight:600;line-height:1.2;}
+.t{font-size:.82rem;color:var(--gray);font-style:italic;margin-bottom:6px;}
+.more{font-size:.85rem;color:var(--purple-mid);}
+.tbt{font-family:'Cinzel',serif;font-size:2.2rem;letter-spacing:.25em;text-align:center;}
+.cta{margin-top:10px;font-family:'Cinzel',serif;font-size:.56rem;letter-spacing:.14em;text-transform:uppercase;background:var(--purple);color:#fff;border-radius:6px;padding:7px 10px;text-align:center;}
+</style>
+</head>
+<body>
+<a class="card" id="card" target="_top" href="index.html">
+  <div class="top"><span class="k">Today We Honor</span><span class="date" id="date"></span></div>
+  <div class="body" id="body"></div>
+  <div class="cta">Open the Haligric Calendar</div>
+</a>
+<script src="data.js"></script>
+<script>
+const pad = n => String(n).padStart(2,"0");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// Use the viewer's own local date so "today" matches where they are, not the server
+let dt = new Date();
+const q = new URLSearchParams(location.search).get("date");
+if (q && /^\d{4}-\d{2}-\d{2}$/.test(q)) { const [y,m,d] = q.split("-").map(Number); dt = new Date(y, m-1, d); }
+const key = pad(dt.getMonth()+1) + "-" + pad(dt.getDate());
+const isoDay = dt.getFullYear() + "-" + key;
+
+// Haligric entries lead; cross-tradition entries follow
+const list = ((window.HALIGRIC && HALIGRIC.days[key]) || []).slice()
+  .sort((a,b) => (a.src === "cal" ? 0 : 1) - (b.src === "cal" ? 0 : 1));
+
+document.getElementById("date").textContent = dt.toLocaleDateString("en-US",{month:"short",day:"numeric"});
+// Absolute URL so the link still works when the widget is embedded on another site
+document.getElementById("card").href = new URL("index.html#" + isoDay, location.href).href;
+
+const body = document.getElementById("body");
+if (!list.length) {
+  body.innerHTML = `<div class="tbt">TBT</div>`;
+} else {
+  const shown = list.slice(0, 2);
+  body.innerHTML = shown.map(e => `<div class="h">${esc(e.t)}</div><div class="t">${esc(e.k)} · ${esc(e.tr)}</div>`).join("")
+    + (list.length > 2 ? `<div class="more">+ ${list.length - 2} more honored today</div>` : "");
+}
+</script>
+</body>
+</html>

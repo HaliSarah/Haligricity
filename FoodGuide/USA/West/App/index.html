@@ -3,7 +3,7 @@
   Title: Pacific Coast Food Guide — Quick Access App
   Author: Hali Sarah Parsons (I.Q. Productionz / Haligricity)
   Date: 2026-11-11
-  Modified By: Claude (Cowork) — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: content rebuilt from the updated guide (all months complete, Tetralty).
+  Modified By: Claude (Cowork) — 2026-12-05: month tabs now show their real month (guide year starts in Mar); schedule day numbers reset to 1–28 each month; Calendar Decoder explains all four numbers. — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: content rebuilt from the updated guide (all months complete, Tetralty).
   Description: Installable quick-access app rendering the Pacific Coast
   Haligric Yearly Meal Guide PDF as navigable month tabs (schedule + recipes
   + shopping list), generated from the source PDF via parse_guide.py.
@@ -105,7 +105,15 @@
     <summary>The California Philosophy</summary>
     <p>The California Haligric Guide is designed for the diverse microclimates of the Pacific coast and the fertile valleys. As shifting global patterns influence the state&#x27;s agriculture and temperature, this guide provides the metabolic adaptability required to navigate the cooling coastal fog and the drying inland heat.</p>
     <h4>The Calendar Decoder</h4>
-    <p>Schedules are organized by date groups (e.g., 1/8/15/22). These represent the Day of the Week (e.g., every Monday).</p>
+    <p>Each row in a month&#x27;s 28-Day Schedule starts with four numbers. Those are the four days you eat that row&#x27;s meals &mdash; one day in each week of the month:</p>
+    <ul style="margin:6px 0 8px 20px;line-height:1.7;">
+      <li><strong>1st number</strong> &mdash; your day in <strong>Week 1</strong> (Days 1&ndash;7)</li>
+      <li><strong>2nd number</strong> &mdash; the same day in <strong>Week 2</strong> (Days 8&ndash;14)</li>
+      <li><strong>3rd number</strong> &mdash; the same day in <strong>Week 3</strong> (Days 15&ndash;21)</li>
+      <li><strong>4th number</strong> &mdash; the same day in <strong>Week 4</strong> (Days 22&ndash;28)</li>
+    </ul>
+    <p>Example: <strong>1/8/15/22</strong> means Day 1, Day 8, Day 15 and Day 22. The numbers are always 7 days apart, so they fall on the same weekday. If you start the month on a Monday, the 1/8/15/22 row is every Monday, 2/9/16/23 is every Tuesday, and so on through 7/14/21/28 (every Sunday).</p>
+    
     <p>Logic: By repeating the same Tetralty each Monday for a month, you establish a consistent rhythm that allows your body to align with California&#x27;s unique seasonal shifts at a cellular level.</p>
     <h4>The Tetralty Formula</h4>
     <p>Every day is a Tetralty: One Grain + One Green + One Protein + One Digestive Seal. This four-fold structure mirrors the four pillars of Haligricity — Thinking, Feeling, Doing and Being — ensuring cellular satiety, elemental balance and metabolic equilibrium without digestive fatigue. In California, we emphasize hydrating, mineral-rich greens and versatile grains like Quinoa and Wild Rice to maintain balance through the state&#x27;s long growing seasons.</p>
@@ -127,8 +135,226 @@
     <button class="month-tab" onclick="showMonth(12, this)">Dec</button>
   </nav>
 
-  <section class="month-panel" id="m1" data-month="1" >
-<div class="month-eyebrow">Jan &middot; Spring Quarter</div>
+  <section class="month-panel" id="m1" data-month="1">
+<div class="month-eyebrow">Jan &middot; Winter Quarter</div>
+<h2 class="month-title">The Coastal Chill <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
+<p class="month-intro">WEEKS 41-44: MID-WINTER CALIFORNIA ALIGNMENT In California, January is the peak of the &#x27;Water Element&#x27;. To maintain Haligricity, we focus on &#x27;Consolidating the Kidney Essence&#x27; (Jing) while navigating the wet, cool coastal air. We use dark, salty-property Black Beans and Walnuts for bone and kidney health, balanced by the bright, Qi-moving citrus of Blood Oranges and Kumquats.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Amaranth w/ Dates &amp; Walnuts</td>
+<td>Millet, Roasted Broccoli, Black Beans</td>
+<td>Wild Rice, Seitan, Steamed Kale</td>
+<td>Jing Truffle (Date &amp; Tahini)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Warm Quinoa w/ Blood Orange Zest</td>
+<td>Brown Rice, Cauliflower, White Beans</td>
+<td>Buckwheat, Avocado (Warm), Seitan</td>
+<td>Date &amp; Almond Truffle</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Warm Buckwheat w/ Kumquat Slices (Warm)</td>
+<td>Wild Rice, Carrots, Chickpeas</td>
+<td>Quinoa, Spinach, Black Beans</td>
+<td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Savory Teff w/ Garlic &amp; Ginger</td>
+<td>Buckwheat, Broccoli, Seitan</td>
+<td>Brown Rice, Spinach, White Beans</td>
+<td>Jing Truffle w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Steel-Cut Oats w/ Baked Apple</td>
+<td>Wild Rice, Kale, Chickpeas</td>
+<td>Buckwheat, Mustard Greens, Seitan</td>
+<td>Ginger-Cinnamon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Warm Millet w/ Sunflower Seeds</td>
+<td>Brown Rice, Roasted Carrots, Black Beans</td>
+<td>Millet, Swiss Chard, Seitan</td>
+<td>Date &amp; Tahini Truffle w/ Pink Salt</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Amaranth w/ Flax &amp; Cardamom</td>
+<td>Wild Rice, Broccoli, White Beans</td>
+<td>Lentil &amp; Kale Stew over Buckwheat</td>
+<td>Warm Spiced Mandarins</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">CA Midnight Tetralty: Black Beans &amp; Avocado</div>
+      <div class="recipe-trinity">Buckwheat (Grain) + Kale/Warm Avocado (Green) + Black Beans (Protein) + Jing Truffle (Date &amp; Tahini) (Seal)</div>
+      <div class="recipe-steps">1. Simmer black beans with ginger. 2. Warm thick slices of avocado gently in a pan (do not cook through). 3. Serve over hot buckwheat with steamed kale. The &#x27;healthy fats&#x27; of CA avocado nourish the Kidney Yin, while the dark beans protect the Jing.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">Blood Orange &amp; Ginger Qi-Mover</div>
+      <div class="recipe-trinity">Wild Rice (Grain) + Broccoli (Green) + Seitan (Protein) + Warm Golden Milk (Turmeric &amp; Ginger) (Seal)</div>
+      <div class="recipe-steps">1. Sauté seitan with fresh ginger. 2. Add broccoli and the zest and juice of half a Blood Orange at the very end. 3. This &#x27;Pungent-Sour&#x27; combination moves the stagnant Qi often felt during California&#x27;s rainy season.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Produce (Mid-Winter California)</strong></li>
+<li>CA Blood Oranges &amp; Kumquats (Bulk)</li>
+<li>Avocado (Local CA - 8-10 total)</li>
+<li>Broccoli &amp; Cauliflower (10 heads total)</li>
+<li>Large Carrots (6 lbs)</li>
+<li>Kale, Spinach, &amp; Mustard Greens (Bulk)</li>
+<li>Medjool Dates (2 lbs)</li>
+<li>Garlic &amp; Fresh Ginger Root</li>
+<li><strong>Proteins (Soy-Free)</strong></li>
+<li>Seitan (8 packs)</li>
+<li>Black Beans (Dry - 6 lbs)</li>
+<li>White Navy Beans &amp; Chickpeas</li>
+<li>CA Walnuts &amp; Almonds</li>
+<li>Hemp Hearts</li>
+<li><strong>Grains &amp; Seeds</strong></li>
+<li>Buckwheat (Essential warming grain)</li>
+<li>Wild Rice &amp; Brown Rice</li>
+<li>Millet &amp; Quinoa</li>
+<li>Amaranth, Teff, &amp; Steel-Cut Oats</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Fresh Ginger Root</li>
+<li>Cinnamon Sticks</li>
+<li>Ground Turmeric</li>
+<li>Unsweetened Plant Milk</li>
+<li>Medjool Dates (1 box)</li>
+<li>Stone-Ground Tahini</li>
+<li>Pink Rock Salt</li>
+<li>Almonds (for Truffles)</li>
+<li>Mandarins (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m2" data-month="2" hidden>
+<div class="month-eyebrow">Feb &middot; Winter Quarter</div>
+<h2 class="month-title">The Spring Quickening <span style="font-size:.7em;opacity:.7">(Early Wood)</span></h2>
+<p class="month-intro">WEEKS 45-48: LATE WINTER CALIFORNIA ALIGNMENT In California, February is the &#x27;Threshold Month.&#x27; While the nights are cool, the daylight hours begin to stir the Liver energy. To maintain Haligricity, we focus on &#x27;Final Consolidation&#x27; while gently waking the Qi. We use Avocado and Walnuts to finish nourishing the Kidney Yin, while using the first &#x27;Early Spring&#x27; Asparagus to begin cleansing the system for the coming year.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Amaranth w/ Dates &amp; Walnuts</td>
+<td>Millet, Roasted Broccoli, Black Beans</td>
+<td>Wild Rice, Seitan, Steamed Kale</td>
+<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Warm Quinoa w/ Blood Orange Zest</td>
+<td>Brown Rice, Cauliflower, White Beans</td>
+<td>Buckwheat, Avocado (Warm), Seitan</td>
+<td>Ginger-Lemon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Warm Buckwheat w/ Ginger &amp; Kumquats</td>
+<td>Wild Rice, Asparagus, Chickpeas</td>
+<td>Quinoa, Spinach, Black Beans</td>
+<td>Fennel &amp; Mint Brew</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Savory Teff w/ Garlic &amp; Scallions</td>
+<td>Buckwheat, Broccoli, Seitan</td>
+<td>Brown Rice, Spinach, White Beans</td>
+<td>Stewed Mandarins w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Steel-Cut Oats w/ Baked Pear</td>
+<td>Wild Rice, Asparagus, Chickpeas</td>
+<td>Buckwheat, Mustard Greens, Seitan</td>
+<td>CCF Brew w/ Lemon</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Warm Millet w/ Pumpkin Seeds</td>
+<td>Brown Rice, Roasted Carrots, Black Beans</td>
+<td>Millet, Swiss Chard, Seitan</td>
+<td>Dandelion Root &amp; Ginger Brew</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Amaranth w/ Almonds &amp; Cardamom</td>
+<td>Wild Rice, Broccoli, White Beans</td>
+<td>Lentil &amp; Asparagus Stew over Buckwheat</td>
+<td>Ginger-Lemon Brew w/ Cardamom</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">Early-Spring Tetralty: Asparagus &amp; Seitan</div>
+      <div class="recipe-trinity">Quinoa (Grain) + Asparagus (Green) + Seitan (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
+      <div class="recipe-steps">1. Sauté seitan with garlic. 2. Toss in fresh asparagus spears; cook only until bright green. 3. Serve over warm quinoa. Asparagus is the first sign of the &#x27;Wood&#x27; element; it clears heat from the blood and gently wakes up the Liver.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">Kidney-Nourishing Walnut &amp; Avocado Bowl</div>
+      <div class="recipe-trinity">Buckwheat (Grain) + Warm Avocado (Green) + Walnuts (Protein) + Fennel &amp; Mint Brew (Seal)</div>
+      <div class="recipe-steps">1. Simmer buckwheat. 2. Lightly sear seitan with crushed walnuts. 3. Top with warm avocado slices. This combination provides the deep healthy fats necessary to finish the Winter quarter with strong Kidney Yin.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Produce (Late Winter California)</strong></li>
+<li>Early Asparagus (4 bunches)</li>
+<li>Blood Oranges &amp; Kumquats (Bulk)</li>
+<li>Avocado (Local CA - 8 total)</li>
+<li>Broccoli &amp; Cauliflower (8 heads total)</li>
+<li>Scallions &amp; Spring Onions (6 bunches)</li>
+<li>Kale, Spinach, &amp; Mustard Greens (Bulk)</li>
+<li>Garlic &amp; Fresh Ginger Root</li>
+<li>Medjool Dates (2 lbs)</li>
+<li><strong>Proteins (Soy-Free)</strong></li>
+<li>Seitan (8 packs)</li>
+<li>Black Beans (Dry - 4 lbs)</li>
+<li>White Navy Beans &amp; Chickpeas</li>
+<li>CA Walnuts &amp; Almonds</li>
+<li><strong>Grains &amp; Seeds</strong></li>
+<li>Buckwheat &amp; Millet (Warming)</li>
+<li>Wild Rice &amp; Brown Rice</li>
+<li>Quinoa &amp; Amaranth</li>
+<li>Teff &amp; Steel-Cut Oats</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Cumin, Coriander &amp; Fennel Seeds</li>
+<li>Fresh Ginger Root</li>
+<li>Lemons</li>
+<li>Fresh Mint</li>
+<li>Dandelion Root Tea</li>
+<li>Cardamom Pods</li>
+<li>Mandarins (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m3" data-month="3" hidden>
+<div class="month-eyebrow">Mar &middot; Spring Quarter</div>
 <h2 class="month-title">The Coastal Bloom <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
 <p class="month-intro">WEEKS 1-4: CALIFORNIA COASTAL EARLY SPRING ALIGNMENT California&#x27;s Spring is characterized by &quot;Wind&quot; and &quot;Dryness&quot; in many regions. To anchor your Haligricity here, we focus on nourishing the &#x27;Yin&#x27; and protecting the Liver. We utilize the bounty of coastal greens and aromatic herbs to move the Qi gently without over-drying the system.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -246,8 +472,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m2" data-month="2" hidden>
-<div class="month-eyebrow">Feb &middot; Spring Quarter</div>
+  <section class="month-panel" id="m4" data-month="4" hidden>
+<div class="month-eyebrow">Apr &middot; Spring Quarter</div>
 <h2 class="month-title">The Valley Awakening <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
 <p class="month-intro">WEEKS 5-8: MID-SPRING CALIFORNIA RESONANCE Mid-Spring in California brings the first stone fruits and the height of the pea harvest. We continue to nourish the Yin while moving the Liver Qi. The air can be windy and volatile, so we anchor our Haligricity with moistening grains and aromatic Tetralty combinations.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -259,49 +485,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">5/12/19/26</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Oats w/ Apricots &amp; Almonds</td>
 <td>Millet, Spring Peas, Red Lentils</td>
 <td>Wild Rice, Seitan, Braised Fava Beans</td>
 <td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
 </tr>
 <tr>
-<td class="tri-day">6/13/20/27</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Savory Quinoa w/ Spring Onions</td>
 <td>Brown Rice, Artichoke Hearts, Chickpeas</td>
 <td>Farro, Sautéed Chard, White Beans</td>
 <td>Ginger-Lemon Brew</td>
 </tr>
 <tr>
-<td class="tri-day">7/14/21/28</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Amaranth w/ Flax &amp; Berries</td>
 <td>Quinoa, Steamed Spinach, Seitan</td>
 <td>Millet, Asparagus, Kidney Beans</td>
 <td>Fennel &amp; Mint Brew</td>
 </tr>
 <tr>
-<td class="tri-day">8/15/22/29</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Warm Buckwheat w/ Dates &amp; Walnuts</td>
 <td>Brown Rice, Snap Peas, Chickpea Mash</td>
 <td>Wild Rice, Roasted Fennel, Red Lentils</td>
 <td>Stewed Strawberries w/ Ginger</td>
 </tr>
 <tr>
-<td class="tri-day">9/16/23/30</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Spelt Porridge w/ Pumpkin Seeds</td>
 <td>Farro, Broccoli, White Beans</td>
 <td>Steel-Cut Oats (Savory), Spinach, Seitan</td>
 <td>CCF Brew w/ Lemon</td>
 </tr>
 <tr>
-<td class="tri-day">10/17/24/31</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Millet w/ Sunflower Seeds</td>
 <td>Quinoa, Kale, Red Lentils</td>
 <td>Brown Rice, Artichokes, Chickpeas</td>
 <td>Dandelion Root &amp; Ginger Brew</td>
 </tr>
 <tr>
-<td class="tri-day">11/18/25/32</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Savory Oats w/ Garlic &amp; Parsley</td>
 <td>Buckwheat, Dandelion Greens, Seitan</td>
 <td>Farro, Snap Peas, White Beans</td>
@@ -363,8 +589,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m3" data-month="3" hidden>
-<div class="month-eyebrow">Mar &middot; Spring Quarter</div>
+  <section class="month-panel" id="m5" data-month="5" hidden>
+<div class="month-eyebrow">May &middot; Spring Quarter</div>
 <h2 class="month-title">The Verdant Surge <span style="font-size:.7em;opacity:.7">(Transition)</span></h2>
 <p class="month-intro">WEEKS 9-12: LATE SPRING CALIFORNIA ALIGNMENT As California transitions toward the golden dry heat of June, we anchor our Haligricity. We focus on &#x27;Clearing Heat&#x27; while nourishing the Yin fluids. We utilize the arrival of early stone fruits and berries to provide vibrant energy, paired with cooling grains to stabilize the core.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -376,49 +602,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">9/16/23/30</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Quinoa w/ Fresh Cherries</td>
 <td>Millet, Zucchini, Red Lentils</td>
 <td>Wild Rice, Braised Artichokes, Seitan</td>
 <td>Fennel &amp; Mint Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">10/17/24/31</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Amaranth w/ Berries &amp; Flax</td>
 <td>Brown Rice, Snap Peas, Chickpeas</td>
 <td>Farro, Sautéed Spinach, Savory Seitan</td>
 <td>Fresh Strawberries w/ Lime &amp; Mint</td>
 </tr>
 <tr>
-<td class="tri-day">11/18/25/32</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Sliced Avocado (Warm)</td>
 <td>Quinoa, Summer Squash, White Beans</td>
 <td>Buckwheat, Bok Choy, Red Lentils</td>
 <td>Coriander-Seed Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">12/19/26/33</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Spring Onions</td>
 <td>Brown Rice, Broccoli, Kidney Beans</td>
 <td>Millet, Kale, Seitan w/ Coconut Aminos</td>
 <td>Rose &amp; Cardamom Brew (room temp)</td>
 </tr>
 <tr>
-<td class="tri-day">13/20/27/34</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Hemp Seeds</td>
 <td>Farro, Asparagus, Chickpea Mash</td>
 <td>Quinoa, Snap Peas, Seitan</td>
 <td>Fresh Oranges w/ Mint</td>
 </tr>
 <tr>
-<td class="tri-day">14/21/28/35</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Buckwheat w/ Dates &amp; Almonds</td>
 <td>Wild Rice, Swiss Chard, White Beans</td>
 <td>Millet, Summer Squash, Red Lentils</td>
 <td>CCF Cooler w/ Lime</td>
 </tr>
 <tr>
-<td class="tri-day">15/22/29/36</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Spelt w/ Walnut &amp; Berries</td>
 <td>Brown Rice, Collard Greens, Seitan</td>
 <td>Lentil &amp; Zucchini Stew over Quinoa</td>
@@ -471,8 +697,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m4" data-month="4" hidden>
-<div class="month-eyebrow">Apr &middot; Summer Quarter</div>
+  <section class="month-panel" id="m6" data-month="6" hidden>
+<div class="month-eyebrow">Jun &middot; Summer Quarter</div>
 <h2 class="month-title">The Solar Apex <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
 <p class="month-intro">WEEKS 13-16: EARLY SUMMER CALIFORNIA ALIGNMENT In California, Early Summer is a time of abundance. As we enter the Heart-Fire season, our goal is to nourish the &#x27;Yin&#x27; to prevent dryness from the increasing heat. We use hydrating fruits like stone fruits and figs, paired with bitter arugula and cooling cucumbers to maintain an unwavering Haligricity.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -484,49 +710,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">13/20/27/34</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Quinoa w/ Fresh Apricots</td>
 <td>Millet, Cooling Cucumbers (Warmed), Red Lentils</td>
 <td>Wild Rice, Seitan strips, Wilted Arugula</td>
 <td>Fennel &amp; Mint Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">14/21/28/35</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Amaranth w/ Figs &amp; Hemp</td>
 <td>Brown Rice, Bell Peppers, Chickpeas</td>
 <td>Farro, Sautéed Chard, White Beans</td>
 <td>Fresh Peaches w/ Lime &amp; Mint</td>
 </tr>
 <tr>
-<td class="tri-day">15/22/29/36</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Plum Compote</td>
 <td>Quinoa, Bok Choy, Seitan</td>
 <td>Buckwheat, Green Beans, Red Lentils</td>
 <td>Coriander-Seed Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">16/23/30/37</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Herbs</td>
 <td>Barley, Collard Greens, Kidney Beans</td>
 <td>Wild Rice, Zucchini, Chickpeas</td>
 <td>Rose &amp; Cardamom Brew (room temp)</td>
 </tr>
 <tr>
-<td class="tri-day">17/24/31/38</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Walnuts</td>
 <td>Brown Rice, Spinach, Seitan</td>
 <td>Quinoa, Bell Peppers, White Beans</td>
 <td>Fresh Figs w/ Mint</td>
 </tr>
 <tr>
-<td class="tri-day">18/25/32/39</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Spelt w/ Sunflower Seeds</td>
 <td>Millet, Summer Squash, Chickpeas</td>
 <td>Wild Rice, Arugula, Red Lentils</td>
 <td>CCF Cooler w/ Lime</td>
 </tr>
 <tr>
-<td class="tri-day">19/26/33/40</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Buckwheat w/ Dates</td>
 <td>Quinoa, Swiss Chard, Seitan</td>
 <td>Lentil &amp; Cucumber Stew over Brown Rice</td>
@@ -587,8 +813,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m5" data-month="5" hidden>
-<div class="month-eyebrow">May &middot; Summer Quarter</div>
+  <section class="month-panel" id="m7" data-month="7" hidden>
+<div class="month-eyebrow">Jul &middot; Summer Quarter</div>
 <h2 class="month-title">The Golden Intensity <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
 <p class="month-intro">WEEKS 17-20: MID-SUMMER CALIFORNIA ALIGNMENT July in California is a peak of solar energy. As we navigate the dry heat, our Haligricity depends on nourishing the &#x27;Yin&#x27; and protecting the fluids. We leverage the incredible bounty of Heirloom Tomatoes and Melons for hydration, while grounding the Earth element with Corn and Eggplant to prevent &#x27;floating fire&#x27; (anxiety/restlessness).</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -600,49 +826,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">17/24/31/38</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Quinoa w/ Fresh Grapes</td>
 <td>Millet, Heirloom Tomatoes, Red Lentils</td>
 <td>Wild Rice, Seitan, Sautéed Bell Peppers</td>
 <td>Fennel &amp; Mint Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">18/25/32/39</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Cornmeal Mush w/ Hemp Seeds</td>
 <td>Brown Rice, Eggplant, Chickpeas</td>
 <td>Farro, Sautéed Arugula, White Beans</td>
 <td>Fresh Peaches w/ Lime &amp; Mint</td>
 </tr>
 <tr>
-<td class="tri-day">19/26/33/40</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Amaranth w/ Sliced Melon</td>
 <td>Quinoa, Bell Peppers, Seitan</td>
 <td>Wild Rice, Zucchini, Red Lentils</td>
 <td>Coriander-Seed Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">20/27/34/41</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Millet w/ Fresh Herbs</td>
 <td>Barley, Collard Greens, Kidney Beans</td>
 <td>Brown Rice, Corn &amp; Peppers, Seitan</td>
 <td>Rose &amp; Cardamom Brew (room temp)</td>
 </tr>
 <tr>
-<td class="tri-day">21/28/35/42</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Flax</td>
 <td>Quinoa, Spinach, White Beans</td>
 <td>Steel-Cut Oats (Savory), Eggplant, Chickpeas</td>
 <td>Fresh Figs w/ Mint</td>
 </tr>
 <tr>
-<td class="tri-day">22/29/36/43</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Buckwheat w/ Walnuts</td>
 <td>Brown Rice, Tomatoes, Red Lentils</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>CCF Cooler w/ Lime</td>
 </tr>
 <tr>
-<td class="tri-day">23/30/37/44</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Teff w/ Chia &amp; Cardamom</td>
 <td>Wild Rice, Corn, Chickpeas</td>
 <td>Lentil &amp; Tomato Stew over Quinoa</td>
@@ -698,8 +924,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m6" data-month="6" hidden>
-<div class="month-eyebrow">Jun &middot; Summer Quarter</div>
+  <section class="month-panel" id="m8" data-month="8" hidden>
+<div class="month-eyebrow">Aug &middot; Summer Quarter</div>
 <h2 class="month-title">The Mediterranean Pause <span style="font-size:.7em;opacity:.7">(Late Summer)</span></h2>
 <p class="month-intro">WEEKS 21-24: LATE SUMMER CALIFORNIA ALIGNMENT August in California is the height of the &#x27;Earth&#x27; energy. While the valley heat remains, the coastal fog may bring dampness. We focus on &#x27;Clearing Damp&#x27; and &#x27;Gently Warming the Middle.&#x27; We use the final surge of Melons and Figs to nourish the fluids, while grounding with Millet and Peppers to maintain our Haligricity center.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -711,49 +937,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">21/28/35/42</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Millet w/ Fresh Figs</td>
 <td>Quinoa, Bell Peppers, Red Lentils</td>
 <td>Wild Rice, Seitan, Wilted Arugula</td>
 <td>Spiced Peach Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">22/29/36/43</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Amaranth w/ Grapes &amp; Walnuts</td>
 <td>Brown Rice, Eggplant, Chickpeas</td>
 <td>Farro, Sautéed Spinach, White Beans</td>
 <td>Stewed Figs w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">23/30/37/44</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Quinoa w/ Cinnamon &amp; Peach</td>
 <td>Millet, Summer Squash, Seitan</td>
 <td>Wild Rice, Tomatoes, Red Lentils</td>
 <td>Baked Cinnamon Peaches</td>
 </tr>
 <tr>
-<td class="tri-day">24/31/38/45</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Buckwheat w/ Fresh Herbs</td>
 <td>Barley, Collard Greens, Kidney Beans</td>
 <td>Brown Rice, Peppers &amp; Corn, Seitan</td>
 <td>Cardamom-Stewed Nectarines</td>
 </tr>
 <tr>
-<td class="tri-day">25/32/39/46</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Teff w/ Flax &amp; Cardamom</td>
 <td>Quinoa, Eggplant, White Beans</td>
 <td>Steel-Cut Oats (Savory), Kale, Chickpeas</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">26/33/40/47</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Sunflower Seeds</td>
 <td>Brown Rice, Tomatoes, Red Lentils</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>Spiced Fig Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">27/34/41/48</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Steel-Cut Oats w/ Melon slices (Warm)</td>
 <td>Wild Rice, Peppers, Chickpeas</td>
 <td>Lentil &amp; Tomato Stew over Quinoa</td>
@@ -809,8 +1035,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m7" data-month="7" hidden>
-<div class="month-eyebrow">Jul &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m9" data-month="9" hidden>
+<div class="month-eyebrow">Sep &middot; Autumn Quarter</div>
 <h2 class="month-title">The Cooling Mist <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">WEEKS 25-28: EARLY AUTUMN CALIFORNIA ALIGNMENT In California, September is often the warmest month, yet the underlying energy is shifting. To maintain Haligricity, we focus on nourishing &#x27;Yin&#x27; to combat the peak dry-heat. We use Pomegranates and Persimmons to moisten the Lungs and generate fluids, while utilizing the white Metal-element bounty of Cauliflower to prepare for the change in season.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -822,49 +1048,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">25/32/39/46</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Quinoa w/ Pomegranate Seeds</td>
 <td>Millet, Roasted Cauliflower, Red Lentils</td>
 <td>Wild Rice, Seitan, Sautéed Bell Peppers</td>
 <td>Spiced Persimmon Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">26/33/40/47</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Amaranth w/ Sliced Persimmons</td>
 <td>Brown Rice, Broccoli, Chickpeas</td>
 <td>Farro, Swiss Chard, White Beans</td>
 <td>Stewed Pears w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">27/34/41/48</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Dates &amp; Almonds</td>
 <td>Quinoa, Cauliflower, Seitan</td>
 <td>Wild Rice, Spinach, Red Lentils</td>
 <td>Baked Cinnamon Persimmons</td>
 </tr>
 <tr>
-<td class="tri-day">28/35/42/49</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Herbs</td>
 <td>Millet, Zucchini, Chickpeas</td>
 <td>Brown Rice, Bell Peppers, Seitan</td>
 <td>Cardamom-Stewed Pomegranate</td>
 </tr>
 <tr>
-<td class="tri-day">29/36/43/50</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Apple Compote</td>
 <td>Wild Rice, Bok Choy, White Beans</td>
 <td>Steel-Cut Oats (Savory), Kale, Red Lentils</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">30/37/44/51</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Millet w/ Pumpkin Seeds</td>
 <td>Brown Rice, Cauliflower, Seitan</td>
 <td>Quinoa, Swiss Chard, Chickpeas</td>
 <td>Spiced Pear Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">31/38/45/52</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Amaranth w/ Walnuts &amp; Cinnamon</td>
 <td>Wild Rice, Peppers, White Beans</td>
 <td>Lentil &amp; Cauliflower Stew over Brown Rice</td>
@@ -920,8 +1146,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m8" data-month="8" hidden>
-<div class="month-eyebrow">Aug &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m10" data-month="10" hidden>
+<div class="month-eyebrow">Oct &middot; Autumn Quarter</div>
 <h2 class="month-title">The Harvest Moon <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">WEEKS 29-32: MID-AUTUMN CALIFORNIA ALIGNMENT In October, the California sun begins to soften, and the Santa Ana winds may bring sudden dryness. To maintain Haligricity, we focus on &#x27;Nourishing the Yin&#x27; and &#x27;Moistening the Interior&#x27;. We use the peak harvest of Persimmons and Walnuts to protect the Lungs and Brain, while grounding with Winter Squash as the energy of the year begins its descent.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -933,49 +1159,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">29/36/43/50</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Amaranth w/ Persimmons</td>
 <td>Millet, Roasted Butternut Squash, Red Lentils</td>
 <td>Wild Rice, Seitan medallions, Sautéed Broccoli</td>
 <td>Spiced Persimmon Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">30/37/44/51</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Quinoa w/ Pomegranate &amp; Walnuts</td>
 <td>Brown Rice, Winter Squash, White Beans</td>
 <td>Farro, Swiss Chard, Seitan</td>
 <td>Stewed Pears w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">31/38/45/52</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Dates &amp; Cinnamon</td>
 <td>Quinoa, Broccoli, Chickpeas</td>
 <td>Wild Rice, Spinach, Red Lentils</td>
 <td>Baked Cinnamon Persimmons</td>
 </tr>
 <tr>
-<td class="tri-day">32/39/46/53</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Ginger &amp; Herbs</td>
 <td>Millet, Winter Squash, Seitan</td>
 <td>Brown Rice, Mustard Greens, White Beans</td>
 <td>Cardamom-Stewed Pomegranate</td>
 </tr>
 <tr>
-<td class="tri-day">33/40/47/54</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Baked Pear</td>
 <td>Wild Rice, Bok Choy, Chickpeas</td>
 <td>Steel-Cut Oats (Savory), Broccoli, Seitan</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">34/41/48/55</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Millet w/ Pumpkin Seeds</td>
 <td>Brown Rice, Roasted Butternut, Red Lentils</td>
 <td>Farro, Kale, White Beans</td>
 <td>Spiced Pear Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">35/42/49/56</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Amaranth w/ Almonds &amp; Honey</td>
 <td>Quinoa, Winter Squash, Chickpeas</td>
 <td>Lentil &amp; Squash Stew over Brown Rice</td>
@@ -1032,8 +1258,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m9" data-month="9" hidden>
-<div class="month-eyebrow">Sep &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m11" data-month="11" hidden>
+<div class="month-eyebrow">Nov &middot; Autumn Quarter</div>
 <h2 class="month-title">The Inland Retreat <span style="font-size:.7em;opacity:.7">(Transition)</span></h2>
 <p class="month-intro">WEEKS 33-36: LATE AUTUMN CALIFORNIA ALIGNMENT In California, November is the &#x27;Great Condensing.&#x27; As the days shorten, we focus on &#x27;Consolidating the Spirit&#x27; and &#x27;Nourishing the Roots.&#x27; We use the final harvest of Persimmons to moisten the Lungs against dry winds, while utilizing Winter Squash and hearty Greens to ground our Haligricity center.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1045,49 +1271,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">33/40/47/54</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Amaranth w/ Persimmons &amp; Ginger</td>
 <td>Millet, Roasted Butternut Squash, Red Lentils</td>
 <td>Wild Rice, Seitan, Steamed Kale</td>
 <td>Spiced Persimmon Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">34/41/48/55</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Quinoa w/ Pomegranate &amp; Walnuts</td>
 <td>Brown Rice, Winter Squash, White Beans</td>
 <td>Farro, Sautéed Chard, Seitan</td>
 <td>Stewed Pears w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">35/42/49/56</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Dates &amp; Cinnamon</td>
 <td>Quinoa, Cauliflower, Chickpeas</td>
 <td>Wild Rice, Spinach, Red Lentils</td>
 <td>Baked Cinnamon Persimmons</td>
 </tr>
 <tr>
-<td class="tri-day">36/43/50/57</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Herbs</td>
 <td>Millet, Winter Squash, Seitan</td>
 <td>Brown Rice, Mustard Greens, White Beans</td>
 <td>Cardamom-Stewed Pomegranate</td>
 </tr>
 <tr>
-<td class="tri-day">37/44/51/58</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Baked Pear</td>
 <td>Wild Rice, Bok Choy, White Beans</td>
 <td>Steel-Cut Oats (Savory), Kale, Seitan</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">38/45/52/59</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Millet w/ Pumpkin Seeds</td>
 <td>Brown Rice, Roasted Butternut, Red Lentils</td>
 <td>Farro, Swiss Chard, White Beans</td>
 <td>Spiced Pear Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">39/46/53/60</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Amaranth w/ Almonds &amp; Cardamom</td>
 <td>Quinoa, Winter Squash, Chickpeas</td>
 <td>Lentil &amp; Squash Stew over Brown Rice</td>
@@ -1143,8 +1369,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m10" data-month="10" hidden>
-<div class="month-eyebrow">Oct &middot; Winter Quarter</div>
+  <section class="month-panel" id="m12" data-month="12" hidden>
+<div class="month-eyebrow">Dec &middot; Winter Quarter</div>
 <h2 class="month-title">The Winter Rains <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
 <p class="month-intro">WEEKS 37-40: EARLY WINTER CALIFORNIA ALIGNMENT December in California is the &#x27;Season of Conservation.&#x27; While the air is crisp and the rain may arrive, we focus on &#x27;Consolidating the Jing&#x27; (Essence). We utilize the final bounty of Persimmons and the arrival of Citrus to keep the Qi moving, while grounding our Haligricity with hearty Black Beans and Walnuts to support the Kidney energy.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1156,49 +1382,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">37/44/51/58</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Amaranth w/ Dates &amp; Walnuts</td>
 <td>Millet, Roasted Cauliflower, Black Beans</td>
 <td>Wild Rice, Seitan, Steamed Kale</td>
 <td>Jing Truffle (Date &amp; Tahini)</td>
 </tr>
 <tr>
-<td class="tri-day">38/45/52/59</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Quinoa w/ Orange Zest &amp; Hemp</td>
 <td>Brown Rice, Broccoli, White Beans</td>
 <td>Buckwheat, Avocado (Warm), Seitan</td>
 <td>Date &amp; Almond Truffle</td>
 </tr>
 <tr>
-<td class="tri-day">39/46/53/60</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Pomegranate Seeds</td>
 <td>Wild Rice, Roasted Carrots, Chickpeas</td>
 <td>Quinoa, Spinach, Black Beans</td>
 <td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
 </tr>
 <tr>
-<td class="tri-day">40/47/54/61</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Ginger</td>
 <td>Buckwheat, Cauliflower, Seitan</td>
 <td>Brown Rice, Spinach, White Beans</td>
 <td>Jing Truffle w/ Ginger</td>
 </tr>
 <tr>
-<td class="tri-day">41/48/55/62</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Baked Pear</td>
 <td>Wild Rice, Kale, Chickpeas</td>
 <td>Buckwheat, Mustard Greens, Seitan</td>
 <td>Ginger-Cinnamon Brew</td>
 </tr>
 <tr>
-<td class="tri-day">42/49/56/63</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Millet w/ Sunflower Seeds</td>
 <td>Brown Rice, Broccoli, Black Beans</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>Date &amp; Tahini Truffle w/ Pink Salt</td>
 </tr>
 <tr>
-<td class="tri-day">43/50/57/64</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Amaranth w/ Flax &amp; Cardamom</td>
 <td>Wild Rice, Carrots, White Beans</td>
 <td>Lentil &amp; Kale Stew over Buckwheat</td>
@@ -1250,224 +1476,6 @@
 <li>Stone-Ground Tahini</li>
 <li>Pink Rock Salt</li>
 <li>Almonds (for Truffles)</li>
-<li>Mandarins (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m11" data-month="11" hidden>
-<div class="month-eyebrow">Nov &middot; Winter Quarter</div>
-<h2 class="month-title">The Coastal Chill <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
-<p class="month-intro">WEEKS 41-44: MID-WINTER CALIFORNIA ALIGNMENT In California, January is the peak of the &#x27;Water Element&#x27;. To maintain Haligricity, we focus on &#x27;Consolidating the Kidney Essence&#x27; (Jing) while navigating the wet, cool coastal air. We use dark, salty-property Black Beans and Walnuts for bone and kidney health, balanced by the bright, Qi-moving citrus of Blood Oranges and Kumquats.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">41/48/55/62</td>
-<td>Warm Amaranth w/ Dates &amp; Walnuts</td>
-<td>Millet, Roasted Broccoli, Black Beans</td>
-<td>Wild Rice, Seitan, Steamed Kale</td>
-<td>Jing Truffle (Date &amp; Tahini)</td>
-</tr>
-<tr>
-<td class="tri-day">42/49/56/63</td>
-<td>Warm Quinoa w/ Blood Orange Zest</td>
-<td>Brown Rice, Cauliflower, White Beans</td>
-<td>Buckwheat, Avocado (Warm), Seitan</td>
-<td>Date &amp; Almond Truffle</td>
-</tr>
-<tr>
-<td class="tri-day">43/50/57/64</td>
-<td>Warm Buckwheat w/ Kumquat Slices (Warm)</td>
-<td>Wild Rice, Carrots, Chickpeas</td>
-<td>Quinoa, Spinach, Black Beans</td>
-<td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
-</tr>
-<tr>
-<td class="tri-day">44/51/58/65</td>
-<td>Savory Teff w/ Garlic &amp; Ginger</td>
-<td>Buckwheat, Broccoli, Seitan</td>
-<td>Brown Rice, Spinach, White Beans</td>
-<td>Jing Truffle w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">45/52/59/66</td>
-<td>Warm Steel-Cut Oats w/ Baked Apple</td>
-<td>Wild Rice, Kale, Chickpeas</td>
-<td>Buckwheat, Mustard Greens, Seitan</td>
-<td>Ginger-Cinnamon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">46/53/60/67</td>
-<td>Warm Millet w/ Sunflower Seeds</td>
-<td>Brown Rice, Roasted Carrots, Black Beans</td>
-<td>Millet, Swiss Chard, Seitan</td>
-<td>Date &amp; Tahini Truffle w/ Pink Salt</td>
-</tr>
-<tr>
-<td class="tri-day">47/54/61/68</td>
-<td>Warm Amaranth w/ Flax &amp; Cardamom</td>
-<td>Wild Rice, Broccoli, White Beans</td>
-<td>Lentil &amp; Kale Stew over Buckwheat</td>
-<td>Warm Spiced Mandarins</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">CA Midnight Tetralty: Black Beans &amp; Avocado</div>
-      <div class="recipe-trinity">Buckwheat (Grain) + Kale/Warm Avocado (Green) + Black Beans (Protein) + Jing Truffle (Date &amp; Tahini) (Seal)</div>
-      <div class="recipe-steps">1. Simmer black beans with ginger. 2. Warm thick slices of avocado gently in a pan (do not cook through). 3. Serve over hot buckwheat with steamed kale. The &#x27;healthy fats&#x27; of CA avocado nourish the Kidney Yin, while the dark beans protect the Jing.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">Blood Orange &amp; Ginger Qi-Mover</div>
-      <div class="recipe-trinity">Wild Rice (Grain) + Broccoli (Green) + Seitan (Protein) + Warm Golden Milk (Turmeric &amp; Ginger) (Seal)</div>
-      <div class="recipe-steps">1. Sauté seitan with fresh ginger. 2. Add broccoli and the zest and juice of half a Blood Orange at the very end. 3. This &#x27;Pungent-Sour&#x27; combination moves the stagnant Qi often felt during California&#x27;s rainy season.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Produce (Mid-Winter California)</strong></li>
-<li>CA Blood Oranges &amp; Kumquats (Bulk)</li>
-<li>Avocado (Local CA - 8-10 total)</li>
-<li>Broccoli &amp; Cauliflower (10 heads total)</li>
-<li>Large Carrots (6 lbs)</li>
-<li>Kale, Spinach, &amp; Mustard Greens (Bulk)</li>
-<li>Medjool Dates (2 lbs)</li>
-<li>Garlic &amp; Fresh Ginger Root</li>
-<li><strong>Proteins (Soy-Free)</strong></li>
-<li>Seitan (8 packs)</li>
-<li>Black Beans (Dry - 6 lbs)</li>
-<li>White Navy Beans &amp; Chickpeas</li>
-<li>CA Walnuts &amp; Almonds</li>
-<li>Hemp Hearts</li>
-<li><strong>Grains &amp; Seeds</strong></li>
-<li>Buckwheat (Essential warming grain)</li>
-<li>Wild Rice &amp; Brown Rice</li>
-<li>Millet &amp; Quinoa</li>
-<li>Amaranth, Teff, &amp; Steel-Cut Oats</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Fresh Ginger Root</li>
-<li>Cinnamon Sticks</li>
-<li>Ground Turmeric</li>
-<li>Unsweetened Plant Milk</li>
-<li>Medjool Dates (1 box)</li>
-<li>Stone-Ground Tahini</li>
-<li>Pink Rock Salt</li>
-<li>Almonds (for Truffles)</li>
-<li>Mandarins (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m12" data-month="12" hidden>
-<div class="month-eyebrow">Dec &middot; Winter Quarter</div>
-<h2 class="month-title">The Spring Quickening <span style="font-size:.7em;opacity:.7">(Early Wood)</span></h2>
-<p class="month-intro">WEEKS 45-48: LATE WINTER CALIFORNIA ALIGNMENT In California, February is the &#x27;Threshold Month.&#x27; While the nights are cool, the daylight hours begin to stir the Liver energy. To maintain Haligricity, we focus on &#x27;Final Consolidation&#x27; while gently waking the Qi. We use Avocado and Walnuts to finish nourishing the Kidney Yin, while using the first &#x27;Early Spring&#x27; Asparagus to begin cleansing the system for the coming year.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">45/52/59/66</td>
-<td>Warm Amaranth w/ Dates &amp; Walnuts</td>
-<td>Millet, Roasted Broccoli, Black Beans</td>
-<td>Wild Rice, Seitan, Steamed Kale</td>
-<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
-</tr>
-<tr>
-<td class="tri-day">46/53/60/67</td>
-<td>Warm Quinoa w/ Blood Orange Zest</td>
-<td>Brown Rice, Cauliflower, White Beans</td>
-<td>Buckwheat, Avocado (Warm), Seitan</td>
-<td>Ginger-Lemon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">47/54/61/68</td>
-<td>Warm Buckwheat w/ Ginger &amp; Kumquats</td>
-<td>Wild Rice, Asparagus, Chickpeas</td>
-<td>Quinoa, Spinach, Black Beans</td>
-<td>Fennel &amp; Mint Brew</td>
-</tr>
-<tr>
-<td class="tri-day">48/55/62/69</td>
-<td>Savory Teff w/ Garlic &amp; Scallions</td>
-<td>Buckwheat, Broccoli, Seitan</td>
-<td>Brown Rice, Spinach, White Beans</td>
-<td>Stewed Mandarins w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">49/56/63/70</td>
-<td>Warm Steel-Cut Oats w/ Baked Pear</td>
-<td>Wild Rice, Asparagus, Chickpeas</td>
-<td>Buckwheat, Mustard Greens, Seitan</td>
-<td>CCF Brew w/ Lemon</td>
-</tr>
-<tr>
-<td class="tri-day">50/57/64/71</td>
-<td>Warm Millet w/ Pumpkin Seeds</td>
-<td>Brown Rice, Roasted Carrots, Black Beans</td>
-<td>Millet, Swiss Chard, Seitan</td>
-<td>Dandelion Root &amp; Ginger Brew</td>
-</tr>
-<tr>
-<td class="tri-day">51/58/65/72</td>
-<td>Warm Amaranth w/ Almonds &amp; Cardamom</td>
-<td>Wild Rice, Broccoli, White Beans</td>
-<td>Lentil &amp; Asparagus Stew over Buckwheat</td>
-<td>Ginger-Lemon Brew w/ Cardamom</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">Early-Spring Tetralty: Asparagus &amp; Seitan</div>
-      <div class="recipe-trinity">Quinoa (Grain) + Asparagus (Green) + Seitan (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
-      <div class="recipe-steps">1. Sauté seitan with garlic. 2. Toss in fresh asparagus spears; cook only until bright green. 3. Serve over warm quinoa. Asparagus is the first sign of the &#x27;Wood&#x27; element; it clears heat from the blood and gently wakes up the Liver.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">Kidney-Nourishing Walnut &amp; Avocado Bowl</div>
-      <div class="recipe-trinity">Buckwheat (Grain) + Warm Avocado (Green) + Walnuts (Protein) + Fennel &amp; Mint Brew (Seal)</div>
-      <div class="recipe-steps">1. Simmer buckwheat. 2. Lightly sear seitan with crushed walnuts. 3. Top with warm avocado slices. This combination provides the deep healthy fats necessary to finish the Winter quarter with strong Kidney Yin.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Produce (Late Winter California)</strong></li>
-<li>Early Asparagus (4 bunches)</li>
-<li>Blood Oranges &amp; Kumquats (Bulk)</li>
-<li>Avocado (Local CA - 8 total)</li>
-<li>Broccoli &amp; Cauliflower (8 heads total)</li>
-<li>Scallions &amp; Spring Onions (6 bunches)</li>
-<li>Kale, Spinach, &amp; Mustard Greens (Bulk)</li>
-<li>Garlic &amp; Fresh Ginger Root</li>
-<li>Medjool Dates (2 lbs)</li>
-<li><strong>Proteins (Soy-Free)</strong></li>
-<li>Seitan (8 packs)</li>
-<li>Black Beans (Dry - 4 lbs)</li>
-<li>White Navy Beans &amp; Chickpeas</li>
-<li>CA Walnuts &amp; Almonds</li>
-<li><strong>Grains &amp; Seeds</strong></li>
-<li>Buckwheat &amp; Millet (Warming)</li>
-<li>Wild Rice &amp; Brown Rice</li>
-<li>Quinoa &amp; Amaranth</li>
-<li>Teff &amp; Steel-Cut Oats</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Cumin, Coriander &amp; Fennel Seeds</li>
-<li>Fresh Ginger Root</li>
-<li>Lemons</li>
-<li>Fresh Mint</li>
-<li>Dandelion Root Tea</li>
-<li>Cardamom Pods</li>
 <li>Mandarins (for Seals)</li>
 </ul>
     </div>

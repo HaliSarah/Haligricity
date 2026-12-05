@@ -3,7 +3,7 @@
   Title: New England Food Guide — Quick Access App
   Author: Hali Sarah Parsons (I.Q. Productionz / Haligricity)
   Date: 2026-11-11
-  Modified By: Claude (Cowork) — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: content rebuilt from the updated guide (all months complete, Tetralty).
+  Modified By: Claude (Cowork) — 2026-12-05: month tabs now show their real month (guide year starts in Mar); schedule day numbers reset to 1–28 each month; Calendar Decoder explains all four numbers. — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: content rebuilt from the updated guide (all months complete, Tetralty).
   Description: Installable quick-access app rendering the New England
   Haligric Yearly Meal Guide PDF as navigable month tabs (schedule + recipes
   + shopping list), generated from the source PDF via parse_guide.py.
@@ -105,7 +105,15 @@
     <summary>The New England Philosophy</summary>
     <p>The New England Haligric Guide is calibrated for Northern Atlantic soils, maritime chill, short intense summers, and deep interior cold. As seasonal climate shifts accelerate, maintaining internal biological balance with your immediate bioregional landscape becomes paramount. This guide delivers the cellular resilience and metabolic grounding required to insulate against Nor&#x27;easters, navigate persistent spring dampness, and flourish through the northern seasons.</p>
     <h4>The Calendar Decoder</h4>
-    <p>Schedules are organized by recurring date sequences (e.g., 1/8/15/22 ). These represent the Day of the Week (e.g., every Monday of that 28-day cycle).</p>
+    <p>Each row in a month&#x27;s 28-Day Schedule starts with four numbers. Those are the four days you eat that row&#x27;s meals &mdash; one day in each week of the month:</p>
+    <ul style="margin:6px 0 8px 20px;line-height:1.7;">
+      <li><strong>1st number</strong> &mdash; your day in <strong>Week 1</strong> (Days 1&ndash;7)</li>
+      <li><strong>2nd number</strong> &mdash; the same day in <strong>Week 2</strong> (Days 8&ndash;14)</li>
+      <li><strong>3rd number</strong> &mdash; the same day in <strong>Week 3</strong> (Days 15&ndash;21)</li>
+      <li><strong>4th number</strong> &mdash; the same day in <strong>Week 4</strong> (Days 22&ndash;28)</li>
+    </ul>
+    <p>Example: <strong>1/8/15/22</strong> means Day 1, Day 8, Day 15 and Day 22. The numbers are always 7 days apart, so they fall on the same weekday. If you start the month on a Monday, the 1/8/15/22 row is every Monday, 2/9/16/23 is every Tuesday, and so on through 7/14/21/28 (every Sunday).</p>
+    
     <p>Batch Tetralty Prep: Repetition is the anchor of cellular alignment. By preparing and repeating the same Tetralty each Monday throughout the month, you remove kitchen friction and allow your digestive fire to sync effortlessly with the regional climate shifts.</p>
     <h4>The Tetralty Formula</h4>
     <p>Every day is a Tetralty: One Grain + One Green + One Protein + One Digestive Seal. This four-fold structure mirrors the four pillars of Haligricity — Thinking, Feeling, Doing and Being — ensuring cellular satiety, elemental balance and metabolic equilibrium without digestive fatigue. Every meal conforms to the Haligric Tetralty: One Grain + One Green/Vegetable + One Protein . In New England, we prioritize warming grains like Buckwheat, Spelt, and Rye during the long freeze, mineral-rich Atlantic sea greens (dulse and kelp), sweet storage roots, and 100% clean, soy-free plant proteins to protect your kidney Jing and steady blood viscosity year-round.</p>
@@ -127,8 +135,217 @@
     <button class="month-tab" onclick="showMonth(12, this)">Dec</button>
   </nav>
 
-  <section class="month-panel" id="m1" data-month="1" >
-<div class="month-eyebrow">Jan &middot; Spring Quarter</div>
+  <section class="month-panel" id="m1" data-month="1">
+<div class="month-eyebrow">Jan &middot; Winter Quarter</div>
+<h2 class="month-title">Nor&#x27;easter Chill &amp; Frozen Soil <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
+<p class="month-intro">WEEKS 41-44 • NOR&#x27;EASTER CHILL &amp; FROZEN SOIL • DEEP WATER &amp; BONE HEALTH January brings howling blizzards and sub-zero wind chills. The earth is locked under hard ice. Our practice focuses entirely on &#x27;Warming the Kidneys&#x27; and &#x27;Steeling the Bones.&#x27; Deep red beets build rich red blood cells, hearty black beans fortify essence, and high-calcium winter greens protect skeletal integrity.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Buckwheat w/ Walnuts &amp; Pure Maple</td>
+<td>Wild Rice, Roasted Red Beets, Black Beans</td>
+<td>Millet, Braised Collards, Seitan</td>
+<td>Jing Truffle (Date &amp; Tahini)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Warm Steel-Cut Oats w/ Stewed Cranberries</td>
+<td>Brown Rice, Roasted Parsnips, White Beans</td>
+<td>Buckwheat, Steamed Broccoli, Seitan</td>
+<td>Date &amp; Walnut Truffle</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Warm Millet w/ Pumpkin Seeds &amp; Cinnamon</td>
+<td>Wild Rice, Roasted Carrots, Chickpeas</td>
+<td>Quinoa, Steamed Kale, Black Beans</td>
+<td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Savory Teff w/ Garlic, Ginger &amp; Sea Salt</td>
+<td>Buckwheat, Braised Cabbage, Seitan</td>
+<td>Brown Rice, Spinach, White Navy Beans</td>
+<td>Jing Truffle w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Amaranth w/ Walnuts &amp; Cardamom</td>
+<td>Wild Rice, Steamed Collards, Chickpeas</td>
+<td>Steel-Cut Oats (Savory), Broccoli, Seitan</td>
+<td>Ginger-Cinnamon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Warm Cornmeal Porridge w/ Walnut Butter</td>
+<td>Brown Rice, Roasted Beets, Black Beans</td>
+<td>Millet, Mustard Greens, Seitan</td>
+<td>Date &amp; Tahini Truffle w/ Pink Salt</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Quinoa w/ Ground Flax &amp; Nutmeg</td>
+<td>Wild Rice, Parsnips &amp; Garlic, White Beans</td>
+<td>Lentil &amp; Roasted Beet Stew over Buckwheat</td>
+<td>Warm Spiced Apples</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">Deep Red Blood-Builder: Roasted Beets &amp; Black Beans</div>
+      <div class="recipe-trinity">Buckwheat Groats (Grain) + Roasted Red Beets &amp; Greens (Root/Green) + Black Beans (Protein) + Jing Truffle (Date &amp; Tahini) (Seal)</div>
+      <div class="recipe-steps">1. Roast whole unpeeled beets wrapped tightly until fork-tender; slip skins off and dice into jewel cubes. 2. Simmer black beans with minced ginger, garlic, and a pinch of allspice. 3. Toss with roasted beets and serve hot over buckwheat kasha. This formula directly builds hemoglobin and protects internal warmth during blizzards.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Produce (Deep Root Store)</strong></li>
+<li>Red Beets &amp; Golden Beets (8 lbs)</li>
+<li>Winter Parsnips &amp; Carrots (6 lbs)</li>
+<li>Collard Greens &amp; Curly Kale (8 bunches)</li>
+<li>Mustard Greens &amp; Green Cabbage</li>
+<li>Cape Cod Cranberries (Frozen or fresh)</li>
+<li>Ginger Root, Garlic &amp; Onions</li>
+<li><strong>Proteins (Soy-Free)</strong></li>
+<li>Seitan (8 packs)</li>
+<li>Black Beans (Dry, 6 lbs)</li>
+<li>White Navy Beans &amp; Chickpeas</li>
+<li>Red Lentils</li>
+<li>Walnuts &amp; Pumpkin Seeds</li>
+<li><strong>Grains &amp; Warming Stores</strong></li>
+<li>Toasted Buckwheat (Kasha)</li>
+<li>Rye Groats &amp; Spelt</li>
+<li>Wild Rice &amp; Brown Rice</li>
+<li>Millet &amp; Steel-Cut Oats</li>
+<li>Whole Teff &amp; Amaranth</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Fresh Ginger Root</li>
+<li>Cinnamon Sticks</li>
+<li>Ground Turmeric</li>
+<li>Unsweetened Plant Milk</li>
+<li>Medjool Dates (1 box)</li>
+<li>Stone-Ground Tahini</li>
+<li>Pink Rock Salt</li>
+<li>Walnuts (for Truffles)</li>
+<li>Apples (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m2" data-month="2" hidden>
+<div class="month-eyebrow">Feb &middot; Winter Quarter</div>
+<h2 class="month-title">The Late Thaw &amp; Ascending Qi <span style="font-size:.7em;opacity:.7">(Early Wood)</span></h2>
+<p class="month-intro">WEEKS 45-48 • THE LATE THAW &amp; WHISPERING WOOD • ASCENDING QI TRANSITION Late February and early March in New England bring the first stirrings beneath the snow. While sub-freezing mornings persist, midday solar angle steepens. We maintain deep Kidney support with root vegetables while introducing early pungent scallions, sprouts, and lemon zest to gently awaken Liver Qi for the coming spring cycle.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Buckwheat w/ Walnuts &amp; Maple</td>
+<td>Wild Rice, Roasted Beets, Black Beans</td>
+<td>Millet, Sautéed Scallions, Seitan</td>
+<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Warm Steel-Cut Oats w/ Lemon Zest &amp; Maple</td>
+<td>Brown Rice, Steamed Spinach, White Beans</td>
+<td>Buckwheat, Steamed Broccoli, Seitan</td>
+<td>Ginger-Lemon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Warm Millet w/ Pumpkin Seeds &amp; Ginger</td>
+<td>Wild Rice, Roasted Carrots, Chickpeas</td>
+<td>Quinoa, Braised Kale, Black Beans</td>
+<td>Fennel &amp; Mint Brew</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Savory Teff w/ Garlic &amp; Fresh Scallions</td>
+<td>Buckwheat, Braised Cabbage, Seitan</td>
+<td>Brown Rice, Spinach, White Navy Beans</td>
+<td>Stewed Apples w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Amaranth w/ Walnuts &amp; Lemon Zest</td>
+<td>Wild Rice, Early Spring Greens, Chickpeas</td>
+<td>Steel-Cut Oats (Savory), Broccoli, Seitan</td>
+<td>CCF Brew w/ Lemon</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Warm Cornmeal Porridge w/ Walnut Butter</td>
+<td>Brown Rice, Roasted Beets, Black Beans</td>
+<td>Millet, Mustard Greens, Seitan</td>
+<td>Dandelion Root &amp; Ginger Brew</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Quinoa w/ Ground Flax &amp; Cardamom</td>
+<td>Wild Rice, Carrots &amp; Garlic, White Beans</td>
+<td>Lentil &amp; Beet Stew over Buckwheat Groats</td>
+<td>Ginger-Lemon Brew w/ Cardamom</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">Late Thaw Blood-Root &amp; Scallion Stir-Fry</div>
+      <div class="recipe-trinity">Buckwheat (Grain) + Beets &amp; Early Scallions (Root/Pungent Green) + Black Beans (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
+      <div class="recipe-steps">1. Dice roasted winter storage beets into thin half-moons. 2. Sauté scallions (spring onions) and garlic in olive oil until sweet and fragrant. 3. Add simmered black beans and a touch of lemon zest to invigorate dormant Qi. 4. Serve over steamed buckwheat. This dish bridges Water (storage) and Wood (spring ascending growth).</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Produce (Bridge &amp; Awakening)</strong></li>
+<li>Red Beets &amp; Carrots (6 lbs each)</li>
+<li>Fresh Scallions / Green Onions (6 bunches)</li>
+<li>Spinach &amp; Early Greenhouse Greens</li>
+<li>Storage Cabbage &amp; Broccoli</li>
+<li>Fresh Lemons (for sour Qi wake-up)</li>
+<li>Garlic &amp; Fresh Ginger Root</li>
+<li><strong>Proteins (Soy-Free)</strong></li>
+<li>Seitan (8 packs)</li>
+<li>Black Beans (Dry, 4 lbs)</li>
+<li>White Navy Beans &amp; Chickpeas</li>
+<li>Red Lentils</li>
+<li>New England Walnuts &amp; Pumpkin Seeds</li>
+<li><strong>Grains &amp; Bridge Stores</strong></li>
+<li>Buckwheat Groats &amp; Millet</li>
+<li>Wild Rice &amp; Brown Rice</li>
+<li>Steel-Cut Oats &amp; Quinoa</li>
+<li>Whole Teff &amp; Amaranth</li>
+<li>Spelt &amp; Stoneground Cornmeal</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Cumin, Coriander &amp; Fennel Seeds</li>
+<li>Fresh Ginger Root</li>
+<li>Lemons</li>
+<li>Fresh Mint</li>
+<li>Dandelion Root Tea</li>
+<li>Cardamom Pods</li>
+<li>Apples (for Seals)</li>
+</ul>
+    </div>
+<div class="gap-note"><strong>The Haligric Integration: Grounding the Northern Circle</strong> — In the New England bioregion, longevity and vitality depend on rhythmic consistency against drastic seasonal swings. When winter howling winds rattle your window frames, nourish the Kidney root with black beans, buckwheat, and dulse. When the short, brilliant summer arrives, celebrate with native sweet corn, blueberries, and summer squash without abandoning the Warm Rising morning anchor. By holding true to the One Grain + One Green + One Protein Tetralty, your internal fire remains steady through every gale and thaw.</div>
+</section>
+
+  <section class="month-panel" id="m3" data-month="3" hidden>
+<div class="month-eyebrow">Mar &middot; Spring Quarter</div>
 <h2 class="month-title">The Mud Season &amp; Thaw <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
 <p class="month-intro">WEEKS 1–4: EARLY SPRING NORTH ATLANTIC ALIGNMENT March in New England is &#x27;The Mud Season.&#x27; As the frozen ground thaws and snowmelt runs off the hills, the energy shifts into the Wood Phase. To maintain Haligricity, we focus on Smoothing the Liver Qi and Clearing Winter Dampness. We use sweet overwintered parsnips, pungent leeks and bitter dandelion greens to wake the body gently from the long freeze.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -230,8 +447,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m2" data-month="2" hidden>
-<div class="month-eyebrow">Feb &middot; Spring Quarter</div>
+  <section class="month-panel" id="m4" data-month="4" hidden>
+<div class="month-eyebrow">Apr &middot; Spring Quarter</div>
 <h2 class="month-title">The Maple Run &amp; Rising Sap <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
 <p class="month-intro">WEEKS 5-8 • THE MAPLE RUN &amp; RISING SAP • ACTIVE WOOD PHASE As northern nights freeze and days warm, the sugar maples run. The Earth pushes fluids vigorously upward. We introduce wild fiddlehead ferns, early watercress, pea tendrils, and pungent chives to break stagnant winter fats, using small drops of pure grade-A amber syrup for energetic rising.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -243,49 +460,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">5/12/19/26</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Spelt w/ Dried Cherries &amp; Maple</td>
 <td>Millet, Sautéed Fiddleheads, Red Lentils</td>
 <td>Black Rice, Seitan, Steamed Watercress</td>
 <td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
 </tr>
 <tr>
-<td class="tri-day">6/13/20/27</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Savory Oats w/ Chives &amp; Garlic</td>
 <td>Wild Rice, Pea Tendrils, Chickpeas</td>
 <td>Farro, Sautéed Spring Leeks, White Beans</td>
 <td>Ginger-Lemon Brew</td>
 </tr>
 <tr>
-<td class="tri-day">7/14/21/28</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Apple Compote</td>
 <td>Quinoa, Steamed Spinach, Seitan</td>
 <td>Barley, Fiddleheads, Kidney Beans</td>
 <td>Fennel &amp; Mint Brew</td>
 </tr>
 <tr>
-<td class="tri-day">8/15/22/29</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Warm Amaranth w/ Walnuts &amp; Nutmeg</td>
 <td>Brown Rice, Asparagus, Red Lentils</td>
 <td>Wild Rice, Bok Choy, Chickpea Mash</td>
 <td>Stewed Rhubarb w/ Ginger</td>
 </tr>
 <tr>
-<td class="tri-day">9/16/23/30</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Pumpkin Seeds</td>
 <td>Barley, Pea Shoots, White Navy Beans</td>
 <td>Rye Groats, Broccoli Rabe, Seitan</td>
 <td>CCF Brew w/ Lemon</td>
 </tr>
 <tr>
-<td class="tri-day">10/17/24/31</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Teff w/ Blueberries &amp; Cinnamon</td>
 <td>Buckwheat, Swiss Chard, Kidney Beans</td>
 <td>Quinoa, Spring Chives, Red Lentils</td>
 <td>Dandelion Root &amp; Ginger Brew</td>
 </tr>
 <tr>
-<td class="tri-day">11/18/25/32</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Savory Rye Porridge w/ Parsley</td>
 <td>Farro, Dandelion Greens, Chickpeas</td>
 <td>Brown Rice, Watercress &amp; Scallions, Seitan</td>
@@ -333,8 +550,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m3" data-month="3" hidden>
-<div class="month-eyebrow">Mar &middot; Spring Quarter</div>
+  <section class="month-panel" id="m5" data-month="5" hidden>
+<div class="month-eyebrow">May &middot; Spring Quarter</div>
 <h2 class="month-title">The Verdant Emergence <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
 <p class="month-intro">WEEKS 9-12 • THE VERDANT EMERGENCE • WOOD TO FIRE INTEGRATION Late May and early June bring genuine warmth to New England. Lilacs bloom, asparagus peaks in the river valleys, and sugar snap peas climb the trellises. We anchor the digestive center (Stomach/Spleen) with lighter grains like quinoa and amaranth while maintaining moderate warmth to prevent sudden coastal chill fatigue.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -346,49 +563,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">9/16/23/30</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Millet w/ Fresh Strawberries</td>
 <td>Quinoa, Sugar Snap Peas, Red Lentils</td>
 <td>Black Rice, Seitan, Steamed Chard</td>
 <td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
 </tr>
 <tr>
-<td class="tri-day">10/17/24/31</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Amaranth w/ Sunflower Seeds</td>
 <td>Brown Rice, Asparagus Spears, Chickpeas</td>
 <td>Millet, Sautéed Spinach, White Beans</td>
 <td>Ginger-Lemon Brew</td>
 </tr>
 <tr>
-<td class="tri-day">11/18/25/32</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Blueberry Mash</td>
 <td>Wild Rice, Baby Bok Choy, Seitan</td>
 <td>Quinoa, Tender Green Beans, Red Lentils</td>
 <td>Fennel &amp; Mint Brew</td>
 </tr>
 <tr>
-<td class="tri-day">12/19/26/33</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Oats w/ Garlic Scapes</td>
 <td>Barley, Radish Greens, Chickpea Mash</td>
 <td>Millet, Zucchini ribbons, Seitan</td>
 <td>Stewed Rhubarb w/ Ginger</td>
 </tr>
 <tr>
-<td class="tri-day">13/20/27/34</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Quinoa w/ Hemp &amp; Cinnamon</td>
 <td>Brown Rice, Steamed Broccoli, White Beans</td>
 <td>Steel-Cut Oats (Savory), Kale, Red Lentils</td>
 <td>CCF Brew w/ Lemon</td>
 </tr>
 <tr>
-<td class="tri-day">14/21/28/35</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Spelt Porridge w/ Maple Butter</td>
 <td>Wild Rice, Sugar Snap Peas, Seitan</td>
 <td>Quinoa, Summer Squash, Kidney Beans</td>
 <td>Dandelion Root &amp; Ginger Brew</td>
 </tr>
 <tr>
-<td class="tri-day">15/22/29/36</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Teff w/ Walnuts &amp; Ginger</td>
 <td>Buckwheat, Asparagus, Chickpeas</td>
 <td>Brown Rice, Collard Greens, Seitan</td>
@@ -436,10 +653,10 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m4" data-month="4" hidden>
-<div class="month-eyebrow">Apr &middot; Summer Quarter</div>
+  <section class="month-panel" id="m6" data-month="6" hidden>
+<div class="month-eyebrow">Jun &middot; Summer Quarter</div>
 <h2 class="month-title">The Coastal Bloom <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
-<p class="month-intro">WEEKS 13-16 • THE COASTAL BLOOM • EARLY FIRE PHASE July brings long northern daylight and warm maritime ocean breezes. We safeguard the Heart Fire and protect Yin fluids against dry summer winds and coastal humidity. Hydrating zucchini, crisp string beans, and sweet local strawberries are paired with cooling grains like millet and barley.</p>
+<p class="month-intro">WEEKS 13-16 • THE COASTAL BLOOM • EARLY FIRE PHASE June brings long northern daylight and warm maritime ocean breezes. We safeguard the Heart Fire and protect Yin fluids against dry summer winds and coastal humidity. Hydrating zucchini, crisp string beans, and sweet local strawberries are paired with cooling grains like millet and barley.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
 <div class="tri-table-wrap"><table class="tri-table"><thead><tr>
 <th>Day</th>
@@ -449,49 +666,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">13/20/27/34</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Millet w/ Poached Rhubarb &amp; Berries</td>
 <td>Quinoa, Yellow Squash, White Navy Beans</td>
 <td>Wild Rice, Seitan strips, Dandelion Greens</td>
 <td>Fennel &amp; Mint Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">14/21/28/35</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Amaranth w/ Hemp &amp; Cardamom</td>
 <td>Brown Rice, Green Beans, Red Lentils</td>
 <td>Millet, Steamed Spinach, Chickpeas</td>
 <td>Fresh Blueberries w/ Lime &amp; Mint</td>
 </tr>
 <tr>
-<td class="tri-day">15/22/29/36</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Blueberry Compote</td>
 <td>Quinoa, Steamed Bok Choy, Chickpeas</td>
 <td>Black Rice, Zucchini ribbons, Seitan</td>
 <td>Coriander-Seed Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">16/23/30/37</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Millet w/ Chopped Scallions</td>
 <td>Barley, Collard Greens, Kidney Beans</td>
 <td>Wild Rice, Sautéed Snap Peas, Red Lentils</td>
 <td>Rose &amp; Cardamom Brew (room temp)</td>
 </tr>
 <tr>
-<td class="tri-day">17/24/31/38</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Quinoa w/ Ground Flax &amp; Cinnamon</td>
 <td>Brown Rice, Tender String Beans, Seitan</td>
 <td>Steel-Cut Oats (Savory), Spinach, White Beans</td>
 <td>Fresh Strawberries w/ Mint</td>
 </tr>
 <tr>
-<td class="tri-day">18/25/32/39</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Teff w/ Sunflower Butter</td>
 <td>Quinoa, Summer Squash, Chickpeas</td>
 <td>Millet, Dandelion Greens, Red Lentils</td>
 <td>CCF Cooler w/ Lime</td>
 </tr>
 <tr>
-<td class="tri-day">19/26/33/40</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Buckwheat w/ Walnuts &amp; Maple</td>
 <td>Wild Rice, Swiss Chard, Seitan</td>
 <td>Lentil &amp; Green Bean Stew over Brown Rice</td>
@@ -540,8 +757,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m5" data-month="5" hidden>
-<div class="month-eyebrow">May &middot; Summer Quarter</div>
+  <section class="month-panel" id="m7" data-month="7" hidden>
+<div class="month-eyebrow">Jul &middot; Summer Quarter</div>
 <h2 class="month-title">The High Sun &amp; Mountain Bounty <span style="font-size:.7em;opacity:.7">(Fire / Earth Phase)</span></h2>
 <p class="month-intro">WEEKS 17-20 • THE HIGH SUN &amp; MOUNTAIN BOUNTY • PEAK FIRE &amp; EARTH BALANCE Late July through August brings high solar heat, wild Maine lowbush blueberries, sweet corn, and ripe field tomatoes. We maintain Stomach Fire with warm breakfasts while using sweet corn and summer cabbage to balance the spleen and replenish moisture depleted by the summer sun.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -553,49 +770,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">17/24/31/38</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Cornmeal Porridge w/ Wild Blueberries</td>
 <td>Quinoa, Roasted Sweet Corn, Chickpeas</td>
 <td>Wild Rice, Seitan, Sautéed Bell Peppers</td>
 <td>Spiced Blueberry Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">18/25/32/39</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Millet w/ Pumpkin Seeds &amp; Peach</td>
 <td>Brown Rice, Steamed Corn &amp; Chard, Red Lentils</td>
 <td>Millet, Collard Greens, White Beans</td>
 <td>Stewed Strawberries w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">19/26/33/40</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Quinoa w/ Hemp &amp; Blackberry Mash</td>
 <td>Barley, Heirloom Tomato Stew, Seitan</td>
 <td>Wild Rice, Zucchini, Kidney Beans</td>
 <td>Baked Cinnamon Blueberries</td>
 </tr>
 <tr>
-<td class="tri-day">20/27/34/41</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Oats w/ Summer Savory Herbs</td>
 <td>Millet, Green Beans, Red Lentils</td>
 <td>Brown Rice, Sweet Corn &amp; Scallions, Seitan</td>
 <td>Cardamom-Stewed Peaches</td>
 </tr>
 <tr>
-<td class="tri-day">21/28/35/42</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Sunflower Seeds</td>
 <td>Quinoa, Sautéed Bell Peppers, White Beans</td>
 <td>Steel-Cut Oats (Savory), Spinach, Chickpeas</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">22/29/36/43</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Buckwheat w/ Blueberries &amp; Walnuts</td>
 <td>Brown Rice, Sautéed Cabbage, Red Lentils</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>Spiced Strawberry Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">23/30/37/44</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Teff w/ Chia &amp; Cardamom</td>
 <td>Wild Rice, Corn &amp; Snap Beans, Chickpeas</td>
 <td>Lentil &amp; Sweet Corn Chowder over Quinoa</td>
@@ -644,8 +861,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m6" data-month="6" hidden>
-<div class="month-eyebrow">Jun &middot; Summer Quarter</div>
+  <section class="month-panel" id="m8" data-month="8" hidden>
+<div class="month-eyebrow">Aug &middot; Summer Quarter</div>
 <h2 class="month-title">The Late Ripening <span style="font-size:.7em;opacity:.7">(Earth Transition)</span></h2>
 <p class="month-intro">WEEKS 21-24 • THE LATE RIPENING • EARTH TRANSITION PHASE Late August signals the turning point. Fog rolls over the rocky coastline at night, and goldenrod blankets the hillsides. Governed by the Earth Element in traditional medicine, this period requires drying excess dampness with barley and millet while preparing the body for the crisp winds of autumn.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -657,49 +874,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">21/28/35/42</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Millet w/ Ripe Blackberries</td>
 <td>Barley, Steamed Green Beans, White Beans</td>
 <td>Wild Rice, Seitan, Braised Kale</td>
 <td>Spiced Blueberry Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">22/29/36/43</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Amaranth w/ Hemp &amp; Cinnamon</td>
 <td>Quinoa, Sweet Corn &amp; Scallions, Chickpeas</td>
 <td>Millet, Green Beans, Red Lentils</td>
 <td>Stewed Strawberries w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">23/30/37/44</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Quinoa w/ Concord Grapes</td>
 <td>Brown Rice, Sweet Peppers, White Beans</td>
 <td>Wild Rice, Steamed Chard, Seitan</td>
 <td>Baked Cinnamon Blueberries</td>
 </tr>
 <tr>
-<td class="tri-day">24/31/38/45</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Buckwheat w/ Parsley &amp; Dulse</td>
 <td>Millet, Summer Squash, Red Lentils</td>
 <td>Barley, Sautéed Spinach, Seitan</td>
 <td>Cardamom-Stewed Peaches</td>
 </tr>
 <tr>
-<td class="tri-day">25/32/39/46</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Teff w/ Sunflower Seeds</td>
 <td>Quinoa, Braised Cabbage, Chickpeas</td>
 <td>Steel-Cut Oats (Savory), Kale, White Beans</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">26/33/40/47</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Porridge w/ Walnuts</td>
 <td>Brown Rice, Snap Peas &amp; Peppers, Seitan</td>
 <td>Wild Rice, Swiss Chard, Kidney Beans</td>
 <td>Spiced Strawberry Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">27/34/41/48</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Steel-Cut Oats w/ Blueberries</td>
 <td>Barley, Collard Greens, Red Lentils</td>
 <td>Lentil &amp; Squash Chowder over Warm Millet</td>
@@ -748,8 +965,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m7" data-month="7" hidden>
-<div class="month-eyebrow">Jul &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m9" data-month="9" hidden>
+<div class="month-eyebrow">Sep &middot; Autumn Quarter</div>
 <h2 class="month-title">The Orchard Frost <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">WEEKS 25-28 • THE ORCHARD FROST • EARLY METAL &amp; LUNG PHASE September brings crisp morning frost across the orchards of Vermont, New Hampshire, and Massachusetts. In TCM, Autumn is ruled by the Metal Element, governing the Lungs and Large Intestine. We counter crisp dry air with moistening apples, pears, daikon radishes, and root vegetables to protect mucous membranes and steady the breath.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -761,49 +978,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">25/32/39/46</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Steel-Cut Oats w/ McIntosh Apples &amp; Cinnamon</td>
 <td>Wild Rice, Roasted Delicata Squash, Red Lentils</td>
 <td>Millet, Seitan strips, Sautéed Radishes</td>
 <td>Spiced Apple Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">26/33/40/47</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Millet w/ Concord Grape Mash</td>
 <td>Brown Rice, Steamed Kale, White Beans</td>
 <td>Quinoa, Braised Cabbage, Seitan</td>
 <td>Stewed Concord Grapes w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">27/34/41/48</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Amaranth w/ Walnuts &amp; Ginger</td>
 <td>Buckwheat, Roasted Carrots, Chickpeas</td>
 <td>Wild Rice, Spinach, Red Lentils</td>
 <td>Baked Cinnamon Apples</td>
 </tr>
 <tr>
-<td class="tri-day">28/35/42/49</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Thyme</td>
 <td>Millet, Delicata Squash, Seitan</td>
 <td>Brown Rice, Turnip Greens, White Beans</td>
 <td>Cardamom-Stewed Cranberries</td>
 </tr>
 <tr>
-<td class="tri-day">29/36/43/50</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Quinoa w/ Sliced Pears &amp; Flax</td>
 <td>Wild Rice, Bok Choy, Chickpeas</td>
 <td>Steel-Cut Oats (Savory), Kale, Seitan</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">30/37/44/51</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Buckwheat w/ Pumpkin Seeds</td>
 <td>Brown Rice, Sweet Peppers, Red Lentils</td>
 <td>Millet, Swiss Chard, White Beans</td>
 <td>Spiced Concord Grape Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">31/38/45/52</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Cornmeal Porridge w/ Baked Apples</td>
 <td>Quinoa, Delicata Squash, Chickpeas</td>
 <td>Lentil &amp; Daikon Radish Stew over Brown Rice</td>
@@ -852,8 +1069,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m8" data-month="8" hidden>
-<div class="month-eyebrow">Aug &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m10" data-month="10" hidden>
+<div class="month-eyebrow">Oct &middot; Autumn Quarter</div>
 <h2 class="month-title">The Crimson Canopy &amp; Gathering <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">WEEKS 29-32 • THE CRIMSON CANOPY • METAL GATHERING &amp; JING BUILDING October displays the peak foliage of northern hardwoods. As leaves drop, biological energy moves deep into roots and tree sap retreats underground. We mimic nature by consolidating our &quot;Jing&quot; (deep life essence) with butternut squash, purple-top turnips, local cranberries, and hearty walnuts.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -865,49 +1082,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">29/36/43/50</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Steel-Cut Oats w/ Cranberries &amp; Walnuts</td>
 <td>Wild Rice, Roasted Turnips, Seitan</td>
 <td>Millet, Steamed Broccoli, Red Lentils</td>
 <td>Spiced Apple Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">30/37/44/51</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Millet w/ Pure Maple &amp; Pumpkin Seeds</td>
 <td>Brown Rice, Butternut Squash, White Beans</td>
 <td>Quinoa, Steamed Spinach, Seitan</td>
 <td>Stewed Concord Grapes w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">31/38/45/52</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Amaranth w/ Baked Apple &amp; Nutmeg</td>
 <td>Buckwheat, Steamed Broccoli, Chickpeas</td>
 <td>Wild Rice, Braised Kale, Red Lentils</td>
 <td>Baked Cinnamon Apples</td>
 </tr>
 <tr>
-<td class="tri-day">32/39/46/53</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic, Onion &amp; Black Pepper</td>
 <td>Millet, Butternut Squash, Seitan</td>
 <td>Brown Rice, Turnip Greens, White Beans</td>
 <td>Cardamom-Stewed Cranberries</td>
 </tr>
 <tr>
-<td class="tri-day">33/40/47/54</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Quinoa w/ Stewed Pears</td>
 <td>Wild Rice, Sautéed Cabbage, Chickpeas</td>
 <td>Steel-Cut Oats (Savory), Broccoli, Seitan</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">34/41/48/55</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Buckwheat w/ Flax &amp; Cinnamon</td>
 <td>Brown Rice, Roasted Turnips, Red Lentils</td>
 <td>Millet, Swiss Chard, White Beans</td>
 <td>Spiced Concord Grape Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">35/42/49/56</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Cornmeal Porridge w/ Walnut Butter</td>
 <td>Quinoa, Roasted Squash, Chickpeas</td>
 <td>Lentil &amp; Broccoli Stew over Brown Rice</td>
@@ -956,8 +1173,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m9" data-month="9" hidden>
-<div class="month-eyebrow">Sep &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m11" data-month="11" hidden>
+<div class="month-eyebrow">Nov &middot; Autumn Quarter</div>
 <h2 class="month-title">Root Cellar Solidification <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">WEEKS 33-36 • THE ROOT CELLAR SOLIDIFICATION • INTERIORITY PHASE November strips the trees bare. Flurries dust the higher elevations, and the ground hardens with overnight freezes. We transition fully to root cellar staples: sugar pumpkins, storage cabbage, beets, and warming spices like ginger, black pepper, and rosemary to stimulate circulation as temperatures plummet.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -969,49 +1186,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">33/40/47/54</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Millet w/ Walnuts &amp; Stewed Cranberries</td>
 <td>Wild Rice, Roasted Sugar Pumpkin, Red Lentils</td>
 <td>Brown Rice, Seitan, Braised Green Cabbage</td>
 <td>Spiced Apple Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">34/41/48/55</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Buckwheat w/ Baked Apple &amp; Cloves</td>
 <td>Quinoa, Steamed Broccoli, White Beans</td>
 <td>Millet, Kale, Seitan Medallions</td>
 <td>Stewed Concord Grapes w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">35/42/49/56</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Amaranth w/ Pumpkin Seeds &amp; Ginger</td>
 <td>Buckwheat, Winter Squash, Chickpeas</td>
 <td>Wild Rice, Sautéed Spinach, Red Lentils</td>
 <td>Baked Cinnamon Apples</td>
 </tr>
 <tr>
-<td class="tri-day">36/43/50/57</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic, Rosemary &amp; Black Pepper</td>
 <td>Millet, Roasted Pumpkin, Seitan</td>
 <td>Brown Rice, Steamed Broccoli, White Beans</td>
 <td>Cardamom-Stewed Cranberries</td>
 </tr>
 <tr>
-<td class="tri-day">37/44/51/58</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Steel-Cut Oats w/ Baked Pears &amp; Cardamom</td>
 <td>Wild Rice, Braised Cabbage, Chickpeas</td>
 <td>Steel-Cut Oats (Savory), Kale, Seitan</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">38/45/52/59</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Porridge w/ Walnut Butter</td>
 <td>Brown Rice, Roasted Squash, Red Lentils</td>
 <td>Millet, Swiss Chard, White Beans</td>
 <td>Spiced Concord Grape Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">39/46/53/60</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Flax &amp; Nutmeg</td>
 <td>Buckwheat, Steamed Broccoli, Chickpeas</td>
 <td>Lentil &amp; Cabbage Stew over Hearty Wild Rice</td>
@@ -1060,8 +1277,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m10" data-month="10" hidden>
-<div class="month-eyebrow">Oct &middot; Winter Quarter</div>
+  <section class="month-panel" id="m12" data-month="12" hidden>
+<div class="month-eyebrow">Dec &middot; Winter Quarter</div>
 <h2 class="month-title">Deep Maritime Cold <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
 <p class="month-intro">WEEKS 37-40 • DEEP MARITIME COLD • EARLY WATER ELEMENT &amp; KIDNEYS December brings sub-freezing temperatures, maritime sleet, and early dark afternoons. In TCM, this begins the Water Element phase, which governs the Kidneys and the skeletal system. We use warming buckwheat, dark black beans, and mineral-packed Maine sea greens (dulse and kelp) to fortify bone density and preserve internal Yang.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1073,49 +1290,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">37/44/51/58</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Buckwheat w/ Walnuts &amp; Dried Cranberries</td>
 <td>Wild Rice, Roasted Rutabaga, Black Beans</td>
 <td>Millet, Steamed Kale &amp; Dulse, Seitan</td>
 <td>Jing Truffle (Date &amp; Tahini)</td>
 </tr>
 <tr>
-<td class="tri-day">38/45/52/59</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Steel-Cut Oats w/ Apple Compote</td>
 <td>Brown Rice, Spinach, White Navy Beans</td>
 <td>Buckwheat, Steamed Broccoli, Seitan</td>
 <td>Date &amp; Walnut Truffle</td>
 </tr>
 <tr>
-<td class="tri-day">39/46/53/60</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Pumpkin Seeds &amp; Ginger</td>
 <td>Wild Rice, Roasted Carrots, Chickpeas</td>
 <td>Quinoa, Braised Collards, Black Beans</td>
 <td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
 </tr>
 <tr>
-<td class="tri-day">40/47/54/61</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Black Pepper</td>
 <td>Buckwheat, Braised Cabbage, Seitan</td>
 <td>Brown Rice, Sautéed Spinach, White Beans</td>
 <td>Jing Truffle w/ Ginger</td>
 </tr>
 <tr>
-<td class="tri-day">41/48/55/62</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Walnuts &amp; Cinnamon</td>
 <td>Wild Rice, Kale &amp; Carrots, Chickpeas</td>
 <td>Steel-Cut Oats (Savory), Broccoli, Seitan</td>
 <td>Ginger-Cinnamon Brew</td>
 </tr>
 <tr>
-<td class="tri-day">42/49/56/63</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Porridge w/ Walnut Butter</td>
 <td>Brown Rice, Roasted Rutabaga, Black Beans</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>Date &amp; Tahini Truffle w/ Pink Salt</td>
 </tr>
 <tr>
-<td class="tri-day">43/50/57/64</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Flax &amp; Nutmeg</td>
 <td>Wild Rice, Carrots &amp; Garlic, White Beans</td>
 <td>Lentil &amp; Rutabaga Stew over Warm Buckwheat</td>
@@ -1163,215 +1380,6 @@
 <li>Apples (for Seals)</li>
 </ul>
     </div>
-</section>
-
-  <section class="month-panel" id="m11" data-month="11" hidden>
-<div class="month-eyebrow">Nov &middot; Winter Quarter</div>
-<h2 class="month-title">Nor&#x27;easter Chill &amp; Frozen Soil <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
-<p class="month-intro">WEEKS 41-44 • NOR&#x27;EASTER CHILL &amp; FROZEN SOIL • DEEP WATER &amp; BONE HEALTH January brings howling blizzards and sub-zero wind chills. The earth is locked under hard ice. Our practice focuses entirely on &#x27;Warming the Kidneys&#x27; and &#x27;Steeling the Bones.&#x27; Deep red beets build rich red blood cells, hearty black beans fortify essence, and high-calcium winter greens protect skeletal integrity.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">41/48/55/62</td>
-<td>Warm Buckwheat w/ Walnuts &amp; Pure Maple</td>
-<td>Wild Rice, Roasted Red Beets, Black Beans</td>
-<td>Millet, Braised Collards, Seitan</td>
-<td>Jing Truffle (Date &amp; Tahini)</td>
-</tr>
-<tr>
-<td class="tri-day">42/49/56/63</td>
-<td>Warm Steel-Cut Oats w/ Stewed Cranberries</td>
-<td>Brown Rice, Roasted Parsnips, White Beans</td>
-<td>Buckwheat, Steamed Broccoli, Seitan</td>
-<td>Date &amp; Walnut Truffle</td>
-</tr>
-<tr>
-<td class="tri-day">43/50/57/64</td>
-<td>Warm Millet w/ Pumpkin Seeds &amp; Cinnamon</td>
-<td>Wild Rice, Roasted Carrots, Chickpeas</td>
-<td>Quinoa, Steamed Kale, Black Beans</td>
-<td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
-</tr>
-<tr>
-<td class="tri-day">44/51/58/65</td>
-<td>Savory Teff w/ Garlic, Ginger &amp; Sea Salt</td>
-<td>Buckwheat, Braised Cabbage, Seitan</td>
-<td>Brown Rice, Spinach, White Navy Beans</td>
-<td>Jing Truffle w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">45/52/59/66</td>
-<td>Warm Amaranth w/ Walnuts &amp; Cardamom</td>
-<td>Wild Rice, Steamed Collards, Chickpeas</td>
-<td>Steel-Cut Oats (Savory), Broccoli, Seitan</td>
-<td>Ginger-Cinnamon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">46/53/60/67</td>
-<td>Warm Cornmeal Porridge w/ Walnut Butter</td>
-<td>Brown Rice, Roasted Beets, Black Beans</td>
-<td>Millet, Mustard Greens, Seitan</td>
-<td>Date &amp; Tahini Truffle w/ Pink Salt</td>
-</tr>
-<tr>
-<td class="tri-day">47/54/61/68</td>
-<td>Warm Quinoa w/ Ground Flax &amp; Nutmeg</td>
-<td>Wild Rice, Parsnips &amp; Garlic, White Beans</td>
-<td>Lentil &amp; Roasted Beet Stew over Buckwheat</td>
-<td>Warm Spiced Apples</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">Deep Red Blood-Builder: Roasted Beets &amp; Black Beans</div>
-      <div class="recipe-trinity">Buckwheat Groats (Grain) + Roasted Red Beets &amp; Greens (Root/Green) + Black Beans (Protein) + Jing Truffle (Date &amp; Tahini) (Seal)</div>
-      <div class="recipe-steps">1. Roast whole unpeeled beets wrapped tightly until fork-tender; slip skins off and dice into jewel cubes. 2. Simmer black beans with minced ginger, garlic, and a pinch of allspice. 3. Toss with roasted beets and serve hot over buckwheat kasha. This formula directly builds hemoglobin and protects internal warmth during blizzards.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Produce (Deep Root Store)</strong></li>
-<li>Red Beets &amp; Golden Beets (8 lbs)</li>
-<li>Winter Parsnips &amp; Carrots (6 lbs)</li>
-<li>Collard Greens &amp; Curly Kale (8 bunches)</li>
-<li>Mustard Greens &amp; Green Cabbage</li>
-<li>Cape Cod Cranberries (Frozen or fresh)</li>
-<li>Ginger Root, Garlic &amp; Onions</li>
-<li><strong>Proteins (Soy-Free)</strong></li>
-<li>Seitan (8 packs)</li>
-<li>Black Beans (Dry, 6 lbs)</li>
-<li>White Navy Beans &amp; Chickpeas</li>
-<li>Red Lentils</li>
-<li>Walnuts &amp; Pumpkin Seeds</li>
-<li><strong>Grains &amp; Warming Stores</strong></li>
-<li>Toasted Buckwheat (Kasha)</li>
-<li>Rye Groats &amp; Spelt</li>
-<li>Wild Rice &amp; Brown Rice</li>
-<li>Millet &amp; Steel-Cut Oats</li>
-<li>Whole Teff &amp; Amaranth</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Fresh Ginger Root</li>
-<li>Cinnamon Sticks</li>
-<li>Ground Turmeric</li>
-<li>Unsweetened Plant Milk</li>
-<li>Medjool Dates (1 box)</li>
-<li>Stone-Ground Tahini</li>
-<li>Pink Rock Salt</li>
-<li>Walnuts (for Truffles)</li>
-<li>Apples (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m12" data-month="12" hidden>
-<div class="month-eyebrow">Dec &middot; Winter Quarter</div>
-<h2 class="month-title">The Late Thaw &amp; Ascending Qi <span style="font-size:.7em;opacity:.7">(Early Wood)</span></h2>
-<p class="month-intro">WEEKS 45-48 • THE LATE THAW &amp; WHISPERING WOOD • ASCENDING QI TRANSITION Late February and early March in New England bring the first stirrings beneath the snow. While sub-freezing mornings persist, midday solar angle steepens. We maintain deep Kidney support with root vegetables while introducing early pungent scallions, sprouts, and lemon zest to gently awaken Liver Qi for the coming spring cycle.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">45/52/59/66</td>
-<td>Warm Buckwheat w/ Walnuts &amp; Maple</td>
-<td>Wild Rice, Roasted Beets, Black Beans</td>
-<td>Millet, Sautéed Scallions, Seitan</td>
-<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
-</tr>
-<tr>
-<td class="tri-day">46/53/60/67</td>
-<td>Warm Steel-Cut Oats w/ Lemon Zest &amp; Maple</td>
-<td>Brown Rice, Steamed Spinach, White Beans</td>
-<td>Buckwheat, Steamed Broccoli, Seitan</td>
-<td>Ginger-Lemon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">47/54/61/68</td>
-<td>Warm Millet w/ Pumpkin Seeds &amp; Ginger</td>
-<td>Wild Rice, Roasted Carrots, Chickpeas</td>
-<td>Quinoa, Braised Kale, Black Beans</td>
-<td>Fennel &amp; Mint Brew</td>
-</tr>
-<tr>
-<td class="tri-day">48/55/62/69</td>
-<td>Savory Teff w/ Garlic &amp; Fresh Scallions</td>
-<td>Buckwheat, Braised Cabbage, Seitan</td>
-<td>Brown Rice, Spinach, White Navy Beans</td>
-<td>Stewed Apples w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">49/56/63/70</td>
-<td>Warm Amaranth w/ Walnuts &amp; Lemon Zest</td>
-<td>Wild Rice, Early Spring Greens, Chickpeas</td>
-<td>Steel-Cut Oats (Savory), Broccoli, Seitan</td>
-<td>CCF Brew w/ Lemon</td>
-</tr>
-<tr>
-<td class="tri-day">50/57/64/71</td>
-<td>Warm Cornmeal Porridge w/ Walnut Butter</td>
-<td>Brown Rice, Roasted Beets, Black Beans</td>
-<td>Millet, Mustard Greens, Seitan</td>
-<td>Dandelion Root &amp; Ginger Brew</td>
-</tr>
-<tr>
-<td class="tri-day">51/58/65/72</td>
-<td>Warm Quinoa w/ Ground Flax &amp; Cardamom</td>
-<td>Wild Rice, Carrots &amp; Garlic, White Beans</td>
-<td>Lentil &amp; Beet Stew over Buckwheat Groats</td>
-<td>Ginger-Lemon Brew w/ Cardamom</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">Late Thaw Blood-Root &amp; Scallion Stir-Fry</div>
-      <div class="recipe-trinity">Buckwheat (Grain) + Beets &amp; Early Scallions (Root/Pungent Green) + Black Beans (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
-      <div class="recipe-steps">1. Dice roasted winter storage beets into thin half-moons. 2. Sauté scallions (spring onions) and garlic in olive oil until sweet and fragrant. 3. Add simmered black beans and a touch of lemon zest to invigorate dormant Qi. 4. Serve over steamed buckwheat. This dish bridges Water (storage) and Wood (spring ascending growth).</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Produce (Bridge &amp; Awakening)</strong></li>
-<li>Red Beets &amp; Carrots (6 lbs each)</li>
-<li>Fresh Scallions / Green Onions (6 bunches)</li>
-<li>Spinach &amp; Early Greenhouse Greens</li>
-<li>Storage Cabbage &amp; Broccoli</li>
-<li>Fresh Lemons (for sour Qi wake-up)</li>
-<li>Garlic &amp; Fresh Ginger Root</li>
-<li><strong>Proteins (Soy-Free)</strong></li>
-<li>Seitan (8 packs)</li>
-<li>Black Beans (Dry, 4 lbs)</li>
-<li>White Navy Beans &amp; Chickpeas</li>
-<li>Red Lentils</li>
-<li>New England Walnuts &amp; Pumpkin Seeds</li>
-<li><strong>Grains &amp; Bridge Stores</strong></li>
-<li>Buckwheat Groats &amp; Millet</li>
-<li>Wild Rice &amp; Brown Rice</li>
-<li>Steel-Cut Oats &amp; Quinoa</li>
-<li>Whole Teff &amp; Amaranth</li>
-<li>Spelt &amp; Stoneground Cornmeal</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Cumin, Coriander &amp; Fennel Seeds</li>
-<li>Fresh Ginger Root</li>
-<li>Lemons</li>
-<li>Fresh Mint</li>
-<li>Dandelion Root Tea</li>
-<li>Cardamom Pods</li>
-<li>Apples (for Seals)</li>
-</ul>
-    </div>
-<div class="gap-note"><strong>The Haligric Integration: Grounding the Northern Circle</strong> — In the New England bioregion, longevity and vitality depend on rhythmic consistency against drastic seasonal swings. When winter howling winds rattle your window frames, nourish the Kidney root with black beans, buckwheat, and dulse. When the short, brilliant summer arrives, celebrate with native sweet corn, blueberries, and summer squash without abandoning the Warm Rising morning anchor. By holding true to the One Grain + One Green + One Protein Tetralty, your internal fire remains steady through every gale and thaw.</div>
 </section>
 
   <footer>

@@ -3,7 +3,7 @@
   Title: Pacific Northwest Food Guide — Quick Access App
   Author: Hali Sarah Parsons (I.Q. Productionz / Haligricity)
   Date: 2026-11-11
-  Modified By: Claude (Cowork) — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: content rebuilt from the updated guide (all months complete, Tetralty).
+  Modified By: Claude (Cowork) — 2026-12-05: month tabs now show their real month (guide year starts in Mar); schedule day numbers reset to 1–28 each month; Calendar Decoder explains all four numbers. — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: content rebuilt from the updated guide (all months complete, Tetralty).
   Description: Installable quick-access app rendering the Pacific Northwest
   Haligric Yearly Meal Guide PDF as navigable month tabs (schedule + recipes
   + shopping list), generated from the source PDF via parse_guide.py.
@@ -105,7 +105,15 @@
     <summary>The Coastal Philosophy</summary>
     <p>The PNW Haligric Guide is calibrated for the specific metabolic demands of the Cascadia region. In an era of shifting global precipitation patterns, maintaining &quot;internal warmth&quot; against the persistent coastal mists and seasonal dampness is vital. This guide provide the circulatory support needed to prevent &quot;Cold-Damp&quot; stagnation in the body.</p>
     <h4>The Calendar Decoder</h4>
-    <p>Schedules are organized by date groups (e.g., 1/8/15/22). These represent the Day of the Week (e.g., every Monday).</p>
+    <p>Each row in a month&#x27;s 28-Day Schedule starts with four numbers. Those are the four days you eat that row&#x27;s meals &mdash; one day in each week of the month:</p>
+    <ul style="margin:6px 0 8px 20px;line-height:1.7;">
+      <li><strong>1st number</strong> &mdash; your day in <strong>Week 1</strong> (Days 1&ndash;7)</li>
+      <li><strong>2nd number</strong> &mdash; the same day in <strong>Week 2</strong> (Days 8&ndash;14)</li>
+      <li><strong>3rd number</strong> &mdash; the same day in <strong>Week 3</strong> (Days 15&ndash;21)</li>
+      <li><strong>4th number</strong> &mdash; the same day in <strong>Week 4</strong> (Days 22&ndash;28)</li>
+    </ul>
+    <p>Example: <strong>1/8/15/22</strong> means Day 1, Day 8, Day 15 and Day 22. The numbers are always 7 days apart, so they fall on the same weekday. If you start the month on a Monday, the 1/8/15/22 row is every Monday, 2/9/16/23 is every Tuesday, and so on through 7/14/21/28 (every Sunday).</p>
+    
     <p>Logic: Consistency is the antidote to environmental stress. By repeating the same Tetralty every Monday for a month, you reduce cognitive load and allow your biological clock to align with the regional Cascadia rhythm.</p>
     <h4>The Tetralty Formula</h4>
     <p>Every day is a Tetralty: One Grain + One Green + One Protein + One Digestive Seal. This four-fold structure mirrors the four pillars of Haligricity — Thinking, Feeling, Doing and Being — ensuring cellular satiety, elemental balance and metabolic equilibrium without digestive fatigue. In the PNW, we prioritize damp-leaching grains like Barley and pungent aromatics to ensure the coastal moisture does not settle in the joints or the respiratory system.</p>
@@ -127,8 +135,229 @@
     <button class="month-tab" onclick="showMonth(12, this)">Dec</button>
   </nav>
 
-  <section class="month-panel" id="m1" data-month="1" >
-<div class="month-eyebrow">Jan &middot; Spring Quarter</div>
+  <section class="month-panel" id="m1" data-month="1">
+<div class="month-eyebrow">Jan &middot; Winter Quarter</div>
+<h2 class="month-title">The Deep Saturation <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
+<p class="month-intro">WEEKS 41-44: PEAK WINTER COASTAL ALIGNMENT January in the PNW is &#x27;The Deep Saturation.&#x27; While the Solstice has passed, the cold-dampness is at its most invasive, often settling into the joints. We focus on Fanning the Digestive Fire and Warming the Kidney Yang. We use Pungent Garlic and Ginger to repel the damp-chill and continue with Black Beans to anchor the deep essence.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Rye w/ Ginger &amp; Frozen Berries</td>
+<td>Barley, Cabbage, Black Beans</td>
+<td>Wild Rice, Seitan, Garlic Spinach</td>
+<td>Jing Truffle (Date &amp; Tahini)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Savory Oats w/ Miso &amp; Green Onions</td>
+<td>Barley, Roasted Beets, Chickpeas</td>
+<td>Farro, Mustard Greens, Seitan</td>
+<td>Date &amp; Hazelnut Truffle</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Warm Buckwheat w/ Walnuts &amp; Dates</td>
+<td>Barley, Cabbage, Red Lentils</td>
+<td>Quinoa, Spinach, Black Beans</td>
+<td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Savory Teff w/ Garlic &amp; Kelp Flakes</td>
+<td>Barley, Leeks, Seitan</td>
+<td>Brown Rice, Cabbage, Chickpeas</td>
+<td>Jing Truffle w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Amaranth w/ Baked Apple &amp; Ginger</td>
+<td>Barley, Beets, Black Beans</td>
+<td>Wild Rice, Kale, Seitan</td>
+<td>Ginger-Cinnamon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Warm Cornmeal Mush w/ Pecans</td>
+<td>Barley, Cabbage, Red Lentils</td>
+<td>Millet, Swiss Chard, Seitan</td>
+<td>Date &amp; Tahini Truffle w/ Pink Salt</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Quinoa w/ Flax &amp; Cardamom</td>
+<td>Barley, Leeks, White Beans</td>
+<td>Lentil &amp; Root Stew over Rye</td>
+<td>Warm Spiced Apples</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">PNW Winter Tetralty: The &quot;Damp-Repeller&quot;</div>
+      <div class="recipe-trinity">Barley (Grain) + Cabbage (Green) + Black Beans (Protein) + Jing Truffle (Date &amp; Tahini) (Seal)</div>
+      <div class="recipe-steps">1. Sauté cabbage with a high ratio of fresh ginger and black pepper. 2. Stir in cooked black beans. 3. Serve over barley. In the peak PNW winter, the ginger &#x27;burns off&#x27; the external dampness while barley prevents it from settling internally.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">Blood-Warming Rye &amp; Ginger Breakfast</div>
+      <div class="recipe-steps">1. Cook rye flakes with fresh grated ginger. 2. Stir in frozen PNW berries (raspberries or blueberries) for a burst of antioxidants. Rye is the most warming of the grains, helping to push the blood to the extremities during the coastal chill.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Produce (Internal Warming &amp; Drying)</strong></li>
+<li>Cabbage (Green/Red - 10 lbs)</li>
+<li>Storage Beets &amp; Carrots (8 lbs total)</li>
+<li>Leeks &amp; Garlic (Bulk)</li>
+<li>Fresh Ginger Root (Bulk - 2 lbs)</li>
+<li>Frozen PNW Berries (4 lbs)</li>
+<li>Kale, Spinach, &amp; Mustard Greens</li>
+<li>Seaweed/Kelp Flakes (Essential)</li>
+<li><strong>Proteins (Soy-Free)</strong></li>
+<li>Seitan (8 packs)</li>
+<li>Black Beans (Dry - 8 lbs)</li>
+<li>Chickpeas &amp; Red Lentils</li>
+<li>Walnuts &amp; Pecans</li>
+<li>White Miso (Soy-free)</li>
+<li><strong>Grains &amp; Seeds</strong></li>
+<li>Barley (Primary damp-leaching grain)</li>
+<li>Rye &amp; Buckwheat (Primary warming grains)</li>
+<li>Farro &amp; Steel-Cut Oats</li>
+<li>Wild Rice, Millet, &amp; Quinoa</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Fresh Ginger Root</li>
+<li>Cinnamon Sticks</li>
+<li>Ground Turmeric</li>
+<li>Unsweetened Plant Milk</li>
+<li>Medjool Dates (1 box)</li>
+<li>Stone-Ground Tahini</li>
+<li>Pink Rock Salt</li>
+<li>Hazelnuts (for Truffles)</li>
+<li>Apples (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m2" data-month="2" hidden>
+<div class="month-eyebrow">Feb &middot; Winter Quarter</div>
+<h2 class="month-title">The Awakening <span style="font-size:.7em;opacity:.7">(Early Wood)</span></h2>
+<p class="month-intro">WEEKS 45-48: LATE WINTER COASTAL TRANSITION In the PNW, Month 12 is the &#x27;Spring Pivot.&#x27; The drizzle remains, but the energetic shift is undeniable. This schedule completes the Water Phase and pivots toward Early Wood. These Trinities are designed to stir the Liver Qi and clear the &#x27;Bone-Dampness&#x27; of the Cascadia winter, moving from the deep storage of winter into the upward momentum of spring.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Rye w/ Grated Ginger &amp; Lemon Zest</td>
+<td>Barley, Fresh Sprouts &amp; Leeks, Black Beans</td>
+<td>Wild Rice, Garlic Spinach, Seitan</td>
+<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Savory Oats w/ Miso, Parsley &amp; Green Onions</td>
+<td>Barley, Roasted Beets, Chickpeas</td>
+<td>Farro, Mustard Greens, Seitan</td>
+<td>Ginger-Lemon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Warm Buckwheat w/ Walnuts &amp; Dates</td>
+<td>Barley, Sautéed Mushrooms, Black Beans</td>
+<td>Quinoa, Steamed Spinach, Seitan</td>
+<td>Fennel &amp; Mint Brew</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Savory Teff w/ Minced Garlic &amp; Lemon Juice</td>
+<td>Barley, Fresh Sprouts, Seitan</td>
+<td>Brown Rice, Sautéed Cabbage, Chickpeas</td>
+<td>Stewed Apples w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Amaranth w/ Stewed Pears &amp; Ginger</td>
+<td>Barley, Beets, White Navy Beans</td>
+<td>Wild Rice, Kale, Seitan</td>
+<td>CCF Brew w/ Lemon</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Warm Cornmeal Mush w/ Toasted Pecans</td>
+<td>Barley, Mushrooms, Red Lentils</td>
+<td>Millet, Swiss Chard, Seitan</td>
+<td>Dandelion Root &amp; Ginger Brew</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Quinoa w/ Cardamom &amp; Flax Seeds</td>
+<td>Barley, Beets, Chickpeas</td>
+<td>Lentil, Root, &amp; Leek Stew over Rye</td>
+<td>Ginger-Lemon Brew w/ Cardamom</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">The Damp-Repeller: Barley &amp; Leeks</div>
+      <div class="recipe-trinity">Barley (Grain) + Leeks &amp; Sprouts (Green) + Black Beans (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
+      <div class="recipe-steps">1. Cook pearled barley. 2. Slice leeks and sauté slowly with garlic and ginger until soft and sweet. 3. Add cooked black beans and warm through. 4. Toss with fresh sprouts and serve over barley. To ensure the final coastal winter rains don&#x27;t settle into the joints, we use Barley as the anchor grain. Paired with pungent, warming Leeks, it moves the Qi through the lungs and liver, breaking up winter stagnation.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">The Blood-Mover: Parsley &amp; Lemon</div>
+      <div class="recipe-trinity">Wild Rice (Grain) + Garlic Spinach &amp; Parsley (Green) + Seitan (Protein) + Fennel &amp; Mint Brew (Seal)</div>
+      <div class="recipe-steps">1. Cook wild rice. 2. Sauté seitan medallions until golden. 3. Wilt spinach with plenty of garlic, then fold in a large handful of chopped fresh parsley. 4. Finish with a generous squeeze of lemon and serve over wild rice. Parsley acts as a blood-cleanser and Qi-mover, while the sourness of lemon helps the Liver Qi expand smoothly, shedding the heavy feeling of the long Northwest winter.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Produce (Stirring &amp; Draining)</strong></li>
+<li>Fresh Sprouts &amp; Leeks (Bulk)</li>
+<li>Storage Beets &amp; Carrots (8 lbs)</li>
+<li>PNW Mushrooms (Bulk)</li>
+<li>Fresh Parsley &amp; Cilantro</li>
+<li>Kale, Spinach, &amp; Mustard Greens</li>
+<li>Cabbage &amp; Swiss Chard</li>
+<li>Fresh Ginger &amp; Garlic</li>
+<li>Lemons &amp; Pears</li>
+<li><strong>Proteins (Soy-Free)</strong></li>
+<li>Seitan Medallions (8-10 packs)</li>
+<li>Black Beans (Dry/Jarred)</li>
+<li>Chickpeas &amp; Red Lentils</li>
+<li>White Navy Beans</li>
+<li>Walnuts, Pecans, &amp; Flax</li>
+<li>Soy-free White Miso</li>
+<li><strong>Grains &amp; Seeds</strong></li>
+<li>Barley (Primary Damp-Drainer)</li>
+<li>Rye &amp; Buckwheat (Warming)</li>
+<li>Wild Rice &amp; Brown Rice</li>
+<li>Farro, Teff, Amaranth, &amp; Oats</li>
+<li>Quinoa, Millet, &amp; Stone-Ground Cornmeal</li>
+<li>Dates &amp; Cardamom</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Cumin, Coriander &amp; Fennel Seeds</li>
+<li>Fresh Ginger Root</li>
+<li>Lemons</li>
+<li>Fresh Mint</li>
+<li>Dandelion Root Tea</li>
+<li>Cardamom Pods</li>
+<li>Apples (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m3" data-month="3" hidden>
+<div class="month-eyebrow">Mar &middot; Spring Quarter</div>
 <h2 class="month-title">The Rising Mist <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
 <p class="month-intro">WEEKS 1-4: COASTAL COLD-DAMP SPRING ALIGNMENT In the Pacific Northwest, March is characterized by &#x27;Cold-Dampness&#x27; and heavy overcast. To maintain Haligricity here, we focus on Drying Dampness and Warming the Yang. We use bitter Rhubarb and pungent Leeks to move the stagnant Liver Qi, while utilizing mushrooms and sea vegetables to support the mineral-rich needs of a low- sunlight environment.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -235,8 +464,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m2" data-month="2" hidden>
-<div class="month-eyebrow">Feb &middot; Spring Quarter</div>
+  <section class="month-panel" id="m4" data-month="4" hidden>
+<div class="month-eyebrow">Apr &middot; Spring Quarter</div>
 <h2 class="month-title">The Emerald Surge <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
 <p class="month-intro">WEEKS 5-8: MID-SPRING COASTAL DAMP ALIGNMENT April in the PNW is the height of the &#x27;Growing Pains&#x27; phase. While the Liver energy wants to explode upward, the lingering cold-damp air can create stagnation. To maintain Haligricity, we use bitter Rhubarb and Asparagus to drain excess dampness and move the Liver Qi, while keeping the digestive fire warm with Ginger and Rye.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -248,49 +477,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">5/12/19/26</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Rye Porridge w/ Rhubarb Compote</td>
 <td>Barley, Asparagus, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Spinach</td>
 <td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
 </tr>
 <tr>
-<td class="tri-day">6/13/20/27</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Buckwheat w/ Ginger &amp; Hemp</td>
 <td>Brown Rice, Radishes, Chickpeas</td>
 <td>Farro, Mustard Greens, Seitan</td>
 <td>Ginger-Lemon Brew</td>
 </tr>
 <tr>
-<td class="tri-day">7/14/21/28</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Sunflower Seeds</td>
 <td>Barley, Carrots, Red Lentils</td>
 <td>Quinoa, Bok Choy, White Beans</td>
 <td>Fennel &amp; Mint Brew</td>
 </tr>
 <tr>
-<td class="tri-day">8/15/22/29</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Steel-Cut Oats w/ Garlic &amp; Scallions</td>
 <td>Millet, Spinach, Seitan</td>
 <td>Brown Rice, Asparagus, Chickpeas</td>
 <td>Stewed Rhubarb w/ Ginger</td>
 </tr>
 <tr>
-<td class="tri-day">9/16/23/30</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Walnuts &amp; Dates</td>
 <td>Barley, Roasted Beets, White Beans</td>
 <td>Wild Rice, Mustard Greens, Seitan</td>
 <td>CCF Brew w/ Lemon</td>
 </tr>
 <tr>
-<td class="tri-day">10/17/24/31</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Seaweed Flakes</td>
 <td>Brown Rice, Radishes, Red Lentils</td>
 <td>Quinoa, Spinach, Seitan</td>
 <td>Dandelion Root &amp; Ginger Brew</td>
 </tr>
 <tr>
-<td class="tri-day">11/18/25/32</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Stewed Apples</td>
 <td>Barley, Carrots, Chickpeas</td>
 <td>Lentil &amp; Asparagus Stew over Rye</td>
@@ -344,8 +573,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m3" data-month="3" hidden>
-<div class="month-eyebrow">Mar &middot; Spring Quarter</div>
+  <section class="month-panel" id="m5" data-month="5" hidden>
+<div class="month-eyebrow">May &middot; Spring Quarter</div>
 <h2 class="month-title">The Verdant Bloom <span style="font-size:.7em;opacity:.7">(Transition)</span></h2>
 <p class="month-intro">WEEKS 9-12: LATE SPRING PNW LUSH PHASE May in the PNW is the &#x27;Green Explosion.&#x27; While the energy is rising, the coastal humidity can cause it to become stagnant. To maintain Haligricity, we focus on Smoothing the Liver Qi and Draining Residual Dampness. We use fresh Mint to move the stagnant energy and Snap Peas to keep the fluids circulating as the landscape reaches full bloom.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -357,49 +586,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">9/16/23/30</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Rye w/ Rhubarb &amp; Mint Compote</td>
 <td>Barley, Snap Peas, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Spinach</td>
 <td>Fennel &amp; Mint Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">10/17/24/31</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Buckwheat w/ Fresh Ginger &amp; Flax</td>
 <td>Brown Rice, Asparagus, Chickpeas</td>
 <td>Farro, Mustard Greens, Seitan</td>
 <td>Fresh Rhubarb w/ Lime &amp; Mint</td>
 </tr>
 <tr>
-<td class="tri-day">11/18/25/32</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Sunflower Seeds</td>
 <td>Barley, Spinach, Red Lentils</td>
 <td>Quinoa, Bok Choy, White Beans</td>
 <td>Coriander-Seed Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">12/19/26/33</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Steel-Cut Oats w/ Mint &amp; Scallions</td>
 <td>Millet, Snap Peas, Seitan</td>
 <td>Brown Rice, Spinach, Chickpeas</td>
 <td>Rose &amp; Cardamom Brew (room temp)</td>
 </tr>
 <tr>
-<td class="tri-day">13/20/27/34</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Walnuts &amp; Dates</td>
 <td>Barley, Bok Choy, Chickpeas</td>
 <td>Wild Rice, Mustard Greens, Seitan</td>
 <td>Fresh Strawberries w/ Mint</td>
 </tr>
 <tr>
-<td class="tri-day">14/21/28/35</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Kelp Flakes</td>
 <td>Brown Rice, Asparagus, Red Lentils</td>
 <td>Quinoa, Spinach, Seitan</td>
 <td>CCF Cooler w/ Lime</td>
 </tr>
 <tr>
-<td class="tri-day">15/22/29/36</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Stewed Apples &amp; Mint</td>
 <td>Barley, Snap Peas, Chickpeas</td>
 <td>Lentil &amp; Pea Stew over Rye</td>
@@ -453,8 +682,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m4" data-month="4" hidden>
-<div class="month-eyebrow">Apr &middot; Summer Quarter</div>
+  <section class="month-panel" id="m6" data-month="6" hidden>
+<div class="month-eyebrow">Jun &middot; Summer Quarter</div>
 <h2 class="month-title">The Solar Stillness <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
 <p class="month-intro">WEEKS 13-16: EARLY SUMMER COASTAL FIRE ALIGNMENT June in the PNW marks the transition into the &#x27;Fire Phase.&#x27; As the rain recedes and the &#x27;Junuary&#x27; clouds break, we focus on Nourishing the Heart and Maintaining Fluidity. We use bitter greens to clear heart-fire and red Strawberries to harmonize the Shen (spirit), ensuring the system expands with the daylight without overheating.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -466,49 +695,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">13/20/27/34</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Quinoa w/ Fresh Strawberries</td>
 <td>Millet, Summer Squash, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Kale</td>
 <td>Fennel &amp; Mint Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">14/21/28/35</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Steel-Cut Oats w/ Hemp Hearts</td>
 <td>Brown Rice, Snap Peas, Chickpeas</td>
 <td>Quinoa, Broccoli, Seitan</td>
 <td>Fresh Cherries w/ Lime &amp; Mint</td>
 </tr>
 <tr>
-<td class="tri-day">15/22/29/36</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Pumpkin Seeds</td>
 <td>Barley, Summer Squash, Red Lentils</td>
 <td>Buckwheat, Spinach, White Beans</td>
 <td>Coriander-Seed Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">16/23/30/37</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Parsley</td>
 <td>Millet, Kale, Seitan</td>
 <td>Brown Rice, Summer Squash, Chickpeas</td>
 <td>Rose &amp; Cardamom Brew (room temp)</td>
 </tr>
 <tr>
-<td class="tri-day">17/24/31/38</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Berries &amp; Mint</td>
 <td>Barley, Snap Peas, White Beans</td>
 <td>Quinoa, Mustard Greens, Seitan</td>
 <td>Fresh Blackberries w/ Mint</td>
 </tr>
 <tr>
-<td class="tri-day">18/25/32/39</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Walnuts</td>
 <td>Brown Rice, Broccoli, Red Lentils</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>CCF Cooler w/ Lime</td>
 </tr>
 <tr>
-<td class="tri-day">19/26/33/40</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Flax &amp; Cardamom</td>
 <td>Wild Rice, Snap Peas, Chickpeas</td>
 <td>Lentil &amp; Squash Stew over Quinoa</td>
@@ -561,8 +790,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m5" data-month="5" hidden>
-<div class="month-eyebrow">May &middot; Summer Quarter</div>
+  <section class="month-panel" id="m7" data-month="7" hidden>
+<div class="month-eyebrow">Jul &middot; Summer Quarter</div>
 <h2 class="month-title">The Golden Coast <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
 <p class="month-intro">WEEKS 17-20: PEAK SUMMER COASTAL FIRE ALIGNMENT July in the PNW is the &#x27;Great Expansion.&#x27; The rain has fully subsided, replaced by long days of mild heat. To maintain Haligricity, we focus on Nourishing the Heart Blood and Moistening the Lungs against the dry coastal breezes. We use bitter greens to drain excess fire and dark red Cherries to ground the spirit (Shen) during the peak daylight weeks.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -574,49 +803,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">17/24/31/38</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Quinoa w/ PNW Cherries</td>
 <td>Millet, Summer Squash, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Kale</td>
 <td>Fennel &amp; Mint Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">18/25/32/39</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Steel-Cut Oats w/ Raspberries</td>
 <td>Brown Rice, Green Beans, Chickpeas</td>
 <td>Quinoa, Broccoli, Seitan</td>
 <td>Fresh Cherries w/ Lime &amp; Mint</td>
 </tr>
 <tr>
-<td class="tri-day">19/26/33/40</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Sunflower Seeds &amp; Mint</td>
 <td>Barley, Summer Squash, Red Lentils</td>
 <td>Buckwheat, Spinach, White Beans</td>
 <td>Coriander-Seed Cooler</td>
 </tr>
 <tr>
-<td class="tri-day">20/27/34/41</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Parsley</td>
 <td>Millet, Green Beans, Seitan</td>
 <td>Brown Rice, Summer Squash, Chickpeas</td>
 <td>Rose &amp; Cardamom Brew (room temp)</td>
 </tr>
 <tr>
-<td class="tri-day">21/28/35/42</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Blueberries &amp; Mint</td>
 <td>Barley, Snap Peas, White Beans</td>
 <td>Quinoa, Mustard Greens, Seitan</td>
 <td>Fresh Blackberries w/ Mint</td>
 </tr>
 <tr>
-<td class="tri-day">22/29/36/43</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Walnuts</td>
 <td>Brown Rice, Broccoli, Red Lentils</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>CCF Cooler w/ Lime</td>
 </tr>
 <tr>
-<td class="tri-day">23/30/37/44</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Flax &amp; Cherries</td>
 <td>Wild Rice, Snap Peas, Chickpeas</td>
 <td>Lentil &amp; Squash Stew over Quinoa</td>
@@ -669,8 +898,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m6" data-month="6" hidden>
-<div class="month-eyebrow">Jun &middot; Summer Quarter</div>
+  <section class="month-panel" id="m8" data-month="8" hidden>
+<div class="month-eyebrow">Aug &middot; Summer Quarter</div>
 <h2 class="month-title">The Harvest Threshold <span style="font-size:.7em;opacity:.7">(Late Summer)</span></h2>
 <p class="month-intro">WEEKS 21-24: LATE SUMMER COASTAL ALIGNMENT August in the PNW is the &#x27;Golden Stabilization.&#x27; As the long days begin to shorten, we transition into the Earth Phase. We focus on Strengthening the Spleen and Nourishing the Fluids against the peak seasonal dryness. We use sweet Corn and Summer Squash to stabilize the center, while utilizing dark Berries to maintain blood quality as the energy shifts.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -682,49 +911,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">21/28/35/42</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Cornmeal Mush w/ Blueberries</td>
 <td>Millet, Summer Squash, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Chard</td>
 <td>Spiced Cherry Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">22/29/36/43</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Quinoa w/ Blackberries &amp; Flax</td>
 <td>Brown Rice, Green Beans, Chickpeas</td>
 <td>Quinoa, Broccoli, Seitan</td>
 <td>Stewed Blackberries w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">23/30/37/44</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Sunflower Seeds</td>
 <td>Buckwheat, Sweet Corn, Red Lentils</td>
 <td>Amaranth, Spinach, White Beans</td>
 <td>Baked Cinnamon Cherries</td>
 </tr>
 <tr>
-<td class="tri-day">24/31/38/45</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Bell Pepper</td>
 <td>Millet, Green Beans, Seitan</td>
 <td>Brown Rice, Summer Squash, Chickpeas</td>
 <td>Cardamom-Stewed Raspberries</td>
 </tr>
 <tr>
-<td class="tri-day">25/32/39/46</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Plums &amp; Walnuts</td>
 <td>Buckwheat, Cucumber, White Beans</td>
 <td>Quinoa, Mustard Greens, Seitan</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">26/33/40/47</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Walnuts</td>
 <td>Brown Rice, Broccoli, Red Lentils</td>
 <td>Millet, Swiss Chard, Seitan</td>
 <td>Spiced Blackberry Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">27/34/41/48</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Flax &amp; Cardamom</td>
 <td>Wild Rice, Sweet Corn, Chickpeas</td>
 <td>Lentil &amp; Squash Stew over Quinoa</td>
@@ -778,8 +1007,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m7" data-month="7" hidden>
-<div class="month-eyebrow">Jul &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m9" data-month="9" hidden>
+<div class="month-eyebrow">Sep &middot; Autumn Quarter</div>
 <h2 class="month-title">The Mist Return <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">WEEKS 25-28: EARLY AUTUMN COASTAL ALIGNMENT September in the PNW is &#x27;The Mist Return.&#x27; As the dry summer heat transitions into cooling coastal moisture, the Metal Phase begins. We focus on Supporting the Lung Qi and Drying Internal Dampness. We use Pungent Leeks to circulate Qi and stewed Pears to protect the Lung lining from the shifting air.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -791,49 +1020,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">25/32/39/46</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Amaranth w/ Stewed Pears</td>
 <td>Barley, Cauliflower, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Kale</td>
 <td>Spiced Pear Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">26/33/40/47</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Warm Steel-Cut Oats w/ Hemp Hearts</td>
 <td>Brown Rice, Leeks &amp; Garlic, Chickpeas</td>
 <td>Farro, Broccoli, Seitan</td>
 <td>Stewed Apples w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">27/34/41/48</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Sunflower Seeds</td>
 <td>Barley, Brussels Sprouts, Red Lentils</td>
 <td>Quinoa, Bok Choy, White Beans</td>
 <td>Baked Cinnamon Pears</td>
 </tr>
 <tr>
-<td class="tri-day">28/35/42/49</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Ginger &amp; Parsley</td>
 <td>Millet, Kale, Seitan</td>
 <td>Brown Rice, Cauliflower, Chickpeas</td>
 <td>Cardamom-Stewed Cranberries</td>
 </tr>
 <tr>
-<td class="tri-day">29/36/43/50</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Buckwheat w/ Walnuts &amp; Dates</td>
 <td>Barley, Leeks, White Beans</td>
 <td>Wild Rice, Mustard Greens, Seitan</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">30/37/44/51</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Flax</td>
 <td>Brown Rice, Cauliflower, Red Lentils</td>
 <td>Quinoa, Spinach, Seitan</td>
 <td>Spiced Apple Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">31/38/45/52</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Pears &amp; Cardamom</td>
 <td>Barley, Broccoli, Chickpeas</td>
 <td>Lentil &amp; Cauliflower Stew over Farro</td>
@@ -886,8 +1115,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m8" data-month="8" hidden>
-<div class="month-eyebrow">Aug &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m10" data-month="10" hidden>
+<div class="month-eyebrow">Oct &middot; Autumn Quarter</div>
 <h2 class="month-title">The Moss Descent <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">WEEKS 29-32: MID-AUTUMN COASTAL ALIGNMENT October in the PNW is the &#x27;Saturating Chill.&#x27; As the coastal air turns heavy with moisture, we focus on Drying the Middle and Shielding the Defensive Qi. We use Daikon and Barley to drain dampness and Miso to warm the interior against the rain.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -899,49 +1128,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">29/36/43/50</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Rye w/ Stewed Pears &amp; Ginger</td>
 <td>Barley, Delicata Squash, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Brussels</td>
 <td>Spiced Pear Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">30/37/44/51</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Savory Oats w/ Miso &amp; Leeks</td>
 <td>Barley, Daikon Radish, Chickpeas</td>
 <td>Farro, Kale &amp; Garlic, Seitan</td>
 <td>Stewed Apples w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">31/38/45/52</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Millet w/ Pumpkin Seeds</td>
 <td>Barley, Brussels Sprouts, Red Lentils</td>
 <td>Quinoa, Mustard Greens, Seitan</td>
 <td>Baked Cinnamon Pears</td>
 </tr>
 <tr>
-<td class="tri-day">32/39/46/53</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Warm Amaranth w/ Stewed Apples</td>
 <td>Barley, Delicata Squash, Seitan</td>
 <td>Brown Rice, Mushrooms, Chickpeas</td>
 <td>Cardamom-Stewed Cranberries</td>
 </tr>
 <tr>
-<td class="tri-day">33/40/47/54</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Buckwheat w/ Walnuts &amp; Ginger</td>
 <td>Barley, Mushrooms, White Beans</td>
 <td>Farro, Roasted Delicata, Red Lentils</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">34/41/48/55</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Savory Teff w/ Miso &amp; Scallions</td>
 <td>Barley, Kale &amp; Leeks, Seitan</td>
 <td>Wild Rice, Daikon, Chickpeas</td>
 <td>Spiced Apple Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">35/42/49/56</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Rye w/ Stewed Apples &amp; Cinnamon</td>
 <td>Barley, Brussels Sprouts, Chickpeas</td>
 <td>Miso Mushroom &amp; White Bean Stew over Barley</td>
@@ -997,8 +1226,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m9" data-month="9" hidden>
-<div class="month-eyebrow">Sep &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m11" data-month="11" hidden>
+<div class="month-eyebrow">Nov &middot; Autumn Quarter</div>
 <h2 class="month-title">The First Saturation <span style="font-size:.7em;opacity:.7">(Transition)</span></h2>
 <p class="month-intro">WEEKS 33-36: LATE AUTUMN COASTAL ALIGNMENT November in the PNW is &#x27;The Great Saturation.&#x27; As the rain becomes constant and the light fades, we focus on Expelling Cold-Damp and Fortifying the Kidney Yang. We use Kabocha squash to anchor the center and Pungent Garlic/Ginger to move the blood, ensuring the system doesn&#x27;t become waterlogged before the Winter Solstice.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1010,49 +1239,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">33/40/47/54</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Rye w/ Cranberries &amp; Ginger</td>
 <td>Barley, Kabocha Squash, White Beans</td>
 <td>Wild Rice, Seitan, Steamed Brussels</td>
 <td>Spiced Pear Anchor (Cinnamon &amp; Cardamom)</td>
 </tr>
 <tr>
-<td class="tri-day">34/41/48/55</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Savory Oats w/ Miso &amp; Garlic</td>
 <td>Barley, Beets, Chickpeas</td>
 <td>Farro, Kale &amp; Black Pepper, Seitan</td>
 <td>Stewed Apples w/ Clove</td>
 </tr>
 <tr>
-<td class="tri-day">35/42/49/56</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Walnuts &amp; Dates</td>
 <td>Barley, Kabocha Squash, Red Lentils</td>
 <td>Quinoa, Mustard Greens, Seitan</td>
 <td>Baked Cinnamon Pears</td>
 </tr>
 <tr>
-<td class="tri-day">36/43/50/57</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Warm Amaranth w/ Baked Apple</td>
 <td>Barley, Mushrooms, White Beans</td>
 <td>Brown Rice, Beets, Chickpeas</td>
 <td>Cardamom-Stewed Cranberries</td>
 </tr>
 <tr>
-<td class="tri-day">37/44/51/58</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Savory Teff w/ Scallions &amp; Ginger</td>
 <td>Barley, Kabocha Squash, Seitan</td>
 <td>Wild Rice, Swiss Chard, Chickpeas</td>
 <td>Warm CCF Brew</td>
 </tr>
 <tr>
-<td class="tri-day">38/45/52/59</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Pecans</td>
 <td>Barley, Roasted Beets, Red Lentils</td>
 <td>Millet, Spinach, Seitan</td>
 <td>Spiced Apple Anchor</td>
 </tr>
 <tr>
-<td class="tri-day">39/46/53/60</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Flax &amp; Cardamom</td>
 <td>Barley, Brussels Sprouts, White Beans</td>
 <td>Lentil &amp; Squash Stew over Rye</td>
@@ -1106,8 +1335,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m10" data-month="10" hidden>
-<div class="month-eyebrow">Oct &middot; Winter Quarter</div>
+  <section class="month-panel" id="m12" data-month="12" hidden>
+<div class="month-eyebrow">Dec &middot; Winter Quarter</div>
 <h2 class="month-title">The Solstice Rain <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
 <p class="month-intro">WEEKS 37-40: EARLY WINTER COASTAL ALIGNMENT December in the PNW is &#x27;The Solstice Stillness.&#x27; As the darkness reaches its peak and the cold-damp air saturates the coast, we focus on Conserving the Kidney Essence and Warming the Blood. We use Black Beans to nourish the deep interior and Kelp to provide the essential minerals needed when sunlight is most scarce.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1119,49 +1348,49 @@
 <th>The Seal</th>
 </tr></thead><tbody>
 <tr>
-<td class="tri-day">37/44/51/58</td>
+<td class="tri-day">1/8/15/22</td>
 <td>Warm Rye w/ Dried Cranberries &amp; Ginger</td>
 <td>Barley, Brussels Sprouts, Black Beans</td>
 <td>Wild Rice, Seitan, Steamed Kale</td>
 <td>Jing Truffle (Date &amp; Tahini)</td>
 </tr>
 <tr>
-<td class="tri-day">38/45/52/59</td>
+<td class="tri-day">2/9/16/23</td>
 <td>Savory Oats w/ Miso &amp; Garlic</td>
 <td>Barley, Roasted Beets, Chickpeas</td>
 <td>Farro, Mustard Greens, Seitan</td>
 <td>Date &amp; Hazelnut Truffle</td>
 </tr>
 <tr>
-<td class="tri-day">39/46/53/60</td>
+<td class="tri-day">3/10/17/24</td>
 <td>Warm Buckwheat w/ Walnuts &amp; Dates</td>
 <td>Barley, Storage Carrots, Red Lentils</td>
 <td>Quinoa, Spinach, Black Beans</td>
 <td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
 </tr>
 <tr>
-<td class="tri-day">40/47/54/61</td>
+<td class="tri-day">4/11/18/25</td>
 <td>Savory Teff w/ Garlic &amp; Kelp Flakes</td>
 <td>Barley, PNW Mushrooms, Seitan</td>
 <td>Brown Rice, Cabbage, Chickpeas</td>
 <td>Jing Truffle w/ Ginger</td>
 </tr>
 <tr>
-<td class="tri-day">41/48/55/62</td>
+<td class="tri-day">5/12/19/26</td>
 <td>Warm Amaranth w/ Baked Apple</td>
 <td>Barley, Brussels Sprouts, White Beans</td>
 <td>Wild Rice, Swiss Chard, Seitan</td>
 <td>Ginger-Cinnamon Brew</td>
 </tr>
 <tr>
-<td class="tri-day">42/49/56/63</td>
+<td class="tri-day">6/13/20/27</td>
 <td>Warm Cornmeal Mush w/ Pecans</td>
 <td>Barley, Beets, Black Beans</td>
 <td>Millet, Kale, Seitan</td>
 <td>Date &amp; Tahini Truffle w/ Pink Salt</td>
 </tr>
 <tr>
-<td class="tri-day">43/50/57/64</td>
+<td class="tri-day">7/14/21/28</td>
 <td>Warm Quinoa w/ Flax &amp; Cardamom</td>
 <td>Barley, Mushrooms, Chickpeas</td>
 <td>Lentil &amp; Root Stew over Rye</td>
@@ -1211,227 +1440,6 @@
 <li>Stone-Ground Tahini</li>
 <li>Pink Rock Salt</li>
 <li>Hazelnuts (for Truffles)</li>
-<li>Apples (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m11" data-month="11" hidden>
-<div class="month-eyebrow">Nov &middot; Winter Quarter</div>
-<h2 class="month-title">The Deep Saturation <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
-<p class="month-intro">WEEKS 41-44: PEAK WINTER COASTAL ALIGNMENT January in the PNW is &#x27;The Deep Saturation.&#x27; While the Solstice has passed, the cold-dampness is at its most invasive, often settling into the joints. We focus on Fanning the Digestive Fire and Warming the Kidney Yang. We use Pungent Garlic and Ginger to repel the damp-chill and continue with Black Beans to anchor the deep essence.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">41/48/55/62</td>
-<td>Warm Rye w/ Ginger &amp; Frozen Berries</td>
-<td>Barley, Cabbage, Black Beans</td>
-<td>Wild Rice, Seitan, Garlic Spinach</td>
-<td>Jing Truffle (Date &amp; Tahini)</td>
-</tr>
-<tr>
-<td class="tri-day">42/49/56/63</td>
-<td>Savory Oats w/ Miso &amp; Green Onions</td>
-<td>Barley, Roasted Beets, Chickpeas</td>
-<td>Farro, Mustard Greens, Seitan</td>
-<td>Date &amp; Hazelnut Truffle</td>
-</tr>
-<tr>
-<td class="tri-day">43/50/57/64</td>
-<td>Warm Buckwheat w/ Walnuts &amp; Dates</td>
-<td>Barley, Cabbage, Red Lentils</td>
-<td>Quinoa, Spinach, Black Beans</td>
-<td>Warm Golden Milk (Turmeric &amp; Ginger)</td>
-</tr>
-<tr>
-<td class="tri-day">44/51/58/65</td>
-<td>Savory Teff w/ Garlic &amp; Kelp Flakes</td>
-<td>Barley, Leeks, Seitan</td>
-<td>Brown Rice, Cabbage, Chickpeas</td>
-<td>Jing Truffle w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">45/52/59/66</td>
-<td>Warm Amaranth w/ Baked Apple &amp; Ginger</td>
-<td>Barley, Beets, Black Beans</td>
-<td>Wild Rice, Kale, Seitan</td>
-<td>Ginger-Cinnamon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">46/53/60/67</td>
-<td>Warm Cornmeal Mush w/ Pecans</td>
-<td>Barley, Cabbage, Red Lentils</td>
-<td>Millet, Swiss Chard, Seitan</td>
-<td>Date &amp; Tahini Truffle w/ Pink Salt</td>
-</tr>
-<tr>
-<td class="tri-day">47/54/61/68</td>
-<td>Warm Quinoa w/ Flax &amp; Cardamom</td>
-<td>Barley, Leeks, White Beans</td>
-<td>Lentil &amp; Root Stew over Rye</td>
-<td>Warm Spiced Apples</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">PNW Winter Tetralty: The &quot;Damp-Repeller&quot;</div>
-      <div class="recipe-trinity">Barley (Grain) + Cabbage (Green) + Black Beans (Protein) + Jing Truffle (Date &amp; Tahini) (Seal)</div>
-      <div class="recipe-steps">1. Sauté cabbage with a high ratio of fresh ginger and black pepper. 2. Stir in cooked black beans. 3. Serve over barley. In the peak PNW winter, the ginger &#x27;burns off&#x27; the external dampness while barley prevents it from settling internally.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">Blood-Warming Rye &amp; Ginger Breakfast</div>
-      <div class="recipe-steps">1. Cook rye flakes with fresh grated ginger. 2. Stir in frozen PNW berries (raspberries or blueberries) for a burst of antioxidants. Rye is the most warming of the grains, helping to push the blood to the extremities during the coastal chill.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Produce (Internal Warming &amp; Drying)</strong></li>
-<li>Cabbage (Green/Red - 10 lbs)</li>
-<li>Storage Beets &amp; Carrots (8 lbs total)</li>
-<li>Leeks &amp; Garlic (Bulk)</li>
-<li>Fresh Ginger Root (Bulk - 2 lbs)</li>
-<li>Frozen PNW Berries (4 lbs)</li>
-<li>Kale, Spinach, &amp; Mustard Greens</li>
-<li>Seaweed/Kelp Flakes (Essential)</li>
-<li><strong>Proteins (Soy-Free)</strong></li>
-<li>Seitan (8 packs)</li>
-<li>Black Beans (Dry - 8 lbs)</li>
-<li>Chickpeas &amp; Red Lentils</li>
-<li>Walnuts &amp; Pecans</li>
-<li>White Miso (Soy-free)</li>
-<li><strong>Grains &amp; Seeds</strong></li>
-<li>Barley (Primary damp-leaching grain)</li>
-<li>Rye &amp; Buckwheat (Primary warming grains)</li>
-<li>Farro &amp; Steel-Cut Oats</li>
-<li>Wild Rice, Millet, &amp; Quinoa</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Fresh Ginger Root</li>
-<li>Cinnamon Sticks</li>
-<li>Ground Turmeric</li>
-<li>Unsweetened Plant Milk</li>
-<li>Medjool Dates (1 box)</li>
-<li>Stone-Ground Tahini</li>
-<li>Pink Rock Salt</li>
-<li>Hazelnuts (for Truffles)</li>
-<li>Apples (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m12" data-month="12" hidden>
-<div class="month-eyebrow">Dec &middot; Winter Quarter</div>
-<h2 class="month-title">The Awakening <span style="font-size:.7em;opacity:.7">(Early Wood)</span></h2>
-<p class="month-intro">WEEKS 45-48: LATE WINTER COASTAL TRANSITION In the PNW, Month 12 is the &#x27;Spring Pivot.&#x27; The drizzle remains, but the energetic shift is undeniable. This schedule completes the Water Phase and pivots toward Early Wood. These Trinities are designed to stir the Liver Qi and clear the &#x27;Bone-Dampness&#x27; of the Cascadia winter, moving from the deep storage of winter into the upward momentum of spring.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">45/52/59/66</td>
-<td>Warm Rye w/ Grated Ginger &amp; Lemon Zest</td>
-<td>Barley, Fresh Sprouts &amp; Leeks, Black Beans</td>
-<td>Wild Rice, Garlic Spinach, Seitan</td>
-<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
-</tr>
-<tr>
-<td class="tri-day">46/53/60/67</td>
-<td>Savory Oats w/ Miso, Parsley &amp; Green Onions</td>
-<td>Barley, Roasted Beets, Chickpeas</td>
-<td>Farro, Mustard Greens, Seitan</td>
-<td>Ginger-Lemon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">47/54/61/68</td>
-<td>Warm Buckwheat w/ Walnuts &amp; Dates</td>
-<td>Barley, Sautéed Mushrooms, Black Beans</td>
-<td>Quinoa, Steamed Spinach, Seitan</td>
-<td>Fennel &amp; Mint Brew</td>
-</tr>
-<tr>
-<td class="tri-day">48/55/62/69</td>
-<td>Savory Teff w/ Minced Garlic &amp; Lemon Juice</td>
-<td>Barley, Fresh Sprouts, Seitan</td>
-<td>Brown Rice, Sautéed Cabbage, Chickpeas</td>
-<td>Stewed Apples w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">49/56/63/70</td>
-<td>Warm Amaranth w/ Stewed Pears &amp; Ginger</td>
-<td>Barley, Beets, White Navy Beans</td>
-<td>Wild Rice, Kale, Seitan</td>
-<td>CCF Brew w/ Lemon</td>
-</tr>
-<tr>
-<td class="tri-day">50/57/64/71</td>
-<td>Warm Cornmeal Mush w/ Toasted Pecans</td>
-<td>Barley, Mushrooms, Red Lentils</td>
-<td>Millet, Swiss Chard, Seitan</td>
-<td>Dandelion Root &amp; Ginger Brew</td>
-</tr>
-<tr>
-<td class="tri-day">51/58/65/72</td>
-<td>Warm Quinoa w/ Cardamom &amp; Flax Seeds</td>
-<td>Barley, Beets, Chickpeas</td>
-<td>Lentil, Root, &amp; Leek Stew over Rye</td>
-<td>Ginger-Lemon Brew w/ Cardamom</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">The Damp-Repeller: Barley &amp; Leeks</div>
-      <div class="recipe-trinity">Barley (Grain) + Leeks &amp; Sprouts (Green) + Black Beans (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
-      <div class="recipe-steps">1. Cook pearled barley. 2. Slice leeks and sauté slowly with garlic and ginger until soft and sweet. 3. Add cooked black beans and warm through. 4. Toss with fresh sprouts and serve over barley. To ensure the final coastal winter rains don&#x27;t settle into the joints, we use Barley as the anchor grain. Paired with pungent, warming Leeks, it moves the Qi through the lungs and liver, breaking up winter stagnation.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">The Blood-Mover: Parsley &amp; Lemon</div>
-      <div class="recipe-trinity">Wild Rice (Grain) + Garlic Spinach &amp; Parsley (Green) + Seitan (Protein) + Fennel &amp; Mint Brew (Seal)</div>
-      <div class="recipe-steps">1. Cook wild rice. 2. Sauté seitan medallions until golden. 3. Wilt spinach with plenty of garlic, then fold in a large handful of chopped fresh parsley. 4. Finish with a generous squeeze of lemon and serve over wild rice. Parsley acts as a blood-cleanser and Qi-mover, while the sourness of lemon helps the Liver Qi expand smoothly, shedding the heavy feeling of the long Northwest winter.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Produce (Stirring &amp; Draining)</strong></li>
-<li>Fresh Sprouts &amp; Leeks (Bulk)</li>
-<li>Storage Beets &amp; Carrots (8 lbs)</li>
-<li>PNW Mushrooms (Bulk)</li>
-<li>Fresh Parsley &amp; Cilantro</li>
-<li>Kale, Spinach, &amp; Mustard Greens</li>
-<li>Cabbage &amp; Swiss Chard</li>
-<li>Fresh Ginger &amp; Garlic</li>
-<li>Lemons &amp; Pears</li>
-<li><strong>Proteins (Soy-Free)</strong></li>
-<li>Seitan Medallions (8-10 packs)</li>
-<li>Black Beans (Dry/Jarred)</li>
-<li>Chickpeas &amp; Red Lentils</li>
-<li>White Navy Beans</li>
-<li>Walnuts, Pecans, &amp; Flax</li>
-<li>Soy-free White Miso</li>
-<li><strong>Grains &amp; Seeds</strong></li>
-<li>Barley (Primary Damp-Drainer)</li>
-<li>Rye &amp; Buckwheat (Warming)</li>
-<li>Wild Rice &amp; Brown Rice</li>
-<li>Farro, Teff, Amaranth, &amp; Oats</li>
-<li>Quinoa, Millet, &amp; Stone-Ground Cornmeal</li>
-<li>Dates &amp; Cardamom</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Cumin, Coriander &amp; Fennel Seeds</li>
-<li>Fresh Ginger Root</li>
-<li>Lemons</li>
-<li>Fresh Mint</li>
-<li>Dandelion Root Tea</li>
-<li>Cardamom Pods</li>
 <li>Apples (for Seals)</li>
 </ul>
     </div>

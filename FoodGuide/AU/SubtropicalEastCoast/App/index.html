@@ -3,7 +3,7 @@
   Title: Subtropical East Coast Food Guide — Quick Access App
   Author: Hali Sarah Parsons (I.Q. Productionz / Haligricity)
   Date: 2026-11-11
-  Modified By: Claude (Cowork) — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: full 12 months, shopping lists and Tetralty from the updated guide.
+  Modified By: Claude (Cowork) — 2026-12-05: month tabs now show their real month (guide year starts in Sep); schedule day numbers reset to 1–28 each month; Calendar Decoder explains all four numbers. — 2026-11-12: removed the in-app Download PDF link. — 2026-11-12: full 12 months, shopping lists and Tetralty from the updated guide.
   Description: Installable quick-access app rendering the Subtropical East Coast
   Haligric Yearly Meal Guide PDF as navigable month tabs (schedule + recipes
   + shopping list), generated from the source PDF via parse_guide.py.
@@ -105,7 +105,15 @@
     <summary>The Subtropical East Coast Philosophy</summary>
     <p>The Subtropical East Coast Haligric Guide is designed for the distinct but moderate seasonal rhythms of the eastern seaboard — where winters are mild and rarely frosty, summers are warm to hot with high humidity from November through March, and spring and autumn offer the best growing conditions of the year. This guide aligns your body with what the coastal valleys and hinterlands are actually producing in each season: abundant tropical fruits and leafy greens in the warm months; root vegetables, brassicas, and citrus in the mild winter.</p>
     <h4>The Calendar Decoder</h4>
-    <p>Schedules are organized by date groups (e.g., 1/8/15/22 ). These represent the Day of the Week (e.g., every Monday). Logic: By repeating the same Tetralty each Monday for a month, you establish a consistent rhythm that allows your body to align with the Subtropical East Coast&#x27;s unique seasonal shifts at a cellular level.</p>
+    <p>Each row in a month&#x27;s 28-Day Schedule starts with four numbers. Those are the four days you eat that row&#x27;s meals &mdash; one day in each week of the month:</p>
+    <ul style="margin:6px 0 8px 20px;line-height:1.7;">
+      <li><strong>1st number</strong> &mdash; your day in <strong>Week 1</strong> (Days 1&ndash;7)</li>
+      <li><strong>2nd number</strong> &mdash; the same day in <strong>Week 2</strong> (Days 8&ndash;14)</li>
+      <li><strong>3rd number</strong> &mdash; the same day in <strong>Week 3</strong> (Days 15&ndash;21)</li>
+      <li><strong>4th number</strong> &mdash; the same day in <strong>Week 4</strong> (Days 22&ndash;28)</li>
+    </ul>
+    <p>Example: <strong>1/8/15/22</strong> means Day 1, Day 8, Day 15 and Day 22. The numbers are always 7 days apart, so they fall on the same weekday. If you start the month on a Monday, the 1/8/15/22 row is every Monday, 2/9/16/23 is every Tuesday, and so on through 7/14/21/28 (every Sunday).</p>
+    <p>Logic: By repeating the same Tetralty each Monday for a month, you establish a consistent rhythm that allows your body to align with the Subtropical East Coast&#x27;s unique seasonal shifts at a cellular level.</p>
     <h4>The Tetralty Formula</h4>
     <p>Every day is a Tetralty: One Grain + One Green + One Protein + One Digestive Seal. This four-fold structure mirrors the four pillars of Haligricity — Thinking, Feeling, Doing and Being — ensuring cellular satiety, elemental balance and metabolic equilibrium without digestive fatigue. . On the Subtropical East Coast, we emphasize adaptable grains like brown rice and quinoa, seasonal greens including silverbeet, Asian leafy greens, and local brassicas, and clean proteins — tempeh, legumes, and seasonal pulses — to navigate the coast&#x27;s humidity without taxing digestion.</p>
     <p>The Seal is a small digestive finisher taken after lunch and dinner. It completes the six Vedic tastes and needs no cooking: a warm Digestive Brew (cumin, coriander, fennel, ginger and lemon) in the damp and spring months, a cooling brew or fresh fruit in peak heat, a Spiced Orchard Anchor of gently stewed fruit in late summer and autumn, and a Mineral Jing Truffle (a date filled with tahini or nuts) in deep winter. No refined sugar — sweetness comes only from fruit, dates and warm spices.</p>
@@ -126,567 +134,8 @@
     <button class="month-tab" onclick="showMonth(12, this)">Dec</button>
   </nav>
 
-  <section class="month-panel" id="m1" data-month="1" >
-<div class="month-eyebrow">Jan &middot; Spring Quarter</div>
-<h2 class="month-title">The Spring Lift <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
-<p class="month-intro">Subtropical Spring is characterized by rapidly warming temperatures and the flush of new growth after the mild winter. To anchor your Haligricity here, we focus on supporting the Liver&#x27;s natural spring upwelling while using the abundance of local spring greens — silverbeet, bok choy, Asian greens — to gently move Qi without over-stimulating the system.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">1/8/15/22</td>
-<td>Warm Quinoa w/ Lemon Zest &amp; Pepitas</td>
-<td>Brown Rice, Silverbeet, Chickpeas</td>
-<td>Millet, Roasted Capsicum, Red Lentils</td>
-<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
-</tr>
-<tr>
-<td class="tri-day">2/9/16/23</td>
-<td>Steel-Cut Oats w/ Sliced Banana &amp; Chia</td>
-<td>Wild Rice, Bok Choy, Tempeh</td>
-<td>Farro, Wilted Spinach, Savory Seitan</td>
-<td>Ginger-Lemon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">3/10/17/24</td>
-<td>Savory Millet w/ Spring Herbs &amp; Hemp</td>
-<td>Quinoa, Asparagus, White Beans</td>
-<td>Buckwheat, Snow Peas, Red Lentils</td>
-<td>Fennel &amp; Mint Brew</td>
-</tr>
-<tr>
-<td class="tri-day">4/11/18/25</td>
-<td>Warm Brown Rice w/ Avocado &amp; Sesame</td>
-<td>Brown Rice, Kale, Kidney Beans</td>
-<td>Wild Rice, Roasted Eggplant, Chickpeas</td>
-<td>Stewed Strawberries w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">5/12/19/26</td>
-<td>Warm Amaranth w/ Mango &amp; Coconut</td>
-<td>Millet, Asian Greens, Adzuki Beans</td>
-<td>Farro, Bok Choy, White Beans</td>
-<td>CCF Brew w/ Lemon</td>
-</tr>
-<tr>
-<td class="tri-day">6/13/20/27</td>
-<td>Oat Porridge w/ Strawberry &amp; Flax</td>
-<td>Quinoa, Silverbeet, Red Lentils</td>
-<td>Brown Rice, Fennel &amp; Celery, Tempeh</td>
-<td>Dandelion Root &amp; Ginger Brew</td>
-</tr>
-<tr>
-<td class="tri-day">7/14/21/28</td>
-<td>Warm Teff w/ Walnuts &amp; Figs</td>
-<td>Wild Rice, Spinach, White Beans</td>
-<td>Lentil &amp; Vegetable Stew over Millet</td>
-<td>Ginger-Lemon Brew w/ Cardamom</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">Silverbeet &amp; Chickpea Spring Bowl</div>
-      <div class="recipe-trinity">Brown Rice (Grain) + Silverbeet (Green) + Chickpeas (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
-      <div class="recipe-steps">1. Cook Brown Rice. 2. Wash and roughly chop a large bunch of silverbeet — stems and leaves. 3. In a pan, warm chickpeas with garlic, cumin, and a squeeze of lemon. 4. Add silverbeet; stir for 2 minutes until wilted. 5. Serve over brown rice with a drizzle of extra virgin olive oil and fresh herbs. Silverbeet is one of the most abundant spring greens along the east coast; its slight bitterness moves Liver Qi gently.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">Asparagus &amp; White Bean Quinoa Bowl</div>
-      <div class="recipe-trinity">Quinoa (Grain) + Asparagus (Green) + White Beans (Protein) + Fennel &amp; Mint Brew (Seal)</div>
-      <div class="recipe-steps">1. Cook Quinoa. 2. Trim asparagus; roast at 200C for 12 minutes until just tender. 3. Warm white beans with garlic and fresh thyme. 4. Assemble quinoa, asparagus, and beans. 5. Finish with lemon tahini dressing. Asparagus is in peak season along the subtropical coast in spring; it supports the kidneys and gently moves stagnation.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
-<li>Asian Greens (2 bunches)</li>
-<li>Asparagus (2 bunches)</li>
-<li>Bok Choy (4 bunches)</li>
-<li>Capsicum (2)</li>
-<li>Celery (2 bunches)</li>
-<li>Eggplant (1 kg)</li>
-<li>Fennel (2)</li>
-<li>Kale (2 bunches)</li>
-<li>Silverbeet (4 bunches)</li>
-<li>Snow Peas (1 kg)</li>
-<li>Spinach (4 bunches)</li>
-<li><strong>Fruit</strong></li>
-<li>Avocado (2)</li>
-<li>Bananas (2)</li>
-<li>Figs (2)</li>
-<li>Lemons (2)</li>
-<li>Mango (2)</li>
-<li>Strawberries (2 punnets)</li>
-<li><strong>Grains</strong></li>
-<li>Amaranth (0.5 kg)</li>
-<li>Brown Rice (1.5 kg)</li>
-<li>Buckwheat (0.5 kg)</li>
-<li>Farro (1 kg)</li>
-<li>Millet (1.5 kg)</li>
-<li>Oats (rolled or steel-cut) (1 kg)</li>
-<li>Quinoa (1 kg)</li>
-<li>Teff (0.5 kg)</li>
-<li>Wild Rice (1 kg)</li>
-<li><strong>Proteins</strong></li>
-<li>Adzuki Beans (0.5 kg dry)</li>
-<li>Chickpeas (4 × 400g tins)</li>
-<li>Green / Brown Lentils (0.5 kg dry)</li>
-<li>Kidney Beans (2 × 400g tins)</li>
-<li>Red Lentils (1 kg dry)</li>
-<li>Seitan (2 packs)</li>
-<li>Tempeh (3 packs)</li>
-<li>White Beans (6 × 400g tins)</li>
-<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
-<li>Chia Seeds (1 bag)</li>
-<li>Coconut (flakes / milk)</li>
-<li>Extra Virgin Olive Oil</li>
-<li>Flaxseed (1 bag)</li>
-<li>Hemp Seeds (1 bag)</li>
-<li>Pepitas (1 bag)</li>
-<li>Sesame Seeds (1 bag)</li>
-<li>Tahini</li>
-<li>Walnuts (1 bag)</li>
-<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
-<li>Garlic</li>
-<li>Ground Cumin</li>
-<li>Mixed Fresh Herbs (2 bunches)</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Cumin, Coriander &amp; Fennel Seeds</li>
-<li>Fresh Ginger Root</li>
-<li>Lemons</li>
-<li>Fresh Mint</li>
-<li>Dandelion Root Tea</li>
-<li>Cardamom Pods</li>
-<li>Strawberries (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m2" data-month="2" hidden>
-<div class="month-eyebrow">Feb &middot; Spring Quarter</div>
-<h2 class="month-title">The Coastal Bloom <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
-<p class="month-intro">The Coastal Bloom is subtropical spring in full swing — jacaranda purple across Brisbane, warm sea breezes and markets overflowing with fresh greens and early fruit. Still in Wood Phase, the Liver&#x27;s upward energy is strong. We use tender spring vegetables, sprouts and light grains to keep Qi moving freely, while gentle proteins prevent the season&#x27;s restlessness from tipping into irritability.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">1/8/15/22</td>
-<td>Warm Quinoa w/ Strawberries &amp; Pepitas</td>
-<td>Brown Rice, Snow Peas, Chickpeas</td>
-<td>Millet, Asparagus, Red Lentils</td>
-<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
-</tr>
-<tr>
-<td class="tri-day">2/9/16/23</td>
-<td>Steel-Cut Oats w/ Banana &amp; Macadamia</td>
-<td>Wild Rice, Silverbeet, Tempeh</td>
-<td>Farro, Broad Beans &amp; Greens, White Beans</td>
-<td>Ginger-Lemon Brew</td>
-</tr>
-<tr>
-<td class="tri-day">3/10/17/24</td>
-<td>Savory Millet w/ Spring Herbs &amp; Sesame</td>
-<td>Quinoa, Bok Choy, Adzuki Beans</td>
-<td>Buckwheat, Snow Peas, Kidney Beans</td>
-<td>Fennel &amp; Mint Brew</td>
-</tr>
-<tr>
-<td class="tri-day">4/11/18/25</td>
-<td>Warm Amaranth w/ Mango &amp; Coconut</td>
-<td>Brown Rice, Asparagus, White Beans</td>
-<td>Wild Rice, Silverbeet, Chickpeas</td>
-<td>Stewed Strawberries w/ Ginger</td>
-</tr>
-<tr>
-<td class="tri-day">5/12/19/26</td>
-<td>Oat Porridge w/ Passionfruit &amp; Chia</td>
-<td>Millet, Asian Greens, Red Lentils</td>
-<td>Quinoa, Zucchini, Tempeh</td>
-<td>CCF Brew w/ Lemon</td>
-</tr>
-<tr>
-<td class="tri-day">6/13/20/27</td>
-<td>Warm Teff w/ Banana &amp; Walnuts</td>
-<td>Farro, Spinach, Black Beans</td>
-<td>Brown Rice, Bok Choy, Adzuki Beans</td>
-<td>Dandelion Root &amp; Ginger Brew</td>
-</tr>
-<tr>
-<td class="tri-day">7/14/21/28</td>
-<td>Warm Brown Rice w/ Avocado &amp; Lime</td>
-<td>Wild Rice, Snow Peas, Chickpeas</td>
-<td>Spring Greens &amp; Lentil Stew over Millet</td>
-<td>Ginger-Lemon Brew w/ Cardamom</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">Snow Pea &amp; Chickpea Coastal Bowl</div>
-      <div class="recipe-trinity">Brown Rice (Grain) + Snow Peas (Green) + Chickpeas (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
-      <div class="recipe-steps">1. Cook Brown Rice. 2. Top and tail snow peas. 3. Warm chickpeas with garlic, lemon zest and a pinch of cumin. 4. Add snow peas and toss for 2 minutes until bright green. 5. Serve over rice with fresh mint and lemon juice. Snow peas are at their sweetest in the coastal spring and lift Liver Qi without overheating.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">Asparagus &amp; Red Lentil Millet Bowl</div>
-      <div class="recipe-trinity">Millet (Grain) + Asparagus (Green) + Red Lentils (Protein) + Fennel &amp; Mint Brew (Seal)</div>
-      <div class="recipe-steps">1. Cook Millet. 2. Simmer red lentils with garlic, ginger and a bay leaf until just soft. 3. Trim asparagus and steam for 4 minutes. 4. Spoon lentils over millet and arrange asparagus on top. 5. Finish with lemon-tahini dressing and fresh dill. Asparagus season peaks in October along the east coast and gently supports the Kidneys.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
-<li>Asian Greens (2 bunches)</li>
-<li>Asparagus (4 bunches)</li>
-<li>Bok Choy (4 bunches)</li>
-<li>Broad Beans (1 kg)</li>
-<li>Mixed Spring Greens (4 bunches)</li>
-<li>Silverbeet (4 bunches)</li>
-<li>Snow Peas (2.5 kg)</li>
-<li>Spinach (2 bunches)</li>
-<li>Zucchini (1 kg)</li>
-<li><strong>Fruit</strong></li>
-<li>Avocado (2)</li>
-<li>Bananas (4)</li>
-<li>Lemons</li>
-<li>Limes (2)</li>
-<li>Mango (2)</li>
-<li>Passionfruit (2)</li>
-<li>Strawberries (2 punnets)</li>
-<li><strong>Grains</strong></li>
-<li>Amaranth (0.5 kg)</li>
-<li>Brown Rice (1.5 kg)</li>
-<li>Buckwheat (0.5 kg)</li>
-<li>Farro (1 kg)</li>
-<li>Millet (1.5 kg)</li>
-<li>Oats (rolled or steel-cut) (1 kg)</li>
-<li>Quinoa (1 kg)</li>
-<li>Teff (0.5 kg)</li>
-<li>Wild Rice (1 kg)</li>
-<li><strong>Proteins</strong></li>
-<li>Adzuki Beans (1 kg dry)</li>
-<li>Black Beans (2 × 400g tins)</li>
-<li>Chickpeas (6 × 400g tins)</li>
-<li>Green / Brown Lentils (0.5 kg dry)</li>
-<li>Kidney Beans (2 × 400g tins)</li>
-<li>Red Lentils (1 kg dry)</li>
-<li>Tempeh (3 packs)</li>
-<li>White Beans (4 × 400g tins)</li>
-<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
-<li>Chia Seeds (1 bag)</li>
-<li>Coconut (flakes / milk)</li>
-<li>Macadamias (1 bag)</li>
-<li>Pepitas (1 bag)</li>
-<li>Sesame Seeds (1 bag)</li>
-<li>Tahini</li>
-<li>Walnuts (1 bag)</li>
-<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
-<li>Bay Leaves</li>
-<li>Fresh Dill</li>
-<li>Fresh Ginger</li>
-<li>Garlic</li>
-<li>Ground Cumin</li>
-<li>Mixed Fresh Herbs (2 bunches)</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Cumin, Coriander &amp; Fennel Seeds</li>
-<li>Fresh Ginger Root</li>
-<li>Lemons</li>
-<li>Fresh Mint</li>
-<li>Dandelion Root Tea</li>
-<li>Cardamom Pods</li>
-<li>Strawberries (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m3" data-month="3" hidden>
-<div class="month-eyebrow">Mar &middot; Spring Quarter</div>
-<h2 class="month-title">The Pre-Summer Surge <span style="font-size:.7em;opacity:.7">(Transition)</span></h2>
-<p class="month-intro">The Pre-Summer Surge brings rising heat, building afternoon storms and the first humid days of the year. This transition month bridges Wood and Fire: the body needs to start cooling down without losing the grounding it built through spring. We shift toward hydrating vegetables, tropical fruit and mung beans, while keeping cooked grains at the centre of every plate.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">1/8/15/22</td>
-<td>Cooling Oat Bowl w/ Mango &amp; Mint</td>
-<td>Brown Rice, Bok Choy, Mung Beans</td>
-<td>Millet, Zucchini, Chickpeas</td>
-<td>Fennel &amp; Mint Cooler</td>
-</tr>
-<tr>
-<td class="tri-day">2/9/16/23</td>
-<td>Warm Quinoa w/ Papaya &amp; Lime</td>
-<td>Jasmine Rice, Silverbeet, Tempeh</td>
-<td>Wild Rice, Snow Peas, White Beans</td>
-<td>Fresh Strawberries w/ Lime &amp; Mint</td>
-</tr>
-<tr>
-<td class="tri-day">3/10/17/24</td>
-<td>Millet Porridge w/ Banana &amp; Coconut</td>
-<td>Quinoa, Cucumber &amp; Herb Salad, Red Lentils</td>
-<td>Brown Rice, Asian Greens, Adzuki Beans</td>
-<td>Coriander-Seed Cooler</td>
-</tr>
-<tr>
-<td class="tri-day">4/11/18/25</td>
-<td>Chilled Amaranth w/ Pineapple &amp; Chia</td>
-<td>Wild Rice, Green Beans, Chickpeas</td>
-<td>Jasmine Rice, Bok Choy, Mung Beans</td>
-<td>Rose &amp; Cardamom Brew (room temp)</td>
-</tr>
-<tr>
-<td class="tri-day">5/12/19/26</td>
-<td>Warm Teff w/ Strawberries &amp; Hemp</td>
-<td>Brown Rice, Watercress, White Beans</td>
-<td>Millet, Roasted Capsicum, Kidney Beans</td>
-<td>Fresh Mango w/ Mint</td>
-</tr>
-<tr>
-<td class="tri-day">6/13/20/27</td>
-<td>Oat Porridge w/ Mango &amp; Macadamia</td>
-<td>Jasmine Rice, Zucchini, Tempeh</td>
-<td>Quinoa, Silverbeet, Red Lentils</td>
-<td>CCF Cooler w/ Lime</td>
-</tr>
-<tr>
-<td class="tri-day">7/14/21/28</td>
-<td>Brown Rice w/ Coconut &amp; Passionfruit</td>
-<td>Wild Rice, Asian Greens, Mung Beans</td>
-<td>Zucchini &amp; White Bean Stew over Millet</td>
-<td>Fresh Passionfruit w/ Cardamom</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">Zucchini &amp; Chickpea Pre-Summer Bowl</div>
-      <div class="recipe-trinity">Millet (Grain) + Zucchini (Green) + Chickpeas (Protein) + Fennel &amp; Mint Cooler (Seal)</div>
-      <div class="recipe-steps">1. Cook Millet. 2. Slice zucchini into rounds and grill on a hot pan until lightly charred. 3. Warm chickpeas with garlic, lemon and fresh oregano. 4. Combine with millet. 5. Finish with olive oil and torn basil. Zucchini cools and hydrates as the coast heats up, while millet keeps the plate grounded.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">Cucumber Herb Quinoa with Red Lentils</div>
-      <div class="recipe-trinity">Quinoa (Grain) + Cucumber &amp; Herb Salad (Green) + Red Lentils (Protein) + Coriander-Seed Cooler (Seal)</div>
-      <div class="recipe-steps">1. Cook Quinoa and let it cool slightly. 2. Simmer red lentils until just tender and drain well. 3. Dice cucumber and chop parsley, mint and spring onion. 4. Toss everything with lemon juice and olive oil. 5. Serve at room temperature. A fresh, cooling salad bowl for the first humid days of the year.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
-<li>Asian Greens (4 bunches)</li>
-<li>Bok Choy (4 bunches)</li>
-<li>Brown Onions</li>
-<li>Capsicum (2)</li>
-<li>Cucumber (2)</li>
-<li>Green Beans (1 kg)</li>
-<li>Silverbeet (4 bunches)</li>
-<li>Snow Peas (1 kg)</li>
-<li>Watercress (2 bunches)</li>
-<li>Zucchini (2.5 kg)</li>
-<li><strong>Fruit</strong></li>
-<li>Bananas (2)</li>
-<li>Lemons</li>
-<li>Limes (2)</li>
-<li>Mango (4)</li>
-<li>Papaya (2)</li>
-<li>Passionfruit (2)</li>
-<li>Pineapple (2)</li>
-<li>Strawberries (2 punnets)</li>
-<li><strong>Grains</strong></li>
-<li>Amaranth (0.5 kg)</li>
-<li>Brown Rice (1.5 kg)</li>
-<li>Jasmine Rice (1 kg)</li>
-<li>Millet (1.5 kg)</li>
-<li>Oats (rolled or steel-cut) (1 kg)</li>
-<li>Quinoa (1 kg)</li>
-<li>Teff (0.5 kg)</li>
-<li>Wild Rice (1 kg)</li>
-<li><strong>Proteins</strong></li>
-<li>Adzuki Beans (0.5 kg dry)</li>
-<li>Chickpeas (4 × 400g tins)</li>
-<li>Kidney Beans (2 × 400g tins)</li>
-<li>Mung Beans (1 kg dry)</li>
-<li>Red Lentils (1 kg dry)</li>
-<li>Tempeh (3 packs)</li>
-<li>White Beans (6 × 400g tins)</li>
-<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
-<li>Chia Seeds (1 bag)</li>
-<li>Coconut (flakes / milk)</li>
-<li>Extra Virgin Olive Oil</li>
-<li>Hemp Seeds (1 bag)</li>
-<li>Macadamias (1 bag)</li>
-<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
-<li>Fresh Mint (2 bunches)</li>
-<li>Fresh Oregano</li>
-<li>Fresh Parsley</li>
-<li>Garlic</li>
-<li>Mixed Fresh Herbs (2 bunches)</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Cumin, Coriander &amp; Fennel Seeds</li>
-<li>Limes</li>
-<li>Fresh Mint</li>
-<li>Cardamom Pods</li>
-<li>Dried Rose Petals</li>
-<li>Strawberries (for Seals)</li>
-<li>Mango (for Seals)</li>
-<li>Passionfruit (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m4" data-month="4" hidden>
-<div class="month-eyebrow">Apr &middot; Summer Quarter</div>
-<h2 class="month-title">The Humid Heat <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
-<p class="month-intro">Subtropical summer arrives with high humidity and heat from November through March. The digestive system is most vulnerable to heat accumulation during this period. We focus on cooling, light foods that do not burden the Spleen — hydrating vegetables, easily digestible grains like jasmine rice, and clean protein sources. Raw foods can be incorporated more freely during the peak heat months.</p>
-<h3 class="sub-h">28-Day Tetralty Schedule</h3>
-<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
-<th>Day</th>
-<th>Warm Rising (Breakfast)</th>
-<th>Mid-Day Tetralty (Lunch)</th>
-<th>Evening Tetralty (Dinner)</th>
-<th>The Seal</th>
-</tr></thead><tbody>
-<tr>
-<td class="tri-day">1/8/15/22</td>
-<td>Cooling Oat Bowl w/ Cucumber &amp; Mint</td>
-<td>Jasmine Rice, Bok Choy, Mung Beans</td>
-<td>Wild Rice, Watercress, White Beans</td>
-<td>Fennel &amp; Mint Cooler</td>
-</tr>
-<tr>
-<td class="tri-day">2/9/16/23</td>
-<td>Millet Porridge w/ Watermelon &amp; Lime</td>
-<td>Brown Rice, Asian Greens, Tempeh</td>
-<td>Quinoa, Zucchini, Chickpeas</td>
-<td>Fresh Mango w/ Lime &amp; Mint</td>
-</tr>
-<tr>
-<td class="tri-day">3/10/17/24</td>
-<td>Chilled Amaranth w/ Mango &amp; Coconut</td>
-<td>Wild Rice, Silverbeet, Adzuki Beans</td>
-<td>Millet, Cucumber &amp; Mint Salad, Lentils</td>
-<td>Coriander-Seed Cooler</td>
-</tr>
-<tr>
-<td class="tri-day">4/11/18/25</td>
-<td>Warm Teff w/ Banana &amp; Sesame</td>
-<td>Jasmine Rice, Bok Choy, Mung Beans</td>
-<td>Brown Rice, Water Spinach, White Beans</td>
-<td>Rose &amp; Cardamom Brew (room temp)</td>
-</tr>
-<tr>
-<td class="tri-day">5/12/19/26</td>
-<td>Brown Rice Congee w/ Ginger &amp; Shallot</td>
-<td>Millet, Asian Greens, Chickpeas</td>
-<td>Buckwheat, Bitter Greens, Red Lentils</td>
-<td>Fresh Watermelon w/ Mint</td>
-</tr>
-<tr>
-<td class="tri-day">6/13/20/27</td>
-<td>Oat Porridge w/ Papaya &amp; Chia</td>
-<td>Brown Rice, Watercress, Tempeh</td>
-<td>Wild Rice, Bok Choy, Kidney Beans</td>
-<td>CCF Cooler w/ Lime</td>
-</tr>
-<tr>
-<td class="tri-day">7/14/21/28</td>
-<td>Quinoa w/ Berries &amp; Coconut Flakes</td>
-<td>Jasmine Rice, Silverbeet, Mung Beans</td>
-<td>Millet, Roasted Capsicum, Adzuki Beans</td>
-<td>Fresh Papaya w/ Cardamom</td>
-</tr>
-</tbody></table></div>
-<h3 class="sub-h">Regional Tetralty Recipes</h3>
-<div class="recipe-grid">
-<div class="recipe-card">
-      <div class="recipe-title">Bok Choy &amp; Mung Bean Summer Bowl</div>
-      <div class="recipe-trinity">Jasmine Rice (Grain) + Bok Choy (Green) + Mung Beans (Protein) + Fennel &amp; Mint Cooler (Seal)</div>
-      <div class="recipe-steps">1. Cook Jasmine Rice. 2. Quarter baby bok choy lengthways; steam for 3-4 minutes. 3. Warm mung beans with ginger and a splash of coconut aminos. 4. Assemble with rice; top with toasted sesame seeds and a drizzle of sesame oil. 5. Serve at room temperature or slightly warm — avoid over-heating food in summer. Mung beans are the most effective cooling legume in summer conditions.</div>
-    </div>
-<div class="recipe-card">
-      <div class="recipe-title">Mango &amp; Wild Rice Cooling Bowl</div>
-      <div class="recipe-trinity">Wild Rice (Grain) + Watercress (Green) + White Beans (Protein) + Coriander-Seed Cooler (Seal)</div>
-      <div class="recipe-steps">1. Cook Wild Rice. 2. Wash watercress; do not cook — use fresh. 3. Warm white beans with garlic and lemon juice. 4. Dice fresh mango. 5. Arrange wild rice with white beans, fresh watercress, and mango slices. 6. Finish with lime juice and fresh mint. Fresh mango is in peak season and cools the body while providing natural sugars to sustain energy through the humid heat.</div>
-    </div>
-</div>
-<div class="shop-box">
-      <div class="shop-title">Shopping List</div>
-      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
-<li>Asian Greens (4 bunches)</li>
-<li>Bitter Greens (2 bunches)</li>
-<li>Bok Choy (6 bunches)</li>
-<li>Capsicum (2)</li>
-<li>Cucumber (4)</li>
-<li>Silverbeet (4 bunches)</li>
-<li>Water Spinach (2 bunches)</li>
-<li>Watercress (4 bunches)</li>
-<li>Zucchini (1 kg)</li>
-<li><strong>Fruit</strong></li>
-<li>Bananas (2)</li>
-<li>Lemons</li>
-<li>Limes (2)</li>
-<li>Mango (2)</li>
-<li>Mixed Berries (2 punnets)</li>
-<li>Papaya (2)</li>
-<li>Watermelon (2)</li>
-<li><strong>Grains</strong></li>
-<li>Amaranth (0.5 kg)</li>
-<li>Brown Rice (1.5 kg)</li>
-<li>Buckwheat (0.5 kg)</li>
-<li>Jasmine Rice (1 kg)</li>
-<li>Millet (1.5 kg)</li>
-<li>Oats (rolled or steel-cut) (1 kg)</li>
-<li>Quinoa (1 kg)</li>
-<li>Teff (0.5 kg)</li>
-<li>Wild Rice (1 kg)</li>
-<li><strong>Proteins</strong></li>
-<li>Adzuki Beans (1 kg dry)</li>
-<li>Chickpeas (4 × 400g tins)</li>
-<li>Green / Brown Lentils (0.5 kg dry)</li>
-<li>Kidney Beans (2 × 400g tins)</li>
-<li>Mung Beans (1 kg dry)</li>
-<li>Red Lentils (0.5 kg dry)</li>
-<li>Tempeh (3 packs)</li>
-<li>White Beans (4 × 400g tins)</li>
-<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
-<li>Chia Seeds (1 bag)</li>
-<li>Coconut (flakes / milk)</li>
-<li>Coconut Aminos</li>
-<li>Sesame Oil</li>
-<li>Sesame Seeds (1 bag)</li>
-<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
-<li>Fresh Ginger</li>
-<li>Fresh Mint (4 bunches)</li>
-<li>Garlic</li>
-<li>Shallots</li>
-<li><strong>The Seal (Digestive Finishers)</strong></li>
-<li>Cumin, Coriander &amp; Fennel Seeds</li>
-<li>Limes</li>
-<li>Fresh Mint</li>
-<li>Cardamom Pods</li>
-<li>Dried Rose Petals</li>
-<li>Mango (for Seals)</li>
-<li>Watermelon (for Seals)</li>
-<li>Papaya (for Seals)</li>
-</ul>
-    </div>
-</section>
-
-  <section class="month-panel" id="m5" data-month="5" hidden>
-<div class="month-eyebrow">May &middot; Summer Quarter</div>
+  <section class="month-panel" id="m1" data-month="1">
+<div class="month-eyebrow">Jan &middot; Summer Quarter</div>
 <h2 class="month-title">The Peak Summer <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
 <p class="month-intro">The Peak Summer is the height of the coastal heat — long humid days, warm ocean water and regular afternoon storms. Fire Phase is at its strongest, and the Heart and Small Intestine are working hardest. We keep meals light and cooling, rely on mung beans, watercress and tropical fruit, and choose easily digested grains like jasmine rice. Raw salads can feature more freely this month.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -823,8 +272,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m6" data-month="6" hidden>
-<div class="month-eyebrow">Jun &middot; Summer Quarter</div>
+  <section class="month-panel" id="m2" data-month="2" hidden>
+<div class="month-eyebrow">Feb &middot; Summer Quarter</div>
 <h2 class="month-title">The Late Summer Ease <span style="font-size:.7em;opacity:.7">(Late Summer)</span></h2>
 <p class="month-intro">The Late Summer Ease arrives as the worst of the heat breaks — humidity lingers, but nights grow more comfortable and the first autumn produce appears. This is the Earth season: the Spleen and Stomach take centre stage. We favour sweet, yellow and orange foods — pumpkin, sweet potato, corn and millet — that steady digestion and bring the body back to its centre.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -961,8 +410,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m7" data-month="7" hidden>
-<div class="month-eyebrow">Jul &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m3" data-month="3" hidden>
+<div class="month-eyebrow">Mar &middot; Autumn Quarter</div>
 <h2 class="month-title">The Cooling Shift <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">The Cooling Shift brings the first true relief of autumn — drier air, clear blue days and cooler evenings along the coast. This is Metal Phase: the Lungs and Large Intestine come into focus, and the body begins to draw inward. We introduce white and pungent foods — cauliflower, leek, white beans, ginger and garlic — and move from raw salads back toward warm, cooked meals.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1100,8 +549,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m8" data-month="8" hidden>
-<div class="month-eyebrow">Aug &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m4" data-month="4" hidden>
+<div class="month-eyebrow">Apr &middot; Autumn Quarter</div>
 <h2 class="month-title">The Harvest Window <span style="font-size:.7em;opacity:.7">(Metal Phase)</span></h2>
 <p class="month-intro">The Harvest Window is the east coast&#x27;s finest growing stretch — mild sunny days, cool nights and markets full of apples, pears, pumpkin, broccoli and the first citrus. Still in Metal Phase, the body is gathering and storing. We build meals around hearty autumn vegetables and warming grains, adding nuts and seeds to support the Lungs and keep the skin and bowels moist as the air dries.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1239,8 +688,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m9" data-month="9" hidden>
-<div class="month-eyebrow">Sep &middot; Autumn Quarter</div>
+  <section class="month-panel" id="m5" data-month="5" hidden>
+<div class="month-eyebrow">May &middot; Autumn Quarter</div>
 <h2 class="month-title">The Late Autumn Root <span style="font-size:.7em;opacity:.7">(Transition)</span></h2>
 <p class="month-intro">The Late Autumn Root transition sees days shorten and nights cool noticeably, even on the coast. The body is moving from Metal toward Water, drawing energy down into the roots. We follow it with root vegetables — beetroot, carrot, parsnip and sweet potato — alongside warming grains and kidney-supporting beans, preparing the system for the mild winter ahead.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1382,8 +831,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m10" data-month="10" hidden>
-<div class="month-eyebrow">Oct &middot; Winter Quarter</div>
+  <section class="month-panel" id="m6" data-month="6" hidden>
+<div class="month-eyebrow">Jun &middot; Winter Quarter</div>
 <h2 class="month-title">The Mild Winter <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
 <p class="month-intro">Subtropical winter is mild by most world standards — rarely below 10°C on the coast — but the body still benefits from warming, nourishing foods that support the Kidney energy through the shorter days and cooler nights. This is the best growing season for brassicas, root vegetables, and citrus — all of which make excellent Tetralty partners during the mild winter months.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1523,8 +972,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m11" data-month="11" hidden>
-<div class="month-eyebrow">Nov &middot; Winter Quarter</div>
+  <section class="month-panel" id="m7" data-month="7" hidden>
+<div class="month-eyebrow">Jul &middot; Winter Quarter</div>
 <h2 class="month-title">The Citrus Peak <span style="font-size:.7em;opacity:.7">(Water Phase)</span></h2>
 <p class="month-intro">The Citrus Peak is the heart of the subtropical winter — crisp sunny days, cool nights and trees heavy with mandarins, oranges and lemons. Water Phase continues: the Kidneys need warmth and nourishment, while the Lungs welcome the bright, clearing energy of citrus. We pair warming grains and legumes with winter brassicas and plenty of fresh citrus to keep the system clear and strong.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1664,8 +1113,8 @@
     </div>
 </section>
 
-  <section class="month-panel" id="m12" data-month="12" hidden>
-<div class="month-eyebrow">Dec &middot; Winter Quarter</div>
+  <section class="month-panel" id="m8" data-month="8" hidden>
+<div class="month-eyebrow">Aug &middot; Winter Quarter</div>
 <h2 class="month-title">The Spring Quickening <span style="font-size:.7em;opacity:.7">(Early Wood)</span></h2>
 <p class="month-intro">The Spring Quickening arrives as late winter warms — wattle blooms gold across the hinterland, days lengthen and the first spring greens return. This is Early Wood: the Liver begins to stir after winter&#x27;s rest. We ease out of heavy winter meals toward lighter grains and fresh greens, keeping a little warmth on the plate so the body wakes gradually rather than all at once.</p>
 <h3 class="sub-h">28-Day Tetralty Schedule</h3>
@@ -1801,6 +1250,565 @@
 <li>Dandelion Root Tea</li>
 <li>Cardamom Pods</li>
 <li>Mandarins (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m9" data-month="9" hidden>
+<div class="month-eyebrow">Sep &middot; Spring Quarter</div>
+<h2 class="month-title">The Spring Lift <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
+<p class="month-intro">Subtropical Spring is characterized by rapidly warming temperatures and the flush of new growth after the mild winter. To anchor your Haligricity here, we focus on supporting the Liver&#x27;s natural spring upwelling while using the abundance of local spring greens — silverbeet, bok choy, Asian greens — to gently move Qi without over-stimulating the system.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Quinoa w/ Lemon Zest &amp; Pepitas</td>
+<td>Brown Rice, Silverbeet, Chickpeas</td>
+<td>Millet, Roasted Capsicum, Red Lentils</td>
+<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Steel-Cut Oats w/ Sliced Banana &amp; Chia</td>
+<td>Wild Rice, Bok Choy, Tempeh</td>
+<td>Farro, Wilted Spinach, Savory Seitan</td>
+<td>Ginger-Lemon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Savory Millet w/ Spring Herbs &amp; Hemp</td>
+<td>Quinoa, Asparagus, White Beans</td>
+<td>Buckwheat, Snow Peas, Red Lentils</td>
+<td>Fennel &amp; Mint Brew</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Warm Brown Rice w/ Avocado &amp; Sesame</td>
+<td>Brown Rice, Kale, Kidney Beans</td>
+<td>Wild Rice, Roasted Eggplant, Chickpeas</td>
+<td>Stewed Strawberries w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Amaranth w/ Mango &amp; Coconut</td>
+<td>Millet, Asian Greens, Adzuki Beans</td>
+<td>Farro, Bok Choy, White Beans</td>
+<td>CCF Brew w/ Lemon</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Oat Porridge w/ Strawberry &amp; Flax</td>
+<td>Quinoa, Silverbeet, Red Lentils</td>
+<td>Brown Rice, Fennel &amp; Celery, Tempeh</td>
+<td>Dandelion Root &amp; Ginger Brew</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Teff w/ Walnuts &amp; Figs</td>
+<td>Wild Rice, Spinach, White Beans</td>
+<td>Lentil &amp; Vegetable Stew over Millet</td>
+<td>Ginger-Lemon Brew w/ Cardamom</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">Silverbeet &amp; Chickpea Spring Bowl</div>
+      <div class="recipe-trinity">Brown Rice (Grain) + Silverbeet (Green) + Chickpeas (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
+      <div class="recipe-steps">1. Cook Brown Rice. 2. Wash and roughly chop a large bunch of silverbeet — stems and leaves. 3. In a pan, warm chickpeas with garlic, cumin, and a squeeze of lemon. 4. Add silverbeet; stir for 2 minutes until wilted. 5. Serve over brown rice with a drizzle of extra virgin olive oil and fresh herbs. Silverbeet is one of the most abundant spring greens along the east coast; its slight bitterness moves Liver Qi gently.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">Asparagus &amp; White Bean Quinoa Bowl</div>
+      <div class="recipe-trinity">Quinoa (Grain) + Asparagus (Green) + White Beans (Protein) + Fennel &amp; Mint Brew (Seal)</div>
+      <div class="recipe-steps">1. Cook Quinoa. 2. Trim asparagus; roast at 200C for 12 minutes until just tender. 3. Warm white beans with garlic and fresh thyme. 4. Assemble quinoa, asparagus, and beans. 5. Finish with lemon tahini dressing. Asparagus is in peak season along the subtropical coast in spring; it supports the kidneys and gently moves stagnation.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
+<li>Asian Greens (2 bunches)</li>
+<li>Asparagus (2 bunches)</li>
+<li>Bok Choy (4 bunches)</li>
+<li>Capsicum (2)</li>
+<li>Celery (2 bunches)</li>
+<li>Eggplant (1 kg)</li>
+<li>Fennel (2)</li>
+<li>Kale (2 bunches)</li>
+<li>Silverbeet (4 bunches)</li>
+<li>Snow Peas (1 kg)</li>
+<li>Spinach (4 bunches)</li>
+<li><strong>Fruit</strong></li>
+<li>Avocado (2)</li>
+<li>Bananas (2)</li>
+<li>Figs (2)</li>
+<li>Lemons (2)</li>
+<li>Mango (2)</li>
+<li>Strawberries (2 punnets)</li>
+<li><strong>Grains</strong></li>
+<li>Amaranth (0.5 kg)</li>
+<li>Brown Rice (1.5 kg)</li>
+<li>Buckwheat (0.5 kg)</li>
+<li>Farro (1 kg)</li>
+<li>Millet (1.5 kg)</li>
+<li>Oats (rolled or steel-cut) (1 kg)</li>
+<li>Quinoa (1 kg)</li>
+<li>Teff (0.5 kg)</li>
+<li>Wild Rice (1 kg)</li>
+<li><strong>Proteins</strong></li>
+<li>Adzuki Beans (0.5 kg dry)</li>
+<li>Chickpeas (4 × 400g tins)</li>
+<li>Green / Brown Lentils (0.5 kg dry)</li>
+<li>Kidney Beans (2 × 400g tins)</li>
+<li>Red Lentils (1 kg dry)</li>
+<li>Seitan (2 packs)</li>
+<li>Tempeh (3 packs)</li>
+<li>White Beans (6 × 400g tins)</li>
+<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
+<li>Chia Seeds (1 bag)</li>
+<li>Coconut (flakes / milk)</li>
+<li>Extra Virgin Olive Oil</li>
+<li>Flaxseed (1 bag)</li>
+<li>Hemp Seeds (1 bag)</li>
+<li>Pepitas (1 bag)</li>
+<li>Sesame Seeds (1 bag)</li>
+<li>Tahini</li>
+<li>Walnuts (1 bag)</li>
+<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
+<li>Garlic</li>
+<li>Ground Cumin</li>
+<li>Mixed Fresh Herbs (2 bunches)</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Cumin, Coriander &amp; Fennel Seeds</li>
+<li>Fresh Ginger Root</li>
+<li>Lemons</li>
+<li>Fresh Mint</li>
+<li>Dandelion Root Tea</li>
+<li>Cardamom Pods</li>
+<li>Strawberries (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m10" data-month="10" hidden>
+<div class="month-eyebrow">Oct &middot; Spring Quarter</div>
+<h2 class="month-title">The Coastal Bloom <span style="font-size:.7em;opacity:.7">(Wood Phase)</span></h2>
+<p class="month-intro">The Coastal Bloom is subtropical spring in full swing — jacaranda purple across Brisbane, warm sea breezes and markets overflowing with fresh greens and early fruit. Still in Wood Phase, the Liver&#x27;s upward energy is strong. We use tender spring vegetables, sprouts and light grains to keep Qi moving freely, while gentle proteins prevent the season&#x27;s restlessness from tipping into irritability.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Warm Quinoa w/ Strawberries &amp; Pepitas</td>
+<td>Brown Rice, Snow Peas, Chickpeas</td>
+<td>Millet, Asparagus, Red Lentils</td>
+<td>CCF Brew (Cumin, Coriander &amp; Fennel)</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Steel-Cut Oats w/ Banana &amp; Macadamia</td>
+<td>Wild Rice, Silverbeet, Tempeh</td>
+<td>Farro, Broad Beans &amp; Greens, White Beans</td>
+<td>Ginger-Lemon Brew</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Savory Millet w/ Spring Herbs &amp; Sesame</td>
+<td>Quinoa, Bok Choy, Adzuki Beans</td>
+<td>Buckwheat, Snow Peas, Kidney Beans</td>
+<td>Fennel &amp; Mint Brew</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Warm Amaranth w/ Mango &amp; Coconut</td>
+<td>Brown Rice, Asparagus, White Beans</td>
+<td>Wild Rice, Silverbeet, Chickpeas</td>
+<td>Stewed Strawberries w/ Ginger</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Oat Porridge w/ Passionfruit &amp; Chia</td>
+<td>Millet, Asian Greens, Red Lentils</td>
+<td>Quinoa, Zucchini, Tempeh</td>
+<td>CCF Brew w/ Lemon</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Warm Teff w/ Banana &amp; Walnuts</td>
+<td>Farro, Spinach, Black Beans</td>
+<td>Brown Rice, Bok Choy, Adzuki Beans</td>
+<td>Dandelion Root &amp; Ginger Brew</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Warm Brown Rice w/ Avocado &amp; Lime</td>
+<td>Wild Rice, Snow Peas, Chickpeas</td>
+<td>Spring Greens &amp; Lentil Stew over Millet</td>
+<td>Ginger-Lemon Brew w/ Cardamom</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">Snow Pea &amp; Chickpea Coastal Bowl</div>
+      <div class="recipe-trinity">Brown Rice (Grain) + Snow Peas (Green) + Chickpeas (Protein) + CCF Brew (Cumin, Coriander &amp; Fennel) (Seal)</div>
+      <div class="recipe-steps">1. Cook Brown Rice. 2. Top and tail snow peas. 3. Warm chickpeas with garlic, lemon zest and a pinch of cumin. 4. Add snow peas and toss for 2 minutes until bright green. 5. Serve over rice with fresh mint and lemon juice. Snow peas are at their sweetest in the coastal spring and lift Liver Qi without overheating.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">Asparagus &amp; Red Lentil Millet Bowl</div>
+      <div class="recipe-trinity">Millet (Grain) + Asparagus (Green) + Red Lentils (Protein) + Fennel &amp; Mint Brew (Seal)</div>
+      <div class="recipe-steps">1. Cook Millet. 2. Simmer red lentils with garlic, ginger and a bay leaf until just soft. 3. Trim asparagus and steam for 4 minutes. 4. Spoon lentils over millet and arrange asparagus on top. 5. Finish with lemon-tahini dressing and fresh dill. Asparagus season peaks in October along the east coast and gently supports the Kidneys.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
+<li>Asian Greens (2 bunches)</li>
+<li>Asparagus (4 bunches)</li>
+<li>Bok Choy (4 bunches)</li>
+<li>Broad Beans (1 kg)</li>
+<li>Mixed Spring Greens (4 bunches)</li>
+<li>Silverbeet (4 bunches)</li>
+<li>Snow Peas (2.5 kg)</li>
+<li>Spinach (2 bunches)</li>
+<li>Zucchini (1 kg)</li>
+<li><strong>Fruit</strong></li>
+<li>Avocado (2)</li>
+<li>Bananas (4)</li>
+<li>Lemons</li>
+<li>Limes (2)</li>
+<li>Mango (2)</li>
+<li>Passionfruit (2)</li>
+<li>Strawberries (2 punnets)</li>
+<li><strong>Grains</strong></li>
+<li>Amaranth (0.5 kg)</li>
+<li>Brown Rice (1.5 kg)</li>
+<li>Buckwheat (0.5 kg)</li>
+<li>Farro (1 kg)</li>
+<li>Millet (1.5 kg)</li>
+<li>Oats (rolled or steel-cut) (1 kg)</li>
+<li>Quinoa (1 kg)</li>
+<li>Teff (0.5 kg)</li>
+<li>Wild Rice (1 kg)</li>
+<li><strong>Proteins</strong></li>
+<li>Adzuki Beans (1 kg dry)</li>
+<li>Black Beans (2 × 400g tins)</li>
+<li>Chickpeas (6 × 400g tins)</li>
+<li>Green / Brown Lentils (0.5 kg dry)</li>
+<li>Kidney Beans (2 × 400g tins)</li>
+<li>Red Lentils (1 kg dry)</li>
+<li>Tempeh (3 packs)</li>
+<li>White Beans (4 × 400g tins)</li>
+<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
+<li>Chia Seeds (1 bag)</li>
+<li>Coconut (flakes / milk)</li>
+<li>Macadamias (1 bag)</li>
+<li>Pepitas (1 bag)</li>
+<li>Sesame Seeds (1 bag)</li>
+<li>Tahini</li>
+<li>Walnuts (1 bag)</li>
+<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
+<li>Bay Leaves</li>
+<li>Fresh Dill</li>
+<li>Fresh Ginger</li>
+<li>Garlic</li>
+<li>Ground Cumin</li>
+<li>Mixed Fresh Herbs (2 bunches)</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Cumin, Coriander &amp; Fennel Seeds</li>
+<li>Fresh Ginger Root</li>
+<li>Lemons</li>
+<li>Fresh Mint</li>
+<li>Dandelion Root Tea</li>
+<li>Cardamom Pods</li>
+<li>Strawberries (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m11" data-month="11" hidden>
+<div class="month-eyebrow">Nov &middot; Spring Quarter</div>
+<h2 class="month-title">The Pre-Summer Surge <span style="font-size:.7em;opacity:.7">(Transition)</span></h2>
+<p class="month-intro">The Pre-Summer Surge brings rising heat, building afternoon storms and the first humid days of the year. This transition month bridges Wood and Fire: the body needs to start cooling down without losing the grounding it built through spring. We shift toward hydrating vegetables, tropical fruit and mung beans, while keeping cooked grains at the centre of every plate.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Cooling Oat Bowl w/ Mango &amp; Mint</td>
+<td>Brown Rice, Bok Choy, Mung Beans</td>
+<td>Millet, Zucchini, Chickpeas</td>
+<td>Fennel &amp; Mint Cooler</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Warm Quinoa w/ Papaya &amp; Lime</td>
+<td>Jasmine Rice, Silverbeet, Tempeh</td>
+<td>Wild Rice, Snow Peas, White Beans</td>
+<td>Fresh Strawberries w/ Lime &amp; Mint</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Millet Porridge w/ Banana &amp; Coconut</td>
+<td>Quinoa, Cucumber &amp; Herb Salad, Red Lentils</td>
+<td>Brown Rice, Asian Greens, Adzuki Beans</td>
+<td>Coriander-Seed Cooler</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Chilled Amaranth w/ Pineapple &amp; Chia</td>
+<td>Wild Rice, Green Beans, Chickpeas</td>
+<td>Jasmine Rice, Bok Choy, Mung Beans</td>
+<td>Rose &amp; Cardamom Brew (room temp)</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Warm Teff w/ Strawberries &amp; Hemp</td>
+<td>Brown Rice, Watercress, White Beans</td>
+<td>Millet, Roasted Capsicum, Kidney Beans</td>
+<td>Fresh Mango w/ Mint</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Oat Porridge w/ Mango &amp; Macadamia</td>
+<td>Jasmine Rice, Zucchini, Tempeh</td>
+<td>Quinoa, Silverbeet, Red Lentils</td>
+<td>CCF Cooler w/ Lime</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Brown Rice w/ Coconut &amp; Passionfruit</td>
+<td>Wild Rice, Asian Greens, Mung Beans</td>
+<td>Zucchini &amp; White Bean Stew over Millet</td>
+<td>Fresh Passionfruit w/ Cardamom</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">Zucchini &amp; Chickpea Pre-Summer Bowl</div>
+      <div class="recipe-trinity">Millet (Grain) + Zucchini (Green) + Chickpeas (Protein) + Fennel &amp; Mint Cooler (Seal)</div>
+      <div class="recipe-steps">1. Cook Millet. 2. Slice zucchini into rounds and grill on a hot pan until lightly charred. 3. Warm chickpeas with garlic, lemon and fresh oregano. 4. Combine with millet. 5. Finish with olive oil and torn basil. Zucchini cools and hydrates as the coast heats up, while millet keeps the plate grounded.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">Cucumber Herb Quinoa with Red Lentils</div>
+      <div class="recipe-trinity">Quinoa (Grain) + Cucumber &amp; Herb Salad (Green) + Red Lentils (Protein) + Coriander-Seed Cooler (Seal)</div>
+      <div class="recipe-steps">1. Cook Quinoa and let it cool slightly. 2. Simmer red lentils until just tender and drain well. 3. Dice cucumber and chop parsley, mint and spring onion. 4. Toss everything with lemon juice and olive oil. 5. Serve at room temperature. A fresh, cooling salad bowl for the first humid days of the year.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
+<li>Asian Greens (4 bunches)</li>
+<li>Bok Choy (4 bunches)</li>
+<li>Brown Onions</li>
+<li>Capsicum (2)</li>
+<li>Cucumber (2)</li>
+<li>Green Beans (1 kg)</li>
+<li>Silverbeet (4 bunches)</li>
+<li>Snow Peas (1 kg)</li>
+<li>Watercress (2 bunches)</li>
+<li>Zucchini (2.5 kg)</li>
+<li><strong>Fruit</strong></li>
+<li>Bananas (2)</li>
+<li>Lemons</li>
+<li>Limes (2)</li>
+<li>Mango (4)</li>
+<li>Papaya (2)</li>
+<li>Passionfruit (2)</li>
+<li>Pineapple (2)</li>
+<li>Strawberries (2 punnets)</li>
+<li><strong>Grains</strong></li>
+<li>Amaranth (0.5 kg)</li>
+<li>Brown Rice (1.5 kg)</li>
+<li>Jasmine Rice (1 kg)</li>
+<li>Millet (1.5 kg)</li>
+<li>Oats (rolled or steel-cut) (1 kg)</li>
+<li>Quinoa (1 kg)</li>
+<li>Teff (0.5 kg)</li>
+<li>Wild Rice (1 kg)</li>
+<li><strong>Proteins</strong></li>
+<li>Adzuki Beans (0.5 kg dry)</li>
+<li>Chickpeas (4 × 400g tins)</li>
+<li>Kidney Beans (2 × 400g tins)</li>
+<li>Mung Beans (1 kg dry)</li>
+<li>Red Lentils (1 kg dry)</li>
+<li>Tempeh (3 packs)</li>
+<li>White Beans (6 × 400g tins)</li>
+<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
+<li>Chia Seeds (1 bag)</li>
+<li>Coconut (flakes / milk)</li>
+<li>Extra Virgin Olive Oil</li>
+<li>Hemp Seeds (1 bag)</li>
+<li>Macadamias (1 bag)</li>
+<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
+<li>Fresh Mint (2 bunches)</li>
+<li>Fresh Oregano</li>
+<li>Fresh Parsley</li>
+<li>Garlic</li>
+<li>Mixed Fresh Herbs (2 bunches)</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Cumin, Coriander &amp; Fennel Seeds</li>
+<li>Limes</li>
+<li>Fresh Mint</li>
+<li>Cardamom Pods</li>
+<li>Dried Rose Petals</li>
+<li>Strawberries (for Seals)</li>
+<li>Mango (for Seals)</li>
+<li>Passionfruit (for Seals)</li>
+</ul>
+    </div>
+</section>
+
+  <section class="month-panel" id="m12" data-month="12" hidden>
+<div class="month-eyebrow">Dec &middot; Summer Quarter</div>
+<h2 class="month-title">The Humid Heat <span style="font-size:.7em;opacity:.7">(Fire Phase)</span></h2>
+<p class="month-intro">Subtropical summer arrives with high humidity and heat from November through March. The digestive system is most vulnerable to heat accumulation during this period. We focus on cooling, light foods that do not burden the Spleen — hydrating vegetables, easily digestible grains like jasmine rice, and clean protein sources. Raw foods can be incorporated more freely during the peak heat months.</p>
+<h3 class="sub-h">28-Day Tetralty Schedule</h3>
+<div class="tri-table-wrap"><table class="tri-table"><thead><tr>
+<th>Day</th>
+<th>Warm Rising (Breakfast)</th>
+<th>Mid-Day Tetralty (Lunch)</th>
+<th>Evening Tetralty (Dinner)</th>
+<th>The Seal</th>
+</tr></thead><tbody>
+<tr>
+<td class="tri-day">1/8/15/22</td>
+<td>Cooling Oat Bowl w/ Cucumber &amp; Mint</td>
+<td>Jasmine Rice, Bok Choy, Mung Beans</td>
+<td>Wild Rice, Watercress, White Beans</td>
+<td>Fennel &amp; Mint Cooler</td>
+</tr>
+<tr>
+<td class="tri-day">2/9/16/23</td>
+<td>Millet Porridge w/ Watermelon &amp; Lime</td>
+<td>Brown Rice, Asian Greens, Tempeh</td>
+<td>Quinoa, Zucchini, Chickpeas</td>
+<td>Fresh Mango w/ Lime &amp; Mint</td>
+</tr>
+<tr>
+<td class="tri-day">3/10/17/24</td>
+<td>Chilled Amaranth w/ Mango &amp; Coconut</td>
+<td>Wild Rice, Silverbeet, Adzuki Beans</td>
+<td>Millet, Cucumber &amp; Mint Salad, Lentils</td>
+<td>Coriander-Seed Cooler</td>
+</tr>
+<tr>
+<td class="tri-day">4/11/18/25</td>
+<td>Warm Teff w/ Banana &amp; Sesame</td>
+<td>Jasmine Rice, Bok Choy, Mung Beans</td>
+<td>Brown Rice, Water Spinach, White Beans</td>
+<td>Rose &amp; Cardamom Brew (room temp)</td>
+</tr>
+<tr>
+<td class="tri-day">5/12/19/26</td>
+<td>Brown Rice Congee w/ Ginger &amp; Shallot</td>
+<td>Millet, Asian Greens, Chickpeas</td>
+<td>Buckwheat, Bitter Greens, Red Lentils</td>
+<td>Fresh Watermelon w/ Mint</td>
+</tr>
+<tr>
+<td class="tri-day">6/13/20/27</td>
+<td>Oat Porridge w/ Papaya &amp; Chia</td>
+<td>Brown Rice, Watercress, Tempeh</td>
+<td>Wild Rice, Bok Choy, Kidney Beans</td>
+<td>CCF Cooler w/ Lime</td>
+</tr>
+<tr>
+<td class="tri-day">7/14/21/28</td>
+<td>Quinoa w/ Berries &amp; Coconut Flakes</td>
+<td>Jasmine Rice, Silverbeet, Mung Beans</td>
+<td>Millet, Roasted Capsicum, Adzuki Beans</td>
+<td>Fresh Papaya w/ Cardamom</td>
+</tr>
+</tbody></table></div>
+<h3 class="sub-h">Regional Tetralty Recipes</h3>
+<div class="recipe-grid">
+<div class="recipe-card">
+      <div class="recipe-title">Bok Choy &amp; Mung Bean Summer Bowl</div>
+      <div class="recipe-trinity">Jasmine Rice (Grain) + Bok Choy (Green) + Mung Beans (Protein) + Fennel &amp; Mint Cooler (Seal)</div>
+      <div class="recipe-steps">1. Cook Jasmine Rice. 2. Quarter baby bok choy lengthways; steam for 3-4 minutes. 3. Warm mung beans with ginger and a splash of coconut aminos. 4. Assemble with rice; top with toasted sesame seeds and a drizzle of sesame oil. 5. Serve at room temperature or slightly warm — avoid over-heating food in summer. Mung beans are the most effective cooling legume in summer conditions.</div>
+    </div>
+<div class="recipe-card">
+      <div class="recipe-title">Mango &amp; Wild Rice Cooling Bowl</div>
+      <div class="recipe-trinity">Wild Rice (Grain) + Watercress (Green) + White Beans (Protein) + Coriander-Seed Cooler (Seal)</div>
+      <div class="recipe-steps">1. Cook Wild Rice. 2. Wash watercress; do not cook — use fresh. 3. Warm white beans with garlic and lemon juice. 4. Dice fresh mango. 5. Arrange wild rice with white beans, fresh watercress, and mango slices. 6. Finish with lime juice and fresh mint. Fresh mango is in peak season and cools the body while providing natural sugars to sustain energy through the humid heat.</div>
+    </div>
+</div>
+<div class="shop-box">
+      <div class="shop-title">Shopping List</div>
+      <ul class="shop-list"><li><strong>Greens &amp; Vegetables</strong></li>
+<li>Asian Greens (4 bunches)</li>
+<li>Bitter Greens (2 bunches)</li>
+<li>Bok Choy (6 bunches)</li>
+<li>Capsicum (2)</li>
+<li>Cucumber (4)</li>
+<li>Silverbeet (4 bunches)</li>
+<li>Water Spinach (2 bunches)</li>
+<li>Watercress (4 bunches)</li>
+<li>Zucchini (1 kg)</li>
+<li><strong>Fruit</strong></li>
+<li>Bananas (2)</li>
+<li>Lemons</li>
+<li>Limes (2)</li>
+<li>Mango (2)</li>
+<li>Mixed Berries (2 punnets)</li>
+<li>Papaya (2)</li>
+<li>Watermelon (2)</li>
+<li><strong>Grains</strong></li>
+<li>Amaranth (0.5 kg)</li>
+<li>Brown Rice (1.5 kg)</li>
+<li>Buckwheat (0.5 kg)</li>
+<li>Jasmine Rice (1 kg)</li>
+<li>Millet (1.5 kg)</li>
+<li>Oats (rolled or steel-cut) (1 kg)</li>
+<li>Quinoa (1 kg)</li>
+<li>Teff (0.5 kg)</li>
+<li>Wild Rice (1 kg)</li>
+<li><strong>Proteins</strong></li>
+<li>Adzuki Beans (1 kg dry)</li>
+<li>Chickpeas (4 × 400g tins)</li>
+<li>Green / Brown Lentils (0.5 kg dry)</li>
+<li>Kidney Beans (2 × 400g tins)</li>
+<li>Mung Beans (1 kg dry)</li>
+<li>Red Lentils (0.5 kg dry)</li>
+<li>Tempeh (3 packs)</li>
+<li>White Beans (4 × 400g tins)</li>
+<li><strong>Seeds, Nuts &amp; Pantry</strong></li>
+<li>Chia Seeds (1 bag)</li>
+<li>Coconut (flakes / milk)</li>
+<li>Coconut Aminos</li>
+<li>Sesame Oil</li>
+<li>Sesame Seeds (1 bag)</li>
+<li><strong>Herbs, Spices &amp; Aromatics</strong></li>
+<li>Fresh Ginger</li>
+<li>Fresh Mint (4 bunches)</li>
+<li>Garlic</li>
+<li>Shallots</li>
+<li><strong>The Seal (Digestive Finishers)</strong></li>
+<li>Cumin, Coriander &amp; Fennel Seeds</li>
+<li>Limes</li>
+<li>Fresh Mint</li>
+<li>Cardamom Pods</li>
+<li>Dried Rose Petals</li>
+<li>Mango (for Seals)</li>
+<li>Watermelon (for Seals)</li>
+<li>Papaya (for Seals)</li>
 </ul>
     </div>
 </section>

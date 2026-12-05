@@ -436,7 +436,9 @@
 
   function render(){
     var today = new Date();
-    var dayKey = today.toISOString().slice(0,10); // stable all calendar day
+    // WHY: viewer's LOCAL calendar date (not UTC) so the reading flips at their own midnight
+    // and stays in step with the local weekday ruler below, whether they're in Texas, China or AU
+    var dayKey = (today.getFullYear()+'-'+String(today.getMonth()+1).padStart(2,'0')+'-'+String(today.getDate()).padStart(2,'0'));
     var seed = hashStr(dayKey);
 
     document.getElementById('todayLabel').textContent = fmtDate(today);
